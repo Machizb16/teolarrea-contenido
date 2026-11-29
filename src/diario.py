@@ -15,11 +15,12 @@ ESTADO = os.path.join(ROOT, 'estado.json')
 
 CTA = '📖 «Nadie se va del todo», thriller y ciencia ficción de Teo Larrea. Tapa blanda y Kindle en Amazon. 🔗 Enlace en la bio.'
 AVISO = 'Obra de ficción inspirada en los relatos y leyendas sobre el Área 51.'
-LIBROS = ['nadie', 'abras', 'mires', 'creas']
+LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas']
 CTA_COL = {
     'abras': '📖 «No abras este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'mires': '📖 «No mires este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'creas': '📖 «No creas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
+    'elijas': '📖 «No elijas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
 }
 CTA_FIN = 'Disponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔗 Enlace en la bio.'
 TAGS_COL = ['libros', 'novela interactiva', 'booktok', 'teo larrea', 'libros prohibidos', 'thriller psicologico']

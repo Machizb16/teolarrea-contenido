@@ -17,7 +17,7 @@
    - Habla al lector de tú.
    - **No son libros de terror:** nunca uses el miedo como gancho. Son thrillers psicológicos interactivos con mucha emoción humana.
 6. **Reseñas:** nunca inventes opiniones ni reseñas de lectores.
-7. **Libros no publicados:** «No elijas este libro» y «No leas este libro» todavía no se anuncian.
+7. **Libros no publicados:** «No leas este libro» todavía no se anuncia. «No elijas este libro» ya está publicado (sección 4).
 
 ## Ficha común
 - Novela interactiva en segunda persona, con fragmentos numerados («ve al N»). El lector toma decisiones, juega y responde, y el libro le devuelve esas decisiones más adelante.
@@ -137,3 +137,21 @@
   - «Me dedicaba a convencer a la gente.»
   - «En Fuensanta se lo creyeron todos.»
 - **Hashtags:** #NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados
+
+## 4. NO ELIJAS ESTE LIBRO (`elijas`)
+- **Subtítulo:** *Ya sé lo que vas a elegir.* Libros prohibidos n.º 4. En Amazon, en Kindle y en tapa blanda; incluido en Kindle Unlimited.
+- **Tema:** la decisión, y cuánto de lo que elegimos es elección nuestra.
+- **Narrador:** ORÁCULO, una máquina recreativa de 1989 (mueble azul marino con estrellas pintadas a mano y pantalla verde) que adivina lo que vas a elegir. Orgullosa, exacta, con humor involuntario. No lee la mente ni sabe nada de ti; promete que al final podrás comprobar cómo acierta.
+- **Formato:** 118 fragmentos numerados («ve al N»), en papel y en Kindle. Apéndice con los estudios reales y consejos prácticos.
+- **Premisa:** alguien enchufa la máquina en un trastero; la pantalla dice «YA SÉ LO QUE VAS A ELEGIR. ELIGE IGUALMENTE», propone un marcador YO contra ORÁCULO y acierta su primera predicción.
+- **Ambientación:** verano de 1989, Salón Neptuno, paseo marítimo de Puertolargo (ciudad inventada). Primero cuesta un duro y la gente pregunta tonterías (cara o cruz, fresa o limón); en agosto, cinco duros y cola hasta la tienda de flotadores. Temporada 89: 1.213 sesiones y 94,1 % de aciertos (dato de la ficción).
+- **Personajes:**
+  - **Ramón**, el dueño, siempre con un palillo: «Esa máquina no adivina, sobrino. Esa máquina decide».
+  - **Elías Mora**, su sobrino, de 23 años, tímido y programador autodidacta, con un lápiz detrás de la oreja. Construyó la máquina.
+  - **Marta Ibarra**, de 18 años, en la cabina de cambio. Se sabe las mareas de memoria y dice «Yo no le pregunto a las máquinas».
+  - **Clientes:** Lucía y Toni (¿se casan en octubre?), Andrés (¿acepta el traslado a Zaragoza?), el señor Benigno (¿vende su barca? Se la queda y lleva sardinas), los críos que intentan «la finta» y una señora que paga cinco preguntas para que alguien decida por ella una tarde.
+- **Juegos con el lector:** tres preguntas tontas antes de la seria, las dos puertas (el marco), el ancla, el señuelo, la opción por defecto («si no pulsas en 10 segundos, elijo yo») y la ceguera a la elección. Al final, el libro recuerda tus elecciones y te enseña cómo acertaba.
+- **Usa solo lo que pone aquí.** No especules sobre los personajes, sobre lo que pasa después del verano de 1989 ni sobre el final.
+- **Estudios citables:** orden de las opciones (Mantonakis y otros, 2009); compromiso previo (Freedman y Fraser, 1966); marco (Tversky y Kahneman, 1981); ancla (Tversky y Kahneman, 1974); señuelo (Huber, Payne y Puto, 1982; más débil con productos reales); opción por defecto (Johnson y Goldstein, 2003); ceguera a la elección (Johansson, Hall, Sikström y Olsson, 2005; Hall y otros, 2010 y 2012); prueba social (Cialdini, 1984).
+- **Frases:** «YA SÉ LO QUE VAS A ELEGIR. ELIGE IGUALMENTE.» · «Yo no adivino. Calculo. Que desde fuera parezca lo mismo no es culpa mía.» · «Tú no sabes lo que va a elegir la gente. Tú sabes cómo se lo has preguntado.» · «Esa máquina no adivina, sobrino. Esa máquina decide.» · «Yo no le pregunto a las máquinas.» · «Prefieren perder eligiendo que ganar sin elegir.» · «La gente no venía a saber. Venía a descansar.» · «Las palabras con que se pregunta algo son la mitad de la respuesta.»
+- **Hashtags:** #NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados

@@ -24,6 +24,7 @@ LIBROS = {
     'abras': dict(verbo='ABRAS', titulo='No abras este libro', sub='No eres un lector. Eres parte de la historia.'),
     'mires': dict(verbo='MIRES', titulo='No mires este libro', sub='Mira donde nadie mira.'),
     'creas': dict(verbo='CREAS', titulo='No creas este libro', sub='Te voy a mentir siete veces.'),
+    'elijas': dict(verbo='ELIJAS', titulo='No elijas este libro', sub='Ya sé lo que vas a elegir.'),
 }
 
 
@@ -621,6 +622,195 @@ def es_fondo(spec):
     return isinstance(spec, dict) and len(spec) == 1 and next(iter(spec)) in FONDOS
 
 
+
+# ====================================================================== NO ELIJAS ESTE LIBRO
+VT = os.path.join(F, 'VT323-Regular.ttf')
+VERDE = (120, 255, 150)
+AZUL = (14, 22, 58)
+
+
+def _cubierta_dibujada(libro):
+    """Cubierta provisional (identidad de la colección) mientras no haya imagen real."""
+    L = LIBROS[libro]; w, h = 1600, 2560
+    img = ruido_papel(w, h, (14, 13, 13), seed=3, k=4); d = ImageDraw.Draw(img)
+    d.text((140, 150), 'L I B R O S   P R O H I B I D O S', font=fnt(BEBAS, 60), fill=(150, 146, 140))
+    n = {'abras': '01', 'mires': '02', 'creas': '03', 'elijas': '04'}.get(libro, '')
+    d.text((w - 330, 150), f'N.º {n}', font=fnt(BEBAS, 70), fill=ROJO)
+    d.line((140, 240, w - 140, 240), fill=(70, 66, 62), width=3)
+    d.text((140, 280), 'NO', font=fnt(ANTON, 520), fill=CREMA)
+    d.polygon([(70, 960), (w - 60, 900), (w - 40, 1360), (90, 1400)], fill=ROJO)
+    fv = fnt(ANTON, 330); tw = d.textlength(L['verbo'], font=fv)
+    if tw > w - 240: fv = fnt(ANTON, int(330 * (w - 240) / tw))
+    bb = d.textbbox((0, 0), L['verbo'], font=fv)
+    d.text((140, 1150 - (bb[1] + bb[3]) / 2), L['verbo'], font=fv, fill=(12, 11, 11))
+    d.text((140, 1430), 'ESTE LIBRO', font=fnt(ANTON, 330), fill=CREMA)
+    ctext(d, w / 2, 2230, L['sub'], fnt(PAGI, 80), (200, 194, 184))
+    ctext(d, w / 2, 2380, 'T E O   L A R R E A', fnt(BEBAS, 80), (236, 230, 218))
+    return img
+
+
+def _crt(base, t, brillo=1.0):
+    """Efecto de monitor antiguo: líneas, parpadeo y viñeta curva."""
+    a = base.copy()
+    a[::3] *= 0.72
+    a *= (0.94 + 0.06 * math.sin(t * 50)) * brillo
+    return a
+
+
+def _texto_crt(lineas, total, y0=0.36, size=92, col=VERDE, centrado=True, cursor=True, t=0.0):
+    img = Image.new('RGB', (W, AH), (0, 0, 0)); d = ImageDraw.Draw(img); f = fnt(VT, size)
+    left = total; y = AH * y0; ult = None
+    for l in lineas:
+        s = l[:max(0, min(len(l), left))]; left -= len(l)
+        x = (W - d.textlength(l, font=f)) / 2 if centrado else 90
+        d.text((x, y), s, font=f, fill=col); ult = (x + d.textlength(s, font=f), y)
+        if left <= 0: break
+        y += size * 1.12
+    if cursor and ult and (t * 2) % 2 < 1:
+        d.rectangle((ult[0] + 6, ult[1] + size * 0.15, ult[0] + size * 0.5, ult[1] + size * 0.95), fill=col)
+    a = T.arr(img)
+    glow = T.arr(img.filter(ImageFilter.GaussianBlur(10)))
+    return a + glow * 0.8
+
+
+def pantalla(lineas=('YA SÉ LO QUE VAS', 'A ELEGIR.', '', 'ELIGE IGUALMENTE.'), y0=0.36, ritmo=26, cuenta=None, size=92):
+    """Pantalla verde de ORÁCULO escribiéndose letra a letra. cuenta=10 añade la cuenta atrás."""
+    total = sum(len(l) for l in lineas)
+    fondo = (np.zeros((AH, W, 3), np.float32) + np.array([0.0, 0.03, 0.015])) * (1.6 - 0.9 * np.sqrt((NX - 0.5) ** 2 + (NY - 0.5) ** 2))[..., None]
+    def fn(u, t):
+        k = int(max(0, t - 0.25) * ritmo)
+        a = fondo + _texto_crt(lineas, k, y0, size, t=t)
+        if cuenta is not None:
+            n = max(0, cuenta - int(t))
+            a = a + _texto_crt([f'{n:02d}'], 99, 0.84, 150, (255, 120, 90), cursor=False)
+        return np.clip(_crt(a, t), 0, 1)
+    return fn
+
+
+def marcador(yo=0, oraculo=1):
+    return pantalla(['MARCADOR', '', f'YO ........ {yo}', f'ORÁCULO ... {oraculo}'], y0=0.40, ritmo=40)
+
+
+def contador():
+    return pantalla(['TEMPORADA 89', '', 'SESIONES .... 1.213', 'ACIERTOS .... 94,1 %'], y0=0.40, ritmo=30, size=84)
+
+
+def oraculo(lineas=('ELIGE', 'IGUALMENTE.')):
+    """El mueble recreativo azul marino con estrellas pintadas a mano."""
+    pw, ph = 1350, 2400
+    img = Image.new('RGB', (pw, ph), (8, 8, 14)); d = ImageDraw.Draw(img)
+    rng = np.random.default_rng(31)
+    x0, x1 = 170, pw - 170
+    d.polygon([(x0, 300), (x1, 300), (x1 + 30, ph), (x0 - 30, ph)], fill=AZUL)
+    for _ in range(70):
+        x = rng.uniform(x0 + 20, x1 - 20); y = rng.uniform(320, ph - 40); r = rng.uniform(8, 20)
+        if 760 < y < 1560 and x0 + 120 < x < x1 - 120: continue
+        pts = []
+        for k in range(10):
+            rr = r if k % 2 == 0 else r * 0.42; an = -math.pi / 2 + k * math.pi / 5
+            pts.append((x + rr * math.cos(an), y + rr * math.sin(an)))
+        d.polygon(pts, fill=(236, 214, 120))
+    # marquesina
+    d.rectangle((x0, 300, x1, 560), fill=(30, 40, 90), outline=(236, 214, 120), width=8)
+    ctext(d, pw / 2, 330, 'ORÁCULO', fnt(ANTON, 170), (255, 232, 150))
+    # pantalla
+    d.rounded_rectangle((x0 + 90, 760, x1 - 90, 1560), radius=40, fill=(4, 10, 6), outline=(50, 50, 60), width=30)
+    # botones
+    for i, (bx, col, let) in enumerate(((pw * 0.36, (210, 40, 34), 'A'), (pw * 0.64, (40, 110, 220), 'B'))):
+        d.ellipse((bx - 95, 1760, bx + 95, 1950), fill=(20, 20, 24)); d.ellipse((bx - 80, 1765, bx + 80, 1925), fill=col)
+        ctext(d, bx, 1790, let, fnt(ANTON, 100), (255, 255, 255))
+    d.rectangle((pw / 2 - 60, 2080, pw / 2 + 60, 2200), fill=(40, 40, 46)); d.rectangle((pw / 2 - 8, 2100, pw / 2 + 8, 2180), fill=(10, 10, 10))
+    ctext(d, pw / 2, 2210, '1 DURO', fnt(VT, 60), (236, 214, 120))
+    base = img
+    total = sum(len(l) for l in lineas)
+    def fn(u, t):
+        im = base.copy(); dd = ImageDraw.Draw(im); f = fnt(VT, 120); left = int(max(0, t - 0.3) * 22); y = 950
+        for l in lineas:
+            s = l[:max(0, min(len(l), left))]; left -= len(l)
+            ctext(dd, pw / 2, y, s, f, VERDE); y += 140
+        a = T.arr(T.kenburns(im, u, 1.0, 1.08, (0.5, 0.5), (0.5, 0.47)))
+        glow = lamp(0.5, 0.48, 0.32, 0.18) * np.array([0.05, 0.22, 0.09]) * (0.9 + 0.1 * math.sin(t * 40))
+        return np.clip(a * (0.35 + 0.8 * lamp(0.5, 0.45, 0.7, 0.6)) + glow, 0, 1)
+    return fn
+
+
+def puertas(etiquetas=('PUERTA A', 'PUERTA B')):
+    """Dos puertas iguales con dos letreros distintos: el marco."""
+    img = ruido_papel(W, AH, (24, 22, 30), seed=33, k=5); d = ImageDraw.Draw(img)
+    d.rectangle((0, AH * 0.78, W, AH), fill=(34, 30, 28))
+    for i, cx in enumerate((W * 0.28, W * 0.72)):
+        d.rectangle((cx - 170, AH * 0.42, cx + 170, AH * 0.78), fill=(70, 50, 34), outline=(20, 16, 12), width=10)
+        for k in range(2): d.rectangle((cx - 130, AH * (0.45 + k * 0.16), cx + 130, AH * (0.58 + k * 0.16)), outline=(52, 36, 24), width=8)
+        d.ellipse((cx + 110, AH * 0.6, cx + 140, AH * 0.62), fill=(210, 180, 90))
+        f = fnt(VT, 58); lab = etiquetas[i]; lines = []
+        for w_ in lab.split():
+            if lines and d.textlength(lines[-1] + ' ' + w_, font=f) < 360: lines[-1] += ' ' + w_
+            else: lines.append(w_)
+        y = AH * 0.33 - len(lines) * 30
+        d.rectangle((cx - 200, y - 14, cx + 200, y + len(lines) * 60 + 10), fill=(0, 0, 0), outline=VERDE, width=4)
+        for l in lines: ctext(d, cx, y, l, f, VERDE); y += 60
+    return still(img, 1.0, 1.05, (0.5, 0.55), (0.5, 0.55), luz=(0.5, 0.5, 0.9, 0.7), amb=0.3)
+
+
+def sobres(etiquetas=('A', 'B', 'C'), abrir=None):
+    """Sobres de ORÁCULO. Con abrir=texto, un sobre que se abre y muestra el texto (p. ej. «LO SABÍA»)."""
+    pw, ph = 1350, 2400
+    mesa = ruido_papel(pw, ph, (40, 28, 20), seed=35, k=10)
+    if abrir:
+        def fn(u, t):
+            im = mesa.copy(); d = ImageDraw.Draw(im); k = T.ease((t - 0.6) / 1.2)
+            x0, y0, w_, h_ = 225, 1150, 900, 560
+            kf = min(1, k * 2); kc = max(0, k * 2 - 1)
+            if kf > 0.5: d.polygon([(x0, y0), (pw / 2, y0 - h_ * 0.5 * (kf - 0.5) * 2), (x0 + w_, y0)], fill=(186, 166, 130))
+            d.rectangle((x0 + 40, y0 + 20 - 420 * kc, x0 + w_ - 40, y0 + h_ - 40 - 420 * kc), fill=(246, 242, 230))
+            ctext(d, pw / 2, y0 + 60 - 420 * kc, abrir, fnt(VT, 150), (30, 120, 50))
+            d.rectangle((x0, y0, x0 + w_, y0 + h_), fill=(214, 196, 160))
+            if kf <= 0.5: d.polygon([(x0, y0), (pw / 2, y0 + h_ * 0.5 * (1 - kf * 2)), (x0 + w_, y0)], fill=(196, 176, 140))
+            return T.arr(T.kenburns(im, u, 1.0, 1.06, (0.5, 0.52), (0.5, 0.5))) * (0.3 + 0.8 * lamp(0.5, 0.5, 0.6, 0.45))
+        return fn
+    d = ImageDraw.Draw(mesa)
+    for i, lab in enumerate(etiquetas):
+        x0 = 120 + i * 380; y0 = 1150 + (i % 2) * 60
+        d.rectangle((x0, y0, x0 + 340, y0 + 230), fill=(222, 204, 168), outline=(150, 130, 100), width=4)
+        d.polygon([(x0, y0), (x0 + 170, y0 + 120), (x0 + 340, y0)], outline=(150, 130, 100), width=4)
+        f = fnt(VT, 62); lines = lab.split('\n'); yy = y0 + 250
+        for l in lines: ctext(d, x0 + 170, yy, l, f, (236, 230, 218)); yy += 64
+    return still(mesa, 1.0, 1.07, (0.5, 0.52), (0.5, 0.5), luz=(0.5, 0.55, 0.7, 0.5), amb=0.22, tinte=(1.0, 0.94, 0.85))
+
+
+def paseo():
+    """Paseo marítimo de Puertolargo de noche, verano de 1989, con el neón del Salón Neptuno."""
+    rng = np.random.default_rng(37)
+    sky = (np.array([0.04, 0.05, 0.12]) * (1.4 - NY[..., None]) + 0.01).astype(np.float32)
+    for _ in range(160):
+        x, y = rng.integers(0, W), rng.integers(0, int(AH * 0.3)); sky[y:y + 2, x:x + 2] += rng.uniform(0.3, 0.8)
+    img = Image.fromarray((np.clip(sky, 0, 1) * 255).astype(np.uint8)); d = ImageDraw.Draw(img)
+    d.rectangle((0, AH * 0.62, W, AH * 0.70), fill=(10, 16, 34))
+    d.rectangle((0, AH * 0.70, W, AH), fill=(46, 40, 38))
+    d.rectangle((0, AH * 0.33, W, AH * 0.62), fill=(26, 22, 30))
+    for x in range(0, W, 140): d.rectangle((x + 10, AH * 0.36, x + 120, AH * 0.6), fill=(36, 30, 38))
+    d.rectangle((W * 0.12, AH * 0.42, W * 0.88, AH * 0.6), fill=(18, 16, 22))
+    d.rectangle((W * 0.18, AH * 0.47, W * 0.82, AH * 0.6), fill=(240, 190, 110))
+    for k in range(5): d.rectangle((W * 0.2 + k * 130, AH * 0.5, W * 0.2 + k * 130 + 80, AH * 0.6), fill=(60, 40, 90))
+    neon = Image.new('RGB', (W, AH), (0, 0, 0)); nd = ImageDraw.Draw(neon)
+    ctext(nd, W / 2, AH * 0.355, 'SALÓN NEPTUNO', fnt(ANTON, 120), (80, 220, 255))
+    ctext(nd, W / 2, AH * 0.36 + 150, 'RECREATIVOS', fnt(BEBAS, 60), (255, 90, 170))
+    base = T.arr(img); N = T.arr(neon); NG = T.arr(neon.filter(ImageFilter.GaussianBlur(14)))
+    farolas = sum(lamp(x, 0.7, 0.05, 0.03) for x in (0.08, 0.5, 0.92)) * np.array([0.5, 0.4, 0.2])
+    mar = ((NY > 0.62) & (NY < 0.7))[..., None].astype(np.float32)
+    ph = rng.random((AH, W, 1)).astype(np.float32) * 6.28
+    def fn(u, t):
+        fl = 1.0 if (t % 3.1) > 0.18 else 0.35
+        sp = mar * (0.5 + 0.5 * np.sin(ph + t * 3)) ** 10 * 0.35
+        a = base * 0.8 + N * fl + NG * 1.2 * fl + farolas + sp
+        return np.clip(a, 0, 1)
+    return fn
+
+
+FONDOS.update(pantalla=pantalla, marcador=marcador, contador=contador, oraculo=oraculo, puertas=puertas,
+              sobres=sobres, paseo=paseo)
+
+
 # ====================================================================== cierres
 def _enc(path, dur, fn):
     n = round(dur * FPS); tmp = path + '.part.mp4'
@@ -645,7 +835,8 @@ def _libro_en_mesa(libro, alto=1400, yc=0.45, pie=True):
     """La cubierta real del libro sobre fondo oscuro, con sombra."""
     L = LIBROS[libro]; pw, ph = 1350, 2400; k = pw / W
     img = ruido_papel(pw, ph, (16, 15, 15), seed=4, k=5)
-    cov = Image.open(os.path.join(T.A_, 'cubiertas', f'{libro}.jpg')).convert('RGB')
+    ruta = os.path.join(T.A_, 'cubiertas', f'{libro}.jpg')
+    cov = Image.open(ruta).convert('RGB') if os.path.exists(ruta) else _cubierta_dibujada(libro)
     h = int(alto * k); w = int(h * cov.width / cov.height); cov = cov.resize((w, h), Image.LANCZOS)
     x0 = (pw - w) // 2; y0 = int(ph * yc - h / 2)
     sh = Image.new('L', (pw, ph), 0); ImageDraw.Draw(sh).rectangle((x0 + 20, y0 + 30, x0 + w + 20, y0 + h + 30), fill=200)

@@ -1,13 +1,13 @@
 # Contenido diario de Teo Larrea: procedimiento
 
-Este repositorio genera cada día **2 piezas de vídeo vertical** para promocionar los libros de Teo Larrea. Cada día se eligen al azar **dos libros distintos** entre cuatro: «Nadie se va del todo» (`nadie`) y los tres de la colección Libros prohibidos: «No abras este libro» (`abras`), «No mires este libro» (`mires`) y «No creas este libro» (`creas`). Cada pieza se deja como **BORRADOR en Buffer** para TikTok (subido con Zapier) y como **vídeo PRIVADO en YouTube** (subido con Zapier) para YouTube Shorts. **Nunca publiques nada directamente**: el autor revisa y publica a mano.
+Este repositorio genera cada día **2 piezas de vídeo vertical** para promocionar los libros de Teo Larrea. Cada día se eligen al azar **dos libros distintos** entre cinco: «Nadie se va del todo» (`nadie`) y los cuatro de la colección Libros prohibidos: «No abras este libro» (`abras`), «No mires este libro» (`mires`), «No creas este libro» (`creas`) y «No elijas este libro» (`elijas`). Cada pieza se deja como **BORRADOR en Buffer** para TikTok (subido con Zapier) y como **vídeo PRIVADO en YouTube** (subido con Zapier) para YouTube Shorts. **Nunca publiques nada directamente**: el autor revisa y publica a mano.
 
 ## Datos fijos
 - **Buffer (por Zapier):** organización `6b00e2681362765e2282a51e`, canal TikTok `6b00e2d0ece6dfde5f3c1b2e`. Los borradores no tienen límite mensual.
 - **Metricool:** blogId `7495260`, zona horaria `Europe/Madrid`. Solo es la alternativa si fallan Buffer o Zapier.
 - **Zapier:** app YouTube (`YouTubeV4CLIAPI`), acción `upload_video`. El plan gratuito permite 5 subidas al día y 100 tareas al mes.
 - **Repositorio:** `Machizb16/teolarrea-contenido`. Rama `main` para el código, las ideas y el estado; rama `media` para los vídeos del día, que se sobrescribe en cada ejecución.
-- **Fichas y reglas de spoilers:** `docs/libro.md` («Nadie se va del todo») y `docs/coleccion.md` (los otros tres). Lee la que corresponda antes de crear ideas nuevas y usa SOLO lo que pone en ella.
+- **Fichas y reglas de spoilers:** `docs/libro.md` («Nadie se va del todo») y `docs/coleccion.md` (los de la colección). Lee la que corresponda antes de crear ideas nuevas y usa SOLO lo que pone en ella.
 
 ## Pasos de cada ejecución
 1. Ejecuta `bash scripts/setup.sh`.
@@ -41,7 +41,7 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
 6. **Resumen final** para el autor, en español y breve: el libro, el título y la música de cada pieza, si cada borrador de TikTok quedó en Buffer (o en Metricool, con su `plannerUrl`), el enlace de cada vídeo privado de YouTube e ideas que quedan sin usar de cada libro. Si a algún libro le quedan menos de 4, avisa de que el paso 7 ya se ha hecho o se hará.
 7. **Ampliar ideas**, solo para los libros a los que les queden menos de 4 sin usar (el paso 2 los marca con «AMPLIAR»):
    - Añade 10 ideas nuevas de ese libro a `ideas.json`, siguiendo el formato de las existentes del mismo libro y las reglas de su ficha.
-   - Ids consecutivos: `nXX` para Nadie, `aXX` para No abras, `mXX` para No mires y `cXX` para No creas. Las de la colección llevan el campo `"libro"` (`abras`, `mires` o `creas`).
+   - Ids consecutivos: `nXX` para Nadie, `aXX` para No abras, `mXX` para No mires, `cXX` para No creas y `eXX` para No elijas. Las de la colección llevan el campo `"libro"` (`abras`, `mires`, `creas` o `elijas`).
    - No repitas ganchos ya usados y alterna los fondos.
    - Fondos de «Nadie se va del todo»:
      - `walter_front`, `walter_face`, `walter_prof`
@@ -54,7 +54,8 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
      - No abras: `faro`, `tipos`, `llave_carta`, `{"pagina":{"notas":["nota corta", ...]}}` (máximo 3), `{"numeros":{}}` o `{"numeros":{"resaltar":N,"desde":s}}`, `{"palabras":[12 palabras]}`
      - No mires: `camara`, `{"camara":{"cuenta":10}}`, `telefono`, `cuenta_atras`, `{"foto":{"anio":AAAA}}`, `{"foto":{"anio":AAAA,"cambio":C}}` con C en `estrella`, `lampara`, `cuadro`, `vela` o `cortina`; `{"foto":{"anio":AAAA,"cuenta":10}}`. No uses nunca el año 1996 en una foto.
      - No creas: `sobre`, `pueblo`, `anuncio`, `{"telegrama":["LÍNEA STOP", ...]}`, `{"rayas":N}`, `{"mentirometro":{"frases":[3 frases],"mentira":i,"desde":5.0}}`
-     - Comunes: `{"cubierta":"abras"|"mires"|"creas"}` (la cubierta real del libro, de `assets/cubiertas/`)
+     - No elijas: `oraculo`, `paseo`, `contador`, `{"marcador":{"yo":N,"oraculo":N}}`, `{"pantalla":{"lineas":["LÍNEA", ...], "cuenta":10, "y0":0.36}}` (pantalla verde, máximo unas 18 letras por línea), `{"puertas":{"etiquetas":["A","B"]}}`, `{"sobres":{"etiquetas":["A","B","C"]}}` o `{"sobres":{"abrir":"LO SABÍA"}}`. Texto: unos 0.8 sobre `pantalla`, `marcador` y `contador`; 0.9 sobre `oraculo`; 0.88 sobre `puertas`; 0.82 sobre `paseo`; 0.3 sobre `sobres`. Como portada de la idea usa `pantalla` con `"y0":0.52`.
+     - Comunes: `{"cubierta":"abras"|"mires"|"creas"|"elijas"}` (la cubierta real del libro, de `assets/cubiertas/`)
    - Colocación del texto: el gancho va arriba en el primer plano, así que el primer plano no puede ser `mentirometro`, `telegrama` ni `anuncio`. Usa `"pos"` (0 = arriba, 1 = abajo) para que el texto no tape el dibujo: unos 0.86 sobre `foto` y `anuncio`, 0.8 sobre `sobre`, 0.75 sobre `tipos`, 0.85 sobre `llave_carta`, 0.3 sobre `pagina` o `numeros`, 0.35 sobre `rayas` y 0.25 sobre `camara`. Sobre `mentirometro` y `palabras`, sin texto.
    - Mentirómetros: frases propias y comprobadas. La mentira tiene que ser un mito conocido y falso, y la solución va en la descripción.
    - Opcional: una idea puede fijar su música con `"musica": "piano"` (o otro estilo de `src/musica.py`).
@@ -63,4 +64,4 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
 ## Normas
 - No cambies el código salvo para corregir un error que impida generar; si lo cambias, explícalo en el resumen.
 - Nunca subas manuscritos, capítulos ni detalles de la trama que no estén en las fichas: este repositorio es público.
-- Colección Libros prohibidos: no reveles ni insinúes giros o finales; el libro no lee la mente; no uses el miedo como gancho; no inventes reseñas, estudios ni cifras; no anuncies «No elijas este libro» ni «No leas este libro».
+- Colección Libros prohibidos: no reveles ni insinúes giros o finales; el libro no lee la mente; no uses el miedo como gancho; no inventes reseñas, estudios ni cifras; no anuncies «No leas este libro».

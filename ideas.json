@@ -3901,5 +3901,925 @@
    "booktok",
    "persuasion"
   ]
+ },
+ {
+  "id": "e01",
+  "libro": "elijas",
+  "slug": "ya_se_lo_que_vas_a_elegir",
+  "titulo": "Este libro sabe lo que vas a elegir (y aun así te deja elegir)",
+  "gancho": "ESTE LIBRO YA SABE LO QUE VAS A ELEGIR",
+  "rojo": [
+   "ELEGIR"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "YA SÉ LO QUE VAS",
+       "A ELEGIR.",
+       "",
+       "ELIGE IGUALMENTE."
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Lo cuenta ORÁCULO, una máquina recreativa de 1989.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "marcador": {
+      "yo": 0,
+      "oraculo": 1
+     }
+    },
+    "dur": 3.7,
+    "texto": "Tú contra la máquina. Ella lleva la cuenta.",
+    "pos": 0.78
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "YA SÉ LO QUE VAS",
+     "A ELEGIR.",
+     "",
+     "ELIGE IGUALMENTE."
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "«YA SÉ LO QUE VAS A ELEGIR. ELIGE IGUALMENTE.» ORÁCULO no lee la mente: calcula. Y al final te enseña cómo acierta. ¿Le ganarías? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e02",
+  "libro": "elijas",
+  "slug": "dos_puertas_iguales",
+  "titulo": "Dos puertas iguales. ¿Por qué eliges una?",
+  "gancho": "ESTAS DOS PUERTAS SON LA MISMA. ¿CUÁL CRUZAS?",
+  "rojo": [
+   "MISMA."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "ELIGE UNA PUERTA",
+       "",
+       "A  ó  B"
+      ]
+     }
+    },
+    "dur": 3.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "puertas": {
+      "etiquetas": [
+       "SALVAS A 200 DE 600",
+       "PIERDES A 400 DE 600"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Dicen lo mismo. Pero no suenan igual.",
+    "pos": 0.88
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "LAS PALABRAS",
+       "SON LA MITAD",
+       "DE LA RESPUESTA."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Se llama efecto marco (Tversky y Kahneman, 1981).",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "¿CUÁL CRUZAS?",
+     "",
+     "A  ó  B"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Contar lo mismo como algo que ganas o algo que pierdes cambia lo que elige la gente (Tversky y Kahneman, 1981). En «No elijas este libro», ORÁCULO te lo hace a ti. ¿Cuál cruzaste? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e03",
+  "libro": "elijas",
+  "slug": "mas_o_menos_de_300",
+  "titulo": "¿Más o menos de 300 personas? (cuidado con el número)",
+  "gancho": "¿HABÍA MÁS O MENOS DE 300 PERSONAS EN LA COLA?",
+  "rojo": [
+   "300"
+  ],
+  "planos": [
+   {
+    "fondo": "paseo",
+    "dur": 3.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "¿MÁS O MENOS",
+       "DE 300?",
+       "",
+       "AHORA DI UNA CIFRA."
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "TU CIFRA",
+       "SE PARECE A 300.",
+       "",
+       "VERDAD?"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Ese primer número te ancla (Tversky y Kahneman, 1974).",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "¿MÁS O MENOS",
+     "DE 300?"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Te dan un número antes de preguntarte y tu respuesta se le pega. Es el anclaje (Tversky y Kahneman, 1974). ¿Qué cifra dijiste? 👇 «No elijas este libro», de Teo Larrea.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e04",
+  "libro": "elijas",
+  "slug": "tres_vacaciones",
+  "titulo": "Tres viajes: uno está puesto solo para engañarte",
+  "gancho": "TRES VIAJES. UNO ESTÁ AHÍ SOLO PARA QUE ELIJAS OTRO",
+  "rojo": [
+   "OTRO"
+  ],
+  "planos": [
+   {
+    "fondo": "paseo",
+    "dur": 3.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "sobres": {
+      "etiquetas": [
+       "PARÍS\nCON\nDESAYUNO",
+       "PARÍS\nSIN\nDESAYUNO",
+       "ROMA\nCON\nDESAYUNO"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Elige uno. Rápido.",
+    "pos": 0.3
+   },
+   {
+    "fondo": {
+     "sobres": {
+      "etiquetas": [
+       "PARÍS\nCON\nDESAYUNO",
+       "PARÍS\nSIN\nDESAYUNO",
+       "ROMA\nCON\nDESAYUNO"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "«París sin desayuno» está ahí para que «París con desayuno» brille. Es el señuelo.",
+    "pos": 0.3
+   }
+  ],
+  "portada": {
+   "sobres": {
+    "etiquetas": [
+     "PARÍS\nCON\nDESAYUNO",
+     "PARÍS\nSIN\nDESAYUNO",
+     "ROMA\nCON\nDESAYUNO"
+    ]
+   }
+  },
+  "descripcion": "Una opción peor al lado de otra la hace parecer mejor: es el efecto señuelo (Huber, Payne y Puto, 1982), aunque con productos reales funciona menos. ¿Cuál elegiste? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e05",
+  "libro": "elijas",
+  "slug": "diez_segundos",
+  "titulo": "Si no pulsas en 10 segundos, la máquina elige por ti",
+  "gancho": "SI NO ELIGES EN 10 SEGUNDOS, ELIJO YO",
+  "rojo": [
+   "YO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "SI NO PULSAS",
+       "EN 10 SEG.,",
+       "ELIJO: B"
+      ],
+      "cuenta": 10
+     }
+    },
+    "dur": 10.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "No pulsar también es elegir.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "LO QUE VIENE",
+       "MARCADO",
+       "SE QUEDA."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Es la opción por defecto (Johnson y Goldstein, 2003).",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "SI NO PULSAS",
+     "EN 10 SEG.,",
+     "ELIJO: B"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Lo que viene marcado de serie es lo que acaba eligiendo la mayoría (Johnson y Goldstein, 2003). ORÁCULO lo sabía en 1989. ¿Pulsaste a tiempo? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e06",
+  "libro": "elijas",
+  "slug": "elegiste_la_otra",
+  "titulo": "Te digo que elegiste la otra… y me explicas por qué",
+  "gancho": "TE VOY A DECIR QUE ELEGISTE LA OTRA",
+  "rojo": [
+   "OTRA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "HAS ELEGIDO",
+       "LA B.",
+       "",
+       "¿POR QUÉ?"
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Tú elegiste la A. Y aun así se te ocurre un motivo.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "CEGUERA",
+       "A LA ELECCIÓN"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Johansson, Hall, Sikström y Olsson, 2005.",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "HAS ELEGIDO",
+     "LA B.",
+     "",
+     "¿POR QUÉ?"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "En los experimentos de ceguera a la elección, mucha gente defendió una opción que no había elegido (Johansson y otros, 2005). ORÁCULO te lo hace a ti en el libro. ¿Te darías cuenta? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e07",
+  "libro": "elijas",
+  "slug": "tres_preguntas_tontas",
+  "titulo": "Tres preguntas tontas antes de la seria",
+  "gancho": "PRIMERO TRES PREGUNTAS TONTAS. LUEGO, LA SERIA.",
+  "rojo": [
+   "SERIA."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "¿TU NOMBRE?",
+       "¿UN COLOR?",
+       "¿UN NÚMERO?"
+      ]
+     }
+    },
+    "dur": 4.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "AHORA,",
+       "LA CUARTA."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Después de tres síes fáciles, el cuarto sale solo.",
+    "pos": 0.8
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Es el compromiso previo (Freedman y Fraser, 1966).",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "¿TU NOMBRE?",
+     "¿UN COLOR?",
+     "¿UN NÚMERO?"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Contestar a cosas fáciles te prepara para contestar a la difícil. ORÁCULO lo hacía antes de cada elección. «No elijas este libro», novela interactiva de Teo Larrea.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e08",
+  "libro": "elijas",
+  "slug": "si_hay_cola",
+  "titulo": "Si hay cola, debe de ser bueno… ¿no?",
+  "gancho": "HABÍA COLA HASTA LA TIENDA DE FLOTADORES",
+  "rojo": [
+   "COLA"
+  ],
+  "planos": [
+   {
+    "fondo": "paseo",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Cinco duros por pregunta. Y la gente esperaba.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "SI LOS DEMÁS",
+       "LO HACEN..."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Es la prueba social (Cialdini, 1984).",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "COLA HASTA LA",
+     "TIENDA DE",
+     "FLOTADORES"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Verano de 1989, paseo marítimo de Puertolargo: una máquina que adivina lo que vas a elegir y una cola que no se acaba. «No elijas este libro», de Teo Larrea.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e09",
+  "libro": "elijas",
+  "slug": "salon_neptuno_1989",
+  "titulo": "Verano de 1989: una máquina recreativa que adivinaba",
+  "gancho": "VERANO DE 1989. UNA MÁQUINA QUE ADIVINABA TU ELECCIÓN",
+  "rojo": [
+   "1989."
+  ],
+  "planos": [
+   {
+    "fondo": "paseo",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Un duro por pregunta. Cara o cruz, fresa o limón.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "sobres": {
+      "abrir": "LO SABÍA"
+     }
+    },
+    "dur": 3.7,
+    "texto": "Y acertaba casi siempre.",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "UN DURO",
+     "POR PREGUNTA"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "El Salón Neptuno, un mueble azul con estrellas pintadas a mano y una pantalla verde que te decía lo que ibas a elegir antes de que eligieras. «No elijas este libro».",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e10",
+  "libro": "elijas",
+  "slug": "la_finta",
+  "titulo": "Intenta ganarle a la máquina cambiando de botón",
+  "gancho": "INTENTA GANARLE: CAMBIA DE BOTÓN EN EL ÚLTIMO SEGUNDO",
+  "rojo": [
+   "GANARLE:"
+  ],
+  "planos": [
+   {
+    "fondo": "oraculo",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "A  ó  B",
+       "",
+       "¿SEGURO?"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Los críos del paseo lo llamaban «la finta».",
+    "pos": 0.8
+   },
+   {
+    "fondo": {
+     "marcador": {
+      "yo": 0,
+      "oraculo": 3
+     }
+    },
+    "dur": 3.7,
+    "texto": "Solo le ganaba una moneda lanzada al aire.",
+    "pos": 0.78
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "A  ó  B",
+     "",
+     "¿SEGURO?"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Los críos del paseo intentaban ganarle a ORÁCULO cambiando de botón en el último segundo. Spoiler: no funcionaba. ¿Tú qué harías? 👇",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e11",
+  "libro": "elijas",
+  "slug": "no_adivina_decide",
+  "titulo": "«Esa máquina no adivina. Esa máquina decide»",
+  "gancho": "ESA MÁQUINA NO ADIVINA. ESA MÁQUINA DECIDE.",
+  "rojo": [
+   "DECIDE."
+  ],
+  "planos": [
+   {
+    "fondo": "oraculo",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "paseo",
+    "dur": 3.7,
+    "texto": "«Esa máquina no adivina, sobrino. Esa máquina decide.»",
+    "pos": 0.82
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "YO NO ADIVINO.",
+       "CALCULO."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Que desde fuera parezca lo mismo no es culpa suya.",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "YO NO ADIVINO.",
+     "CALCULO."
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Ramón, el dueño del salón, lo vio antes que nadie. «No elijas este libro» va de cuánto de lo que elegimos es de verdad elección nuestra.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e12",
+  "libro": "elijas",
+  "slug": "venian_a_descansar",
+  "titulo": "La gente no venía a saber. Venía a descansar.",
+  "gancho": "LA GENTE NO VENÍA A SABER. VENÍA A DESCANSAR.",
+  "rojo": [
+   "DESCANSAR."
+  ],
+  "planos": [
+   {
+    "fondo": "contador",
+    "dur": 4.5,
+    "texto": null
+   },
+   {
+    "fondo": "paseo",
+    "dur": 3.7,
+    "texto": "Preguntaban si operarse, si perdonar, si vender el piso.",
+    "pos": 0.82
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Una señora pagó cinco preguntas solo para que alguien decidiera por ella una tarde.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "TEMPORADA 89",
+     "",
+     "ACIERTOS: 94,1 %"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "1.213 sesiones y un 94,1 % de aciertos en la temporada del 89. Pero ORÁCULO descubrió algo más: la gente no venía a saber. Venía a descansar.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e13",
+  "libro": "elijas",
+  "slug": "el_orden_importa",
+  "titulo": "El orden de las opciones cambia lo que eliges",
+  "gancho": "¿EL PRIMERO O EL ÚLTIMO? EL ORDEN TAMBIÉN ELIGE POR TI",
+  "rojo": [
+   "ORDEN"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "A, B, C o D",
+       "",
+       "ELIGE UNO."
+      ]
+     }
+    },
+    "dur": 3.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "¿Y SI TE LOS",
+       "DOY EN OTRO",
+       "ORDEN?"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "En una cata, el orden cambió cuál preferían (Mantonakis y otros, 2009).",
+    "pos": 0.8
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "ORÁCULO sabe en qué orden preguntarte.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "A, B, C o D",
+     "",
+     "ELIGE UNO."
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Hasta el orden en que te dan las opciones influye en lo que eliges (Mantonakis y otros, 2009). «No elijas este libro» acaba con consejos prácticos para que no decidan por ti.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e14",
+  "libro": "elijas",
+  "slug": "yo_no_pregunto_a_maquinas",
+  "titulo": "«Yo no le pregunto a las máquinas»",
+  "gancho": "EN TODO EL SALÓN, SOLO UNA PERSONA NO LE PREGUNTABA NADA",
+  "rojo": [
+   "NADA"
+  ],
+  "planos": [
+   {
+    "fondo": "paseo",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "Marta, la de la cabina de cambio. Se sabía las mareas de memoria.",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "«YO NO LE",
+       "PREGUNTO A",
+       "LAS MÁQUINAS.»"
+      ]
+     }
+    },
+    "dur": 3.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "«YO NO LE",
+     "PREGUNTO A",
+     "LAS MÁQUINAS»"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "Marta, 18 años, la cabina de cambio del Salón Neptuno y una frase: «Yo no le pregunto a las máquinas». ¿Tú le preguntarías? 👇 «No elijas este libro».",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
+ },
+ {
+  "id": "e15",
+  "libro": "elijas",
+  "slug": "quien_escribe_opciones",
+  "titulo": "Antes de elegir, pregúntate quién escribió las opciones",
+  "gancho": "ANTES DE ELEGIR, PREGÚNTATE QUIÉN ESCRIBIÓ LAS OPCIONES",
+  "rojo": [
+   "OPCIONES"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "¿QUIÉN ESCRIBIÓ",
+       "LAS OPCIONES?",
+       "¿EN QUÉ ORDEN?",
+       "¿CON QUÉ PALABRAS?"
+      ]
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "¿QUÉ PASA SI",
+       "NO HACES NADA?",
+       "¿HAY PRISA?"
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "oraculo",
+    "dur": 3.7,
+    "texto": "El libro acaba con estos consejos y los estudios reales que hay detrás.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "¿QUIÉN ESCRIBIÓ",
+     "LAS OPCIONES?"
+    ],
+    "y0": 0.52
+   }
+  },
+  "descripcion": "«Tú no sabes lo que va a elegir la gente. Tú sabes cómo se lo has preguntado.» Una novela interactiva y, al final, un apéndice con los estudios y consejos para que no elijan por ti.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ]
  }
 ]
