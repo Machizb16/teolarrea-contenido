@@ -807,7 +807,13 @@ def paseo():
     return fn
 
 
-FONDOS.update(pantalla=pantalla, marcador=marcador, contador=contador, oraculo=oraculo, puertas=puertas,
+def imagen(nombre, z0=1.0, z1=1.05):
+    """Una de las imágenes del autor (assets/<libro>/<nombre>.jpg), con un empuje lento."""
+    img = Image.open(os.path.join(T.A_, nombre + '.jpg')).convert('RGB')
+    return still(img, z0, z1, (0.5, 0.5), (0.5, 0.5), luz=None, amb=1.0)
+
+
+FONDOS.update(imagen=imagen, pantalla=pantalla, marcador=marcador, contador=contador, oraculo=oraculo, puertas=puertas,
               sobres=sobres, paseo=paseo)
 
 

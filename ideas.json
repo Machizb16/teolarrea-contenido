@@ -3927,6 +3927,13 @@
     "texto": null
    },
    {
+    "fondo": {
+     "imagen": "elijas/01_arranque"
+    },
+    "dur": 3.8,
+    "texto": null
+   },
+   {
     "fondo": "oraculo",
     "dur": 3.7,
     "texto": "Lo cuenta ORÁCULO, una máquina recreativa de 1989.",
@@ -4004,6 +4011,13 @@
    },
    {
     "fondo": {
+     "imagen": "elijas/05_dos_puertas"
+    },
+    "dur": 4.5,
+    "texto": null
+   },
+   {
+    "fondo": {
      "pantalla": {
       "lineas": [
        "LAS PALABRAS",
@@ -4015,6 +4029,13 @@
     "dur": 3.7,
     "texto": "Se llama efecto marco (Tversky y Kahneman, 1981).",
     "pos": 0.8
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
@@ -4081,6 +4102,13 @@
     "dur": 3.7,
     "texto": "Ese primer número te ancla (Tversky y Kahneman, 1974).",
     "pos": 0.8
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
@@ -4120,39 +4148,39 @@
    },
    {
     "fondo": {
-     "sobres": {
-      "etiquetas": [
-       "PARÍS\nCON\nDESAYUNO",
-       "PARÍS\nSIN\nDESAYUNO",
-       "ROMA\nCON\nDESAYUNO"
-      ]
-     }
+     "imagen": "elijas/07_tres_sobres"
     },
-    "dur": 3.7,
-    "texto": "Elige uno. Rápido.",
-    "pos": 0.3
+    "dur": 4.5,
+    "texto": null
    },
    {
     "fondo": {
      "sobres": {
       "etiquetas": [
-       "PARÍS\nCON\nDESAYUNO",
-       "PARÍS\nSIN\nDESAYUNO",
-       "ROMA\nCON\nDESAYUNO"
+       "PLAYA\nPENSIÓN\nSIN COMIDAS",
+       "PLAYA\nHOTEL\nCON VISTAS",
+       "MONTAÑA\nHOTEL\nCON VISTAS"
       ]
      }
     },
-    "dur": 3.7,
-    "texto": "«París sin desayuno» está ahí para que «París con desayuno» brille. Es el señuelo.",
+    "dur": 4.2,
+    "texto": "«Playa, pensión sin comidas» está ahí para que «Playa, hotel con vistas» brille. Es el señuelo.",
     "pos": 0.3
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
    "sobres": {
     "etiquetas": [
-     "PARÍS\nCON\nDESAYUNO",
-     "PARÍS\nSIN\nDESAYUNO",
-     "ROMA\nCON\nDESAYUNO"
+     "PLAYA\nPENSIÓN\nSIN COMIDAS",
+     "PLAYA\nHOTEL\nCON VISTAS",
+     "MONTAÑA\nHOTEL\nCON VISTAS"
     ]
    }
   },
@@ -4210,6 +4238,13 @@
     "dur": 3.7,
     "texto": "Es la opción por defecto (Johnson y Goldstein, 2003).",
     "pos": 0.8
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
@@ -4275,6 +4310,13 @@
     "dur": 3.7,
     "texto": "Johansson, Hall, Sikström y Olsson, 2005.",
     "pos": 0.8
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
@@ -4318,6 +4360,13 @@
        "¿UN NÚMERO?"
       ]
      }
+    },
+    "dur": 4.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/04_tres_preguntas"
     },
     "dur": 4.5,
     "texto": null
@@ -4376,6 +4425,13 @@
    {
     "fondo": "paseo",
     "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/09_pregunta_libre"
+    },
+    "dur": 4.2,
     "texto": null
    },
    {
@@ -4439,6 +4495,13 @@
     "dur": 3.7,
     "texto": "Un duro por pregunta. Cara o cruz, fresa o limón.",
     "pos": 0.9
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/10_estrellas"
+    },
+    "dur": 3.0,
+    "texto": null
    },
    {
     "fondo": {
@@ -4510,6 +4573,13 @@
     "dur": 3.7,
     "texto": "Solo le ganaba una moneda lanzada al aire.",
     "pos": 0.78
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/03_marcador"
+    },
+    "dur": 3.2,
+    "texto": null
    }
   ],
   "portada": {
@@ -4604,6 +4674,13 @@
     "texto": null
    },
    {
+    "fondo": {
+     "imagen": "elijas/08_contador"
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
     "fondo": "paseo",
     "dur": 3.7,
     "texto": "Preguntaban si operarse, si perdonar, si vender el piso.",
@@ -4679,6 +4756,13 @@
     "dur": 3.7,
     "texto": "ORÁCULO sabe en qué orden preguntarte.",
     "pos": 0.9
+   },
+   {
+    "fondo": {
+     "imagen": "elijas/02_sobre"
+    },
+    "dur": 2.8,
+    "texto": null
    }
   ],
   "portada": {
