@@ -16,6 +16,7 @@ POR_LIBRO = {
     'mires': ['piano', 'lofi', 'ambiente', 'pizzicato'],
     'creas': ['pizzicato', 'lofi', 'pulso', 'piano'],
     'elijas': ['pulso', 'lofi', 'pizzicato', 'ambiente'],
+    'hiper': ['piano', 'ambiente', 'lofi'],
 }
 
 

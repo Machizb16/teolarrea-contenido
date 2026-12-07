@@ -214,7 +214,7 @@ def capa_gancho(spec, est):
     hf, hs = spec.get('hook_font', (BEBAS, 118)); red = spec.get('red', ()); y = AH * 0.25
     g = est.get('gancho', 'banda')
     if g == 'cinta':
-        return _capa(overlay(spec['hook'], hf, hs, y, color=(246, 242, 234), red_words=red, red_col=(18, 16, 16)), 0.15, ROJO_T)
+        return _capa(overlay(spec['hook'], hf, hs, y, color=(246, 242, 234), red_words=red, red_col=(18, 16, 16)), 0.15, np.array(spec.get('cinta', (200, 33, 28)), np.float32) / 255)
     if g == 'palabras':
         pal = spec['hook'].split(); fr = []
         for k in range(1, len(pal) + 1):

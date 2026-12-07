@@ -15,14 +15,16 @@ ESTADO = os.path.join(ROOT, 'estado.json')
 
 CTA = '📖 «Nadie se va del todo», thriller y ciencia ficción de Teo Larrea. Tapa blanda y Kindle en Amazon. 🔗 Enlace en la bio.'
 AVISO = 'Obra de ficción inspirada en los relatos y leyendas sobre el Área 51.'
-LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas']
+LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas', 'hiper']
 CTA_COL = {
     'abras': '📖 «No abras este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'mires': '📖 «No mires este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'creas': '📖 «No creas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'elijas': '📖 «No elijas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
+    'hiper': '📖 «Cómo sobrevivir emocionalmente a la era de la hiperconexión», de Teo Larrea. Claves prácticas para proteger tu mente, tu atención y tus vínculos.',
 }
 CTA_FIN = 'Disponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔗 Enlace en la bio.'
+CTA_FIN_LIBRO = {'hiper': 'Disponible en Amazon, en Kindle y en tapa blanda. 🔗 Enlace en la bio.'}
 TAGS_COL = ['libros', 'novela interactiva', 'booktok', 'teo larrea', 'libros prohibidos', 'thriller psicologico']
 
 
@@ -36,7 +38,7 @@ def cargar_estado():
 
 
 def fondo(spec, dur):
-    import series as S, coleccion as C
+    import series as S, coleccion as C, hiper
     if C.es_fondo(spec):
         return C.fondo(spec)
     if isinstance(spec, str):
@@ -112,7 +114,12 @@ def generar(ideas_sel, todas):
                            for p in idea['planos']])
         spec['estilo'] = est; spec['musica'] = est['musica']
         if libro != 'nadie':
-            spec['hook_font'] = (C.ANTON, 104); spec['cierre'] = C.asegurar_cierres(libro)
+            spec['hook_font'] = (C.ANTON, 104)
+            if libro == 'hiper':
+                import hiper as HP
+                spec['cierre'] = HP.asegurar_cierres(); spec['cinta'] = HP.TERRA
+            else:
+                spec['cierre'] = C.asegurar_cierres(libro)
         S.render_video(num, spec); S.assemble(num, spec)
         src = os.path.join(S.OUT, f'TikTok_{num:02d}_{idea["slug"]}.mp4')
         video = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.mp4'); shutil.copy(src, video)
@@ -122,8 +129,12 @@ def generar(ideas_sel, todas):
             texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{idea["hashtags"]}'
             tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
         else:
-            C.portada(idea, cov)
-            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{CTA_FIN}\n\n{idea["hashtags"]}'
+            if libro == 'hiper':
+                import hiper as HP
+                HP.portada(idea, cov)
+            else:
+                C.portada(idea, cov)
+            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{CTA_FIN_LIBRO.get(libro, CTA_FIN)}\n\n{idea["hashtags"]}'
             tags = idea.get('tags_youtube', TAGS_COL)
         man.append(dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
                         titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'),
