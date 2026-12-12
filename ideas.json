@@ -5905,5 +5905,529 @@
    "teo larrea"
   ],
   "musica": "piano"
+ },
+ {
+  "id": "m16",
+  "libro": "mires",
+  "slug": "cambio_lampara_2000",
+  "titulo": "Una de estas dos fotos no es igual",
+  "gancho": "UNA DE ESTAS DOS FOTOS NO ES IGUAL",
+  "rojo": [
+   "IGUAL"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2000
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2000,
+      "cambio": "lampara"
+     }
+    },
+    "dur": 4.5,
+    "texto": "Mírala bien.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2000,
+      "cambio": "lampara"
+     }
+    },
+    "dur": 3.7,
+    "texto": "La lámpara está apagada. ¿Lo viste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 2000
+   }
+  },
+  "descripcion": "Cuesta mucho ver un cambio entre dos imágenes casi iguales: se llama ceguera al cambio (Simons y Rensink, 2005). «No mires este libro» son doce fotos de Nochebuena casi idénticas… ¿lo viste a la primera? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m17",
+  "libro": "mires",
+  "slug": "cambio_vela_1992",
+  "titulo": "¿Tienes buena vista? Demuéstralo",
+  "gancho": "¿TIENES BUENA VISTA? DEMUÉSTRALO",
+  "rojo": [
+   "VISTA?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1992
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1992,
+      "cambio": "vela"
+     }
+    },
+    "dur": 4.5,
+    "texto": "Mírala bien.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1992,
+      "cambio": "vela"
+     }
+    },
+    "dur": 3.7,
+    "texto": "Falta una de las velas. ¿Lo viste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1992
+   }
+  },
+  "descripcion": "Cuesta mucho ver un cambio entre dos imágenes casi iguales: se llama ceguera al cambio (Simons y Rensink, 2005). «No mires este libro» son doce fotos de Nochebuena casi idénticas… ¿lo viste a la primera? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m18",
+  "libro": "mires",
+  "slug": "cambio_cortina_2001",
+  "titulo": "Dos Nochebuenas iguales. O casi.",
+  "gancho": "DOS NOCHEBUENAS IGUALES. O CASI.",
+  "rojo": [
+   "CASI."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2001
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2001,
+      "cambio": "cortina"
+     }
+    },
+    "dur": 4.5,
+    "texto": "Mírala bien.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2001,
+      "cambio": "cortina"
+     }
+    },
+    "dur": 3.7,
+    "texto": "La cortina de la izquierda está corrida. ¿Lo viste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 2001
+   }
+  },
+  "descripcion": "Cuesta mucho ver un cambio entre dos imágenes casi iguales: se llama ceguera al cambio (Simons y Rensink, 2005). «No mires este libro» son doce fotos de Nochebuena casi idénticas… ¿lo viste a la primera? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m19",
+  "libro": "mires",
+  "slug": "cambio_estrella_1998",
+  "titulo": "Casi nadie ve este cambio a la primera",
+  "gancho": "CASI NADIE VE ESTE CAMBIO A LA PRIMERA",
+  "rojo": [
+   "CAMBIO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1998
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1998,
+      "cambio": "estrella"
+     }
+    },
+    "dur": 4.5,
+    "texto": "Mírala bien.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1998,
+      "cambio": "estrella"
+     }
+    },
+    "dur": 3.7,
+    "texto": "Falta la estrella del árbol. ¿Lo viste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1998
+   }
+  },
+  "descripcion": "Cuesta mucho ver un cambio entre dos imágenes casi iguales: se llama ceguera al cambio (Simons y Rensink, 2005). «No mires este libro» son doce fotos de Nochebuena casi idénticas… ¿lo viste a la primera? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m20",
+  "libro": "mires",
+  "slug": "lampara_encendida",
+  "titulo": "Diez segundos para mirar. Una pregunta.",
+  "gancho": "DIEZ SEGUNDOS PARA MIRAR. UNA PREGUNTA.",
+  "rojo": [
+   "DIEZ"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1990,
+      "cuenta": 10
+     }
+    },
+    "dur": 10.0,
+    "texto": null
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "¿La lámpara estaba encendida o apagada?",
+    "pos": 0.25
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1990
+     }
+    },
+    "dur": 3.7,
+    "texto": "Encendida. ¿Acertaste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1990
+   }
+  },
+  "descripcion": "«Mírala diez segundos. Luego pasa la página. Y no vuelvas.» Así se juega «No mires este libro»: mirar, recordar y responder sin volver atrás. ¿Acertaste? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m21",
+  "libro": "mires",
+  "slug": "estrella_arbol",
+  "titulo": "Mírala bien: luego no podrás volver",
+  "gancho": "MÍRALA BIEN. LUEGO NO PODRÁS VOLVER.",
+  "rojo": [
+   "VOLVER."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1999,
+      "cuenta": 10
+     }
+    },
+    "dur": 10.0,
+    "texto": null
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "¿Había una estrella en lo alto del árbol?",
+    "pos": 0.25
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1999
+     }
+    },
+    "dur": 3.7,
+    "texto": "Sí, la había. ¿Acertaste?",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1999
+   }
+  },
+  "descripcion": "«Mírala diez segundos. Luego pasa la página. Y no vuelvas.» Así se juega «No mires este libro»: mirar, recordar y responder sin volver atrás. ¿Acertaste? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m22",
+  "libro": "mires",
+  "slug": "relojero_nueve",
+  "titulo": "Cada Nochebuena, a las nueve en punto",
+  "gancho": "CADA NOCHEBUENA, A LAS NUEVE EN PUNTO",
+  "rojo": [
+   "NUEVE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "camara": {
+      "cuenta": 10
+     }
+    },
+    "dur": 10.0,
+    "texto": null,
+    "pos": 0.25
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1991
+     }
+    },
+    "dur": 3.7,
+    "texto": "Tomás Arranz, relojero. Puntual hasta la manía.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "«Nadie se mueve hasta que yo llegue.»",
+    "pos": 0.25
+   }
+  ],
+  "portada": "camara",
+  "descripcion": "Cámara en trípode, diez segundos de disparador y Tomás corriendo a su sitio. Así nacieron las doce fotos de «No mires este libro», de Teo Larrea.",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "m23",
+  "libro": "mires",
+  "slug": "sin_volver_atras",
+  "titulo": "Un libro que te prohíbe volver atrás",
+  "gancho": "UN LIBRO QUE TE PROHÍBE VOLVER ATRÁS",
+  "rojo": [
+   "ATRÁS"
+  ],
+  "planos": [
+   {
+    "fondo": "cuenta_atras",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1994
+     }
+    },
+    "dur": 3.7,
+    "texto": "Miras cada foto diez segundos. Pasas la página.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "Y respondes: qué ha cambiado, qué hora marca el reloj.",
+    "pos": 0.25
+   }
+  ],
+  "portada": "cuenta_atras",
+  "descripcion": "En «No mires este libro» respondes sin volver atrás: qué ha cambiado, cuántos platos hay, qué hora marca el reloj, quién mira hacia dónde. ¿Te atreves? 👇",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m24",
+  "libro": "mires",
+  "slug": "ciento_diecinueve",
+  "titulo": "119 fragmentos: tú eliges el camino",
+  "gancho": "119 FRAGMENTOS. TÚ ELIGES EL CAMINO.",
+  "rojo": [
+   "119"
+  ],
+  "planos": [
+   {
+    "fondo": "telefono",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 2000
+     }
+    },
+    "dur": 3.7,
+    "texto": "Una novela interactiva en segunda persona.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "En papel y en Kindle: «ve al fragmento N».",
+    "pos": 0.25
+   }
+  ],
+  "portada": "telefono",
+  "descripcion": "«No mires este libro» se lee eligiendo: 119 fragmentos, doce fotos de familia y una cámara que te habla. En papel y en Kindle.",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
+ },
+ {
+  "id": "m25",
+  "libro": "mires",
+  "slug": "se_juega_mirando",
+  "titulo": "Se llama «No mires». Y solo se juega mirando.",
+  "gancho": "SE LLAMA «NO MIRES». Y SOLO SE JUEGA MIRANDO.",
+  "rojo": [
+   "MIRANDO."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "cubierta": "mires"
+    },
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1995
+     }
+    },
+    "dur": 3.7,
+    "texto": "Doce fotos. Doce Nochebuenas. Una familia.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "camara",
+    "dur": 3.7,
+    "texto": "Libros que te prohíben algo. Y en cuanto desobedeces…",
+    "pos": 0.25
+   }
+  ],
+  "portada": {
+   "cubierta": "mires"
+  },
+  "descripcion": "«Libros que te prohíben algo. Y que, en cuanto desobedeces, ya no te sueltan.» «No mires este libro», de Teo Larrea, colección Libros prohibidos.",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ]
  }
 ]
