@@ -634,7 +634,7 @@ def _cubierta_dibujada(libro):
     L = LIBROS[libro]; w, h = 1600, 2560
     img = ruido_papel(w, h, (14, 13, 13), seed=3, k=4); d = ImageDraw.Draw(img)
     d.text((140, 150), 'L I B R O S   P R O H I B I D O S', font=fnt(BEBAS, 60), fill=(150, 146, 140))
-    n = {'abras': '01', 'mires': '02', 'creas': '03', 'elijas': '04'}.get(libro, '')
+    n = {'abras': '01', 'mires': '02', 'creas': '03', 'elijas': '04', 'leas': '05'}.get(libro, '')
     d.text((w - 330, 150), f'N.º {n}', font=fnt(BEBAS, 70), fill=ROJO)
     d.line((140, 240, w - 140, 240), fill=(70, 66, 62), width=3)
     d.text((140, 280), 'NO', font=fnt(ANTON, 520), fill=CREMA)

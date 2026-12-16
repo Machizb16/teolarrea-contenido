@@ -6429,5 +6429,1353 @@
    "booktok",
    "libros de navidad"
   ]
+ },
+ {
+  "id": "l01",
+  "libro": "leas",
+  "slug": "no_nos_leas",
+  "titulo": "No nos leas. Ya nos han leído.",
+  "gancho": "NO NOS LEAS. YA NOS HAN LEÍDO.",
+  "rojo": [
+   "LEÍDO."
+  ],
+  "planos": [
+   {
+    "fondo": "carro",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "voces",
+    "dur": 5.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "Libros prohibidos n.º 5. El último de la colección.",
+    "pos": 0.9
+   }
+  ],
+  "portada": "carro",
+  "descripcion": "Nochevieja de 2026. Una biblioteca cierra para siempre y, en el carro de los libros que se van a tirar, cuatro ejemplares gastados empiezan a hablar. «No leas este libro», de Teo Larrea: el cierre de la colección Libros prohibidos.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l02",
+  "libro": "leas",
+  "slug": "cuatro_narradores",
+  "titulo": "Los cuatro narradores de Libros prohibidos hablan juntos por primera vez",
+  "gancho": "LOS 4 NARRADORES HABLAN JUNTOS POR PRIMERA VEZ",
+  "rojo": [
+   "4"
+  ],
+  "planos": [
+   {
+    "fondo": "carro",
+    "dur": 3.5,
+    "texto": null
+   },
+   {
+    "fondo": "voces",
+    "dur": 6.0,
+    "texto": null
+   },
+   {
+    "fondo": "carro",
+    "dur": 3.7,
+    "texto": "Y no se ponen de acuerdo en nada.",
+    "pos": 0.3
+   }
+  ],
+  "portada": "voces",
+  "descripcion": "Un libro que lo recuerda todo, una cámara que fija lo que ve, un timador retirado y una máquina que calcula. En «No leas este libro» hablan juntos por primera vez. Se lee por separado y no destripa los anteriores. ¿Con cuál te quedas? 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l03",
+  "libro": "leas",
+  "slug": "las_razones_salen_solas",
+  "titulo": "¿Por qué elegiste eso? Tu respuesta llegó demasiado rápido",
+  "gancho": "¿POR QUÉ ELEGISTE ESO? RESPONDE RÁPIDO.",
+  "rojo": [
+   "RÁPIDO."
+  ],
+  "planos": [
+   {
+    "fondo": "ficha",
+    "dur": 3.6,
+    "texto": null
+   },
+   {
+    "fondo": "carro",
+    "dur": 4.6,
+    "texto": "Cuatro pares de medias idénticos. La gente elegía las de la derecha… y daba razones de calidad.",
+    "pos": 0.3
+   },
+   {
+    "fondo": {
+     "voces": {
+      "cuales": [
+       3
+      ],
+      "ritmo": 0.9
+     }
+    },
+    "dur": 4.0,
+    "texto": "Las razones salen solas. Ese es el problema.",
+    "pos": 0.85
+   }
+  ],
+  "portada": "ficha",
+  "descripcion": "En el experimento de las medias (Nisbett y Wilson, 1977), la gente explicaba su elección con razones de calidad, aunque los pares eran idénticos y casi nadie mencionó la posición. En «No leas este libro» te pedimos tus razones… y luego hablamos de ellas.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l04",
+  "libro": "leas",
+  "slug": "diez_anios",
+  "titulo": "¿Cuánto has cambiado en 10 años? ¿Y cuánto cambiarás?",
+  "gancho": "¿CUÁNTO HAS CAMBIADO EN 10 AÑOS?",
+  "rojo": [
+   "10"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "sello": {
+      "texto": "2016"
+     }
+    },
+    "dur": 4.0,
+    "texto": "Del 0 al 10: ¿cuánto has cambiado desde entonces?",
+    "pos": 0.8
+   },
+   {
+    "fondo": {
+     "sello": {
+      "texto": "2036"
+     }
+    },
+    "dur": 4.5,
+    "texto": "Y de aquí a diez años, ¿cuánto cambiarás? Casi todo el mundo pone un número más bajo.",
+    "pos": 0.8
+   },
+   {
+    "fondo": "carro",
+    "dur": 3.7,
+    "texto": "Se llama ilusión del fin de la historia (Quoidbach, Gilbert y Wilson, 2013).",
+    "pos": 0.3
+   }
+  ],
+  "portada": {
+   "sello": {
+    "texto": "2016"
+   }
+  },
+  "descripcion": "En un estudio con más de 19.000 personas de 18 a 68 años, la gente predecía para los diez años siguientes menos cambio del que contaban haber vivido las personas una década mayores (Quoidbach, Gilbert y Wilson, 2013). ¿Qué dos números has puesto? 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l05",
+  "libro": "leas",
+  "slug": "efecto_foco",
+  "titulo": "¿Cuánta gente crees que se fijó en tu mancha?",
+  "gancho": "¿CUÁNTA GENTE SE FIJÓ EN TU MANCHA?",
+  "rojo": [
+   "MANCHA?"
+  ],
+  "planos": [
+   {
+    "fondo": "carro",
+    "dur": 3.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "voces": {
+      "cuales": [
+       1
+      ],
+      "ritmo": 0.9
+     }
+    },
+    "dur": 4.6,
+    "texto": "Creían que se fijaría la mitad de la sala. Se fijó una cuarta parte.",
+    "pos": 0.85
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "Se llama efecto foco. Y en este libro importa mucho.",
+    "pos": 0.9
+   }
+  ],
+  "portada": "carro",
+  "descripcion": "En el experimento de la camiseta (Gilovich, Medvec y Savitsky, 2000), quienes la llevaban creían que se fijaría más o menos la mitad de la sala; se fijó una cuarta parte. Casi nadie te mira tanto como crees. ¿Y tú cuánto habrías dicho? 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l06",
+  "libro": "leas",
+  "slug": "hasta_ahora",
+  "titulo": "Termina la frase: «Yo no sirvo para…»",
+  "gancho": "TERMINA LA FRASE: «YO NO SIRVO PARA…»",
+  "rojo": [
+   "SIRVO"
+  ],
+  "planos": [
+   {
+    "fondo": "ficha",
+    "dur": 3.8,
+    "texto": "Piensa en tu frase de siempre.",
+    "pos": 0.17
+   },
+   {
+    "fondo": {
+     "sello": {
+      "texto": "HASTA AHORA"
+     }
+    },
+    "dur": 4.0,
+    "texto": "Ahora ponle delante dos palabras.",
+    "pos": 0.8
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "Deja de ser un retrato. Vuelve a ser un capítulo.",
+    "pos": 0.9
+   }
+  ],
+  "portada": "ficha",
+  "descripcion": "Hay frases sobre nosotros que repetimos tanto que parecen la hora. El psicólogo Dan McAdams lo llama identidad narrativa (2001): construimos por dentro una historia de quiénes somos. Prueba a ponerle «hasta ahora» delante. ¿Cuál es la tuya? 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "l07",
+  "libro": "leas",
+  "slug": "mentira_una_vez",
+  "titulo": "Esta noche voy a mentir una vez. ¿Me pillarás?",
+  "gancho": "ESTA NOCHE VOY A MENTIR UNA VEZ",
+  "rojo": [
+   "UNA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "voces": {
+      "cuales": [
+       2
+      ],
+      "ritmo": 0.9
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "carro",
+    "dur": 3.7,
+    "texto": "Lo dice Julián, uno de los cuatro narradores.",
+    "pos": 0.3
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "Una sola vez. ¿La pillarías?",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "voces": {
+    "cuales": [
+     2
+    ],
+    "ritmo": 0.9
+   }
+  },
+  "descripcion": "Julián, el timador retirado de «No creas este libro», avisa: esta noche mentirá una vez. Solo una. En «No leas este libro» los cuatro narradores de la colección hablan juntos y tú decides a quién crees. 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l08",
+  "libro": "leas",
+  "slug": "nochevieja_biblioteca",
+  "titulo": "Nochevieja. Una biblioteca cierra para siempre.",
+  "gancho": "NOCHEVIEJA. UNA BIBLIOTECA CIERRA PARA SIEMPRE.",
+  "rojo": [
+   "SIEMPRE."
+  ],
+  "planos": [
+   {
+    "fondo": "carro",
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "sello": {
+      "texto": "31 DIC 2026"
+     }
+    },
+    "dur": 3.7,
+    "texto": "Las estanterías ya están vacías.",
+    "pos": 0.8
+   },
+   {
+    "fondo": "ficha",
+    "dur": 3.7,
+    "texto": "Solo quedan cuatro libros en el carro. Y una ficha por libro.",
+    "pos": 0.17
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.0,
+    "texto": null
+   }
+  ],
+  "portada": "carro",
+  "descripcion": "La Biblioteca Municipal de Valdecierva (ciudad inventada) cierra en Nochevieja. En el carro de expurgo quedan cuatro libros gastados, con esquinas dobladas y un aro de café. Tú tienes las fichas. «No leas este libro», de Teo Larrea.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ],
+  "musica": "ambiente"
+ },
+ {
+  "id": "l09",
+  "libro": "leas",
+  "slug": "mismo_ultimo_lector",
+  "titulo": "Cuatro libros. Un mismo último lector.",
+  "gancho": "CUATRO LIBROS. UN MISMO ÚLTIMO LECTOR.",
+  "rojo": [
+   "LECTOR."
+  ],
+  "planos": [
+   {
+    "fondo": "carro",
+    "dur": 3.8,
+    "texto": null
+   },
+   {
+    "fondo": "ficha",
+    "dur": 3.7,
+    "texto": "El socio 0417. Lo llaman «R.».",
+    "pos": 0.17
+   },
+   {
+    "fondo": "voces",
+    "dur": 5.0,
+    "texto": "Cada voz hace su retrato. Ninguno coincide.",
+    "pos": 0.85
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "¿A quién creerías tú?",
+    "pos": 0.9
+   }
+  ],
+  "portada": "ficha",
+  "descripcion": "Los cuatro libros del carro tuvieron el mismo último lector, el socio 0417. Se los llevó uno detrás de otro y dejó dentro del último una carta sin enviar. Cada narrador tiene su retrato de quién era. Tú tienes las fichas. 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l10",
+  "libro": "leas",
+  "slug": "retrato_pintor",
+  "titulo": "Un retrato siempre se parece un poco al pintor",
+  "gancho": "UN RETRATO SIEMPRE SE PARECE AL PINTOR",
+  "rojo": [
+   "PINTOR"
+  ],
+  "planos": [
+   {
+    "fondo": "voces",
+    "dur": 5.5,
+    "texto": null
+   },
+   {
+    "fondo": "carro",
+    "dur": 3.7,
+    "texto": "Con muy pocas pistas, cada uno ve en los demás su propio oficio.",
+    "pos": 0.3
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "«Nadie es una sola historia.»",
+    "pos": 0.9
+   }
+  ],
+  "portada": "voces",
+  "descripcion": "Un libro sobre la memoria ve olvidos. Una cámara ve miradas. Un timador ve mentiras. Una máquina de elegir ve indecisión. ¿Y tú qué ves en los demás? «No leas este libro», de Teo Larrea.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l11",
+  "libro": "leas",
+  "slug": "donde_lo_abren",
+  "titulo": "Un libro siempre está donde lo abren",
+  "gancho": "UN LIBRO SIEMPRE ESTÁ DONDE LO ABREN",
+  "rojo": [
+   "ABREN"
+  ],
+  "planos": [
+   {
+    "fondo": "ficha",
+    "dur": 3.8,
+    "texto": null
+   },
+   {
+    "fondo": "carro",
+    "dur": 3.7,
+    "texto": "No te ven. No te oyen. Pero te hablan.",
+    "pos": 0.3
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 3.7,
+    "texto": "Funciona igual en papel y en Kindle.",
+    "pos": 0.9
+   }
+  ],
+  "portada": "ficha",
+  "descripcion": "Novela interactiva en segunda persona: 125 fragmentos numerados, decisiones y un libro que recuerda lo que eliges. No hace falta escribir nada. Libros prohibidos n.º 5.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "l12",
+  "libro": "leas",
+  "slug": "coleccion_completa",
+  "titulo": "5 libros que te prohíben algo",
+  "gancho": "5 LIBROS QUE TE PROHÍBEN ALGO",
+  "rojo": [
+   "5"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "cubierta": "abras"
+    },
+    "dur": 2.2,
+    "texto": "Abrir",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "cubierta": "mires"
+    },
+    "dur": 2.2,
+    "texto": "Mirar",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "cubierta": "creas"
+    },
+    "dur": 2.2,
+    "texto": "Creer",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "cubierta": "elijas"
+    },
+    "dur": 2.2,
+    "texto": "Elegir",
+    "pos": 0.9
+   },
+   {
+    "fondo": {
+     "cubierta": "leas"
+    },
+    "dur": 2.6,
+    "texto": "Y leer.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "cubierta": "leas"
+  },
+  "descripcion": "La colección Libros prohibidos ya está completa: «No abras», «No mires», «No creas», «No elijas» y «No leas este libro». Novelas interactivas que se leen por separado. ¿Cuál desobedeces primero? 👇",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ]
+ },
+ {
+  "id": "k01",
+  "libro": "cuenta",
+  "slug": "cafe_de_cada_dia",
+  "titulo": "¿Cuánto te cuesta de verdad el café de cada día?",
+  "gancho": "¿CUÁNTO TE CUESTA EL CAFÉ DE CADA DÍA?",
+  "rojo": [
+   "CAFÉ"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "1,80 € × 220 días",
+       "= 396 € al año"
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cifra": {
+      "cifra": "396 €",
+      "texto": "al año, solo los días laborables",
+      "nota": ""
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "No se trata de dejarlo. Se trata de saber cuánto pagas.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "servilleta": {
+    "lineas": [
+     "1,80 € × 220 días",
+     "= 396 € al año"
+    ],
+    "circulo": 1
+   }
+  },
+  "descripcion": "1,80 € cada día laborable × 220 días = 396 € al año. No se trata de dejar el café, sino de saber cuánto pagas y decidir si lo vale. Es una de las cuentas de bolsillo de «Haz la cuenta». ¿Cuál es tu gasto pequeño de cada día? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k02",
+  "libro": "cuenta",
+  "slug": "tu_hora_real",
+  "titulo": "¿Cuánto ganas de verdad por hora?",
+  "gancho": "¿CUÁNTO GANAS DE VERDAD POR HORA?",
+  "rojo": [
+   "HORA?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "calculadora": {
+      "operacion": "1.600 ÷ 195",
+      "resultado": "8,20",
+      "unidad": "€ la hora real"
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cifra": {
+      "cifra": "110 h",
+      "texto": "de trabajo cuesta un móvil de 900 €",
+      "nota": "Con desplazamientos incluidos."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Tu hora real cambia cómo miras cada compra.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "calculadora": {
+    "operacion": "1.600 ÷ 195",
+    "resultado": "8,20",
+    "unidad": "€ la hora real"
+   }
+  },
+  "descripcion": "1.600 € al mes entre 195 horas reales (con desplazamientos) = 8,20 € la hora. Con ese número, un móvil de 900 € son unas 110 horas de trabajo. ¿Has calculado alguna vez tu hora real? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k03",
+  "libro": "cuenta",
+  "slug": "coste_por_uso",
+  "titulo": "Lo caro puede salir barato (si de verdad dura)",
+  "gancho": "LO CARO PUEDE SALIR BARATO",
+  "rojo": [
+   "BARATO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "comparar": {
+      "a": [
+       "Abrigo de 60 €",
+       "Dura un invierno"
+      ],
+      "b": [
+       "Abrigo de 240 €",
+       "Dura cinco inviernos"
+      ],
+      "gana": null
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "comparar": {
+      "a": [
+       "Abrigo de 60 €",
+       "1 € por uso"
+      ],
+      "b": [
+       "Abrigo de 240 €",
+       "0,80 € por uso"
+      ],
+      "gana": "b"
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "…si de verdad dura. Se llama coste por uso.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "comparar": {
+    "a": [
+     "Abrigo de 60 €",
+     "1 € por uso"
+    ],
+    "b": [
+     "Abrigo de 240 €",
+     "0,80 € por uso"
+    ],
+    "gana": "b"
+   }
+  },
+  "descripcion": "Un abrigo de 60 € que dura un invierno sale a 1 € por uso; uno de 240 € que dura cinco inviernos sale a 0,80 €. Lo caro puede salir barato… si de verdad dura. Es el coste por uso, una de las 12 cuentas de bolsillo de «Haz la cuenta».\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k04",
+  "libro": "cuenta",
+  "slug": "garantia_extendida",
+  "titulo": "¿Te compensa la garantía extendida? Haz la cuenta",
+  "gancho": "¿PAGAS LA GARANTÍA EXTENDIDA?",
+  "rojo": [
+   "GARANTÍA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "10 % × 250 €",
+       "= 25 € de media"
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cifra": {
+      "cifra": "79 €",
+      "texto": "te cobran por la protección",
+      "nota": "Y de media vale 25 €."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Antes de pagar, haz la cuenta.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "servilleta": {
+    "lineas": [
+     "10 % × 250 €",
+     "= 25 € de media"
+    ],
+    "circulo": 1
+   }
+  },
+  "descripcion": "Si una avería tiene un 10 % de probabilidad y repararla cuesta 250 €, la protección vale de media 25 €. Si te la cobran a 79 €, haz la cuenta. Es el valor esperado, explicado sin fórmulas en «Haz la cuenta».\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k05",
+  "libro": "cuenta",
+  "slug": "horas_en_el_autobus",
+  "titulo": "147 horas al año en el autobús: casi cuatro semanas de trabajo",
+  "gancho": "147 HORAS AL AÑO EN EL AUTOBÚS",
+  "rojo": [
+   "147"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "cifra": {
+      "cifra": "147 h",
+      "texto": "al año en el autobús de la facultad",
+      "nota": "Casi cuatro semanas laborales."
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "lista_k": {
+      "items": [
+       "Sara, 21 años, Sevilla",
+       "Termina ADE",
+       "¿Máster de 9.000 € o trabajar ya?"
+      ],
+      "titulo": null,
+      "ritmo": 0.7
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "El libro hace la cuenta con ella.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "cifra": {
+    "cifra": "147 h",
+    "texto": "al año en el autobús",
+    "nota": ""
+   }
+  },
+  "descripcion": "Sara calcula que pasa unas 147 horas al año en el autobús de la facultad, casi cuatro semanas laborales. Es uno de los cuatro personajes de «Haz la cuenta» (ficticios, cifras ilustrativas). ¿Cuántas horas pasas tú en el transporte? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k06",
+  "libro": "cuenta",
+  "slug": "merece_una_cuenta",
+  "titulo": "3 preguntas para saber si una decisión merece una cuenta",
+  "gancho": "¿TU DECISIÓN MERECE UNA CUENTA?",
+  "rojo": [
+   "CUENTA?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_k": {
+      "items": [
+       "¿Es cara?",
+       "¿Es difícil de deshacer?",
+       "¿Se repite?"
+      ],
+      "titulo": "3 PREGUNTAS",
+      "ritmo": 0.7
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "Si dices sí a una,",
+       "haz la cuenta."
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Un lápiz, el reverso de un tique y cinco minutos.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "lista_k": {
+    "items": [
+     "¿Es cara?",
+     "¿Es difícil de deshacer?",
+     "¿Se repite?"
+    ],
+    "titulo": "3 PREGUNTAS",
+    "ritmo": 0.7
+   }
+  },
+  "descripcion": "Tres preguntas para saber si una decisión merece una cuenta: ¿es cara?, ¿es difícil de deshacer?, ¿se repite? Si la respuesta es sí, saca el lápiz. «Haz la cuenta», de Teo Larrea.\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k07",
+  "libro": "cuenta",
+  "slug": "metodo_cuenta",
+  "titulo": "El método CUENTA: seis pasos para cualquier decisión",
+  "gancho": "SEIS PASOS PARA CUALQUIER DECISIÓN",
+  "rojo": [
+   "SEIS"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_k": {
+      "items": [
+       "Concreta",
+       "Une opciones",
+       "Estima",
+       "Numera",
+       "Trampas",
+       "Actúa"
+      ],
+      "titulo": "MÉTODO CUENTA",
+      "ritmo": 0.5
+     }
+    },
+    "dur": 5.5,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Basta con sumar, restar, multiplicar y un porcentaje.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "lista_k": {
+    "items": [
+     "Concreta",
+     "Une opciones",
+     "Estima",
+     "Numera",
+     "Trampas",
+     "Actúa"
+    ],
+    "titulo": "MÉTODO CUENTA",
+    "ritmo": 0.5
+   }
+  },
+  "descripcion": "Concreta, Une opciones, Estima, Numera, Trampas, Actúa. El método CUENTA convierte cualquier decisión en números aproximados y te enseña también lo que el número no ve. ¿Qué decisión llevas semanas dándole vueltas? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k08",
+  "libro": "cuenta",
+  "slug": "alquilar_es_tirar_dinero",
+  "titulo": "«Alquilar es tirar el dinero». ¿Seguro?",
+  "gancho": "«ALQUILAR ES TIRAR EL DINERO». ¿SEGURO?",
+  "rojo": [
+   "¿SEGURO?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "comparar": {
+      "a": [
+       "Comprar",
+       "Lo que todos dicen"
+      ],
+      "b": [
+       "Seguir de alquiler",
+       "Lo que dicen los números"
+      ],
+      "gana": null
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "lista_k": {
+      "items": [
+       "Javier y Nuria, Zaragoza",
+       "Dos hijos, de alquiler",
+       "80.000 € ahorrados"
+      ],
+      "titulo": null,
+      "ritmo": 0.7
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "El libro hace la cuenta con ellos. Sin prejuicios.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "comparar": {
+    "a": [
+     "Comprar",
+     "Lo que todos dicen"
+    ],
+    "b": [
+     "Seguir de alquiler",
+     "Lo que dicen los números"
+    ],
+    "gana": null
+   }
+  },
+  "descripcion": "Javier y Nuria tienen dos hijos, viven de alquiler y han ahorrado 80.000 €. Todo el mundo les dice que alquilar es tirar el dinero. En «Haz la cuenta» lo comparan con números sencillos (personajes ficticios, cifras ilustrativas). ¿Tú qué harías? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k09",
+  "libro": "cuenta",
+  "slug": "dos_ofertas",
+  "titulo": "Dos ofertas de trabajo: una paga más, la otra te da tiempo",
+  "gancho": "UNA PAGA MÁS. LA OTRA TE DA TIEMPO.",
+  "rojo": [
+   "TIEMPO."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "comparar": {
+      "a": [
+       "Oferta A",
+       "Paga más"
+      ],
+      "b": [
+       "Oferta B",
+       "Más tiempo libre"
+      ],
+      "gana": null
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "¿Cuánto vale",
+       "tu tiempo libre?"
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Irene tiene una semana para contestar.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "comparar": {
+    "a": [
+     "Oferta A",
+     "Paga más"
+    ],
+    "b": [
+     "Oferta B",
+     "Más tiempo libre"
+    ],
+    "gana": null
+   }
+  },
+  "descripcion": "Irene, 29 años, tiene dos ofertas de trabajo: una paga más y la otra le da más tiempo. ¿Cómo se compara dinero con tiempo? «Haz la cuenta» lo resuelve paso a paso (personaje ficticio). ¿Cuál elegirías tú? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k10",
+  "libro": "cuenta",
+  "slug": "no_decide_por_ti",
+  "titulo": "La cuenta no decide por ti",
+  "gancho": "LA CUENTA NO DECIDE POR TI",
+  "rojo": [
+   "TI"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "Lo que el número",
+       "no ve"
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Te enseña qué es lo que te cuesta decidir.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "servilleta": {
+    "lineas": [
+     "Lo que el número",
+     "no ve"
+    ],
+    "circulo": 1
+   }
+  },
+  "descripcion": "«La cuenta no decide por ti: te enseña qué es lo que te cuesta decidir.» Cada capítulo de «Haz la cuenta» termina con «Lo que el número no ve»: la parte de la decisión que no cabe en un número.\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "k11",
+  "libro": "cuenta",
+  "slug": "lapiz_tique_cinco_minutos",
+  "titulo": "Un lápiz, el reverso de un tique y cinco minutos",
+  "gancho": "UN LÁPIZ, UN TIQUE Y 5 MINUTOS",
+  "rojo": [
+   "5"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "tique": {
+      "items": [
+       [
+        "Pan",
+        "1,20"
+       ],
+       [
+        "Café",
+        "1,80"
+       ],
+       [
+        "Fruta",
+        "3,40"
+       ]
+      ],
+      "total": "6,40",
+      "nota": "haz la cuenta"
+     }
+    },
+    "dur": 4.6,
+    "texto": "Así se toman mejor las decisiones grandes.",
+    "pos": 0.15
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Deja de decidir a ojo.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "tique": {
+    "items": [
+     [
+      "Pan",
+      "1,20"
+     ],
+     [
+      "Café",
+      "1,80"
+     ],
+     [
+      "Fruta",
+      "3,40"
+     ]
+    ],
+    "total": "6,40"
+   }
+  },
+  "descripcion": "No hace falta saber matemáticas: con un lápiz, el reverso de un tique y cinco minutos, cualquier decisión importante se ve de otra manera. «Haz la cuenta»: 29 capítulos, 87 ejercicios con solución y plantillas.\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
+ },
+ {
+  "id": "k12",
+  "libro": "cuenta",
+  "slug": "cuentas_de_bolsillo",
+  "titulo": "12 cuentas de bolsillo para la calculadora del móvil",
+  "gancho": "12 CUENTAS PARA LA CALCULADORA DEL MÓVIL",
+  "rojo": [
+   "12"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_k": {
+      "items": [
+       "El coste por uso",
+       "Tu hora real",
+       "El valor esperado",
+       "La regla del 72",
+       "El coste total de una deuda",
+       "La matriz de decisión"
+      ],
+      "titulo": "CUENTAS DE BOLSILLO",
+      "ritmo": 0.55
+     }
+    },
+    "dur": 5.5,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 3.7,
+    "texto": "Y seis más, en el libro.",
+    "pos": 0.88
+   }
+  ],
+  "portada": {
+   "lista_k": {
+    "items": [
+     "El coste por uso",
+     "Tu hora real",
+     "El valor esperado"
+    ],
+    "titulo": "CUENTAS DE BOLSILLO",
+    "ritmo": 0.7
+   }
+  },
+  "descripcion": "El coste por uso, tu hora real, el valor esperado, la regla del 72, el coste total de una deuda, la matriz de decisión… 12 cuentas que se hacen con la calculadora del móvil. ¿Cuál te haría falta hoy? 👇\n\nCifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ]
  }
 ]

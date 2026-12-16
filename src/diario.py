@@ -15,17 +15,26 @@ ESTADO = os.path.join(ROOT, 'estado.json')
 
 CTA = '📖 «Nadie se va del todo», thriller y ciencia ficción de Teo Larrea. Tapa blanda y Kindle en Amazon. 🔗 Enlace en la bio.'
 AVISO = 'Obra de ficción inspirada en los relatos y leyendas sobre el Área 51.'
-LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas', 'hiper']
+LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas', 'leas', 'hiper', 'cuenta']
 CTA_COL = {
     'abras': '📖 «No abras este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'mires': '📖 «No mires este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'creas': '📖 «No creas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'elijas': '📖 «No elijas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
+    'leas': '📖 «No leas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
+    'cuenta': '📖 «Haz la cuenta», de Teo Larrea. El método práctico para resolver los problemas de tu vida con números sencillos.',
     'hiper': '📖 «Cómo sobrevivir emocionalmente a la era de la hiperconexión», de Teo Larrea. Claves prácticas para proteger tu mente, tu atención y tus vínculos.',
 }
 CTA_FIN = 'Disponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔗 Enlace en la bio.'
 CTA_FIN_LIBRO = {'hiper': 'Disponible en Amazon, en Kindle y en tapa blanda. 🔗 Enlace en la bio.'}
 TAGS_COL = ['libros', 'novela interactiva', 'booktok', 'teo larrea', 'libros prohibidos', 'thriller psicologico']
+# Hashtags fijos (decisión del autor): solo estos 5 en TikTok y YouTube Shorts, según el tipo de libro.
+HASHTAGS = {'hiper': '#desconexiondigital #saludmental #bienestaremocional #mindfulness #libros',
+            'cuenta': '#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros'}
+HASHTAGS_FICCION = '#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros'
+
+
+def hashtags(idea): return HASHTAGS.get(libro_de(idea), HASHTAGS_FICCION)
 
 
 def libro_de(idea): return idea.get('libro', 'nadie')
@@ -38,7 +47,7 @@ def cargar_estado():
 
 
 def fondo(spec, dur):
-    import series as S, coleccion as C, hiper
+    import series as S, coleccion as C, hiper, leas, cuenta
     if C.es_fondo(spec):
         return C.fondo(spec)
     if isinstance(spec, str):
@@ -100,7 +109,7 @@ def variantes(idea, evitar=()):
 
 
 def generar(ideas_sel, todas):
-    import series as S, coleccion as C
+    import series as S, coleccion as C, leas, cuenta as CU
     hoy = datetime.date.today().isoformat()
     out = os.path.join(os.environ['TRABAJO'], 'salida', hoy); os.makedirs(out, exist_ok=True)
     man = []; usados = []
@@ -118,6 +127,8 @@ def generar(ideas_sel, todas):
             if libro == 'hiper':
                 import hiper as HP
                 spec['cierre'] = HP.asegurar_cierres(); spec['cinta'] = HP.TERRA
+            elif libro == 'cuenta':
+                spec['cierre'] = CU.asegurar_cierres(); spec['cinta'] = CU.AZUL
             else:
                 spec['cierre'] = C.asegurar_cierres(libro)
         S.render_video(num, spec); S.assemble(num, spec)
@@ -126,15 +137,17 @@ def generar(ideas_sel, todas):
         cov = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.jpg')
         if libro == 'nadie':
             portada(idea, num, cov)
-            texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{idea["hashtags"]}'
+            texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
             tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
         else:
             if libro == 'hiper':
                 import hiper as HP
                 HP.portada(idea, cov)
+            elif libro == 'cuenta':
+                CU.portada(idea, cov)
             else:
                 C.portada(idea, cov)
-            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{CTA_FIN_LIBRO.get(libro, CTA_FIN)}\n\n{idea["hashtags"]}'
+            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{CTA_FIN_LIBRO.get(libro, CTA_FIN)}\n\n{hashtags(idea)}'
             tags = idea.get('tags_youtube', TAGS_COL)
         man.append(dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
                         titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'),

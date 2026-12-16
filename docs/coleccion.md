@@ -17,7 +17,8 @@
    - Habla al lector de tú.
    - **No son libros de terror:** nunca uses el miedo como gancho. Son thrillers psicológicos interactivos con mucha emoción humana.
 6. **Reseñas:** nunca inventes opiniones ni reseñas de lectores.
-7. **Libros no publicados:** «No leas este libro» todavía no se anuncia. «No elijas este libro» ya está publicado (sección 4).
+7. **Los cinco libros están publicados.** «No leas este libro» (sección 5) cierra la colección.
+8. **Hashtags:** en TikTok y YouTube Shorts se usan solo estos 5, iguales para toda la colección: #booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros. Los que aparecen en cada sección son históricos.
 
 ## Ficha común
 - Novela interactiva en segunda persona, con fragmentos numerados («ve al N»). El lector toma decisiones, juega y responde, y el libro le devuelve esas decisiones más adelante.
@@ -155,3 +156,29 @@
 - **Estudios citables:** orden de las opciones (Mantonakis y otros, 2009); compromiso previo (Freedman y Fraser, 1966); marco (Tversky y Kahneman, 1981); ancla (Tversky y Kahneman, 1974); señuelo (Huber, Payne y Puto, 1982; más débil con productos reales); opción por defecto (Johnson y Goldstein, 2003); ceguera a la elección (Johansson, Hall, Sikström y Olsson, 2005; Hall y otros, 2010 y 2012); prueba social (Cialdini, 1984).
 - **Frases:** «YA SÉ LO QUE VAS A ELEGIR. ELIGE IGUALMENTE.» · «Yo no adivino. Calculo. Que desde fuera parezca lo mismo no es culpa mía.» · «Tú no sabes lo que va a elegir la gente. Tú sabes cómo se lo has preguntado.» · «Esa máquina no adivina, sobrino. Esa máquina decide.» · «Yo no le pregunto a las máquinas.» · «Prefieren perder eligiendo que ganar sin elegir.» · «La gente no venía a saber. Venía a descansar.» · «Las palabras con que se pregunta algo son la mitad de la respuesta.»
 - **Hashtags:** #NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados
+
+## 5. NO LEAS ESTE LIBRO (`leas`)
+- **Subtítulo:** *Nadie es una sola historia.* Libros prohibidos n.º 5, el último de la colección. En Amazon, en Kindle y en tapa blanda; incluido en Kindle Unlimited. Se lee por separado y no destripa los cuatro anteriores.
+- **Tema:** la identidad: las historias que nos contamos sobre quiénes somos y los retratos que hacemos de los demás con muy pocas pistas.
+- **Formato:** 125 fragmentos numerados («ve al N»), en papel y en Kindle. No hace falta escribir nada. Apéndice con los estudios reales y consejos prácticos.
+- **Premisa:** Nochevieja de 2026. La Biblioteca Municipal de Valdecierva (ciudad inventada, la misma de «No mires este libro») cierra para siempre. En el carro de expurgo, el de los libros que se tiran por estar estropeados, quedan cuatro ejemplares de préstamo gastados, con esquinas dobladas, subrayados a lápiz y un aro de café: los cuatro primeros libros prohibidos. Esa noche, por primera vez, sus narradores hablan juntos.
+- **Las cuatro voces:**
+  - **el Primero** (el libro de «No abras»): un tahúr educado que recuerda todo lo que le escriben;
+  - **la cámara** (de «No mires»): paciente y exacta, «Yo no recuerdo. Yo fijo.»;
+  - **Julián** (de «No creas»): timador retirado y vanidoso, que avisa de que esa noche mentirá una vez;
+  - **ORÁCULO** (de «No elijas»): una máquina orgullosa, «Yo no adivino. Calculo.».
+- **El misterio:** los cuatro libros tuvieron el mismo último lector, el **socio 0417**, al que llaman **«R.»**. Se los llevó uno detrás de otro durante el año, los llenó de huellas y dejó dentro del último una **carta sin enviar**. Cada voz hace su retrato de R. y ninguno coincide. **Tú tienes las fichas** (cartulinas de préstamo, sellos, papeles de biblioteca) y decides a quién crees. Al final, el libro te devuelve las elecciones que hiciste.
+- **Qué hace el lector:**
+  - decide por qué ha abierto un libro que le dice que no lo lea;
+  - da a cada retrato de R. de 0 a 3 rayas de convicción;
+  - elige qué retrato cree, o ninguno;
+  - se explica por qué eligió lo que eligió;
+  - calcula cuánto ha cambiado en diez años y cuánto cree que cambiará;
+  - busca su propia frase «yo no sirvo para…».
+- **NO REVELAR NUNCA (obligatorio):** no digas ni insinúes quién es R., qué hay en la carta, cómo termina la noche ni ninguna pista concreta de las fichas (horas, iniciales, direcciones, billetes). Prohibidas frases como «la respuesta está más cerca de lo que crees», «está delante de sus narices» o «R. trabaja allí». En redes no uses las fichas del libro: dibuja fichas genéricas.
+- **Estudios citables:**
+  - las razones que se fabrican después (Nisbett y Wilson, 1977; el experimento de las medias idénticas);
+  - la ilusión del fin de la historia (Quoidbach, Gilbert y Wilson, 2013; más de 19.000 personas de 18 a 68 años);
+  - el efecto foco (Gilovich, Medvec y Savitsky, 2000; la camiseta: creían que se fijaría la mitad de la sala y se fijó una cuarta parte);
+  - la identidad narrativa (McAdams, 2001).
+- **Frases:** «No nos leas. Ya nos han leído.» · «Nadie es una sola historia.» · «Un libro siempre está donde lo abren.» · «Un retrato siempre se parece un poco al pintor.» · «Las razones salen solas. Ese es el problema.» · «La historia de uno siempre parece terminar hoy.» · «Hasta ahora.» · «Esta noche voy a mentir una vez.» (Julián)
