@@ -214,26 +214,26 @@ def capa_gancho(spec, est):
     hf, hs = spec.get('hook_font', (BEBAS, 118)); red = spec.get('red', ()); y = AH * 0.25
     g = est.get('gancho', 'banda')
     if g == 'cinta':
-        return _capa(overlay(spec['hook'], hf, hs, y, color=(246, 242, 234), red_words=red, red_col=(18, 16, 16)), 0.15, np.array(spec.get('cinta', (200, 33, 28)), np.float32) / 255)
+        return _capa(overlay(spec['hook'], hf, hs, y, color=(246, 242, 234), red_words=red, red_col=(18, 16, 16)), 0.0, np.array(spec.get('cinta', (200, 33, 28)), np.float32) / 255, fade=False)
     if g == 'palabras':
         pal = spec['hook'].split(); fr = []
-        for k in range(1, len(pal) + 1):
-            fr.append((0.1 + 0.16 * (k - 1), overlay(' '.join(pal[:k]), hf, hs, y, red_words=red)))
-        return dict(frames=fr, t0=0.1, tint=None, fade=False)
-    return _capa(overlay(spec['hook'], hf, hs, y, red_words=red), 0.15)
+        for j, k in enumerate(range(2, len(pal) + 2, 2)):
+            fr.append((0.12 * j, overlay(' '.join(pal[:min(k, len(pal))]), hf, hs, y, red_words=red)))
+        return dict(frames=fr, t0=0.0, tint=None, fade=False)
+    return _capa(overlay(spec['hook'], hf, hs, y, red_words=red), 0.0, fade=False)
 
 
 def capa_texto(line, pos, est):
     y = AH * pos; tx = est.get('texto', 'pagi')
     if tx == 'anton':
         import coleccion as C
-        return _capa(overlay(line.upper(), C.ANTON, 64, y, maxw=860, gap=1.18), 0.45)
+        return _capa(overlay(line.upper(), C.ANTON, 74, y, maxw=900, gap=1.16), 0.25)
     if tx == 'maquina':
         fr = []; n = len(line); paso = 3
         for k in list(range(paso, n, paso)) + [n]:
-            fr.append((0.4 + k / 32, overlay(line[:k], T.COURB, 56, y, maxw=860, gap=1.2)))
-        return dict(frames=fr, t0=0.4, tint=None, fade=False)
-    return _capa(overlay(line, PAGI, 62, y, maxw=840), 0.5)
+            fr.append((0.2 + k / 40, overlay(line[:k], T.COURB, 62, y, maxw=900, gap=1.2)))
+        return dict(frames=fr, t0=0.2, tint=None, fade=False)
+    return _capa(overlay(line, PAGI, 72, y, maxw=900), 0.25)
 
 
 def _zoom(a, z):
@@ -259,7 +259,7 @@ def render_video(vid, spec):
     e.p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                             '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
                             '-pix_fmt', 'yuv420p', e.tmp], stdin=subprocess.PIPE)
-    fi = 0; ns = len(spec['shots'])
+    fi = 0; ns = len(spec['shots']); prev = None
     for si, (bgf, dur, line) in enumerate(spec['shots']):
         fn = bgf()
         layers = []
@@ -271,14 +271,18 @@ def render_video(vid, spec):
         for i in range(n):
             t = i / FPS; u = i / max(1, n - 1)
             bg = fn(u, t)
-            if trans == 'zoom' and si > 0: bg = _zoom(bg, 1 + 0.12 * (1 - T.ease(t / 0.45)))
+            # Empuje lento y continuo: la imagen nunca está quieta del todo.
+            z = 1 + 0.045 * u
+            if trans == 'zoom' and si > 0: z += 0.12 * (1 - T.ease(t / 0.45))
+            bg = _zoom(bg, z)
             a = compose2(bg, layers, t)
-            if trans == 'fundido' or si == 0:
-                fade = min(1.0, (t + 0.001) / 0.25, (dur - t) / 0.25 if (trans == 'fundido' or ultimo) else 1.0)
-            else:
-                fade = min(1.0, (dur - t) / 0.25) if ultimo else 1.0
-                if trans == 'corte' and i < 3: a = a + (0.35, 0.18, 0.06)[i]
-            e.write(T.out_frame(a, fi, fade)); fi += 1
+            if si > 0 and prev is not None:
+                if trans == 'fundido' and t < 0.3:
+                    k = T.ease(t / 0.3); a = prev * (1 - k) + a * k      # encadenado, sin pasar por negro
+                elif trans == 'corte' and i < 3:
+                    a = a + (0.35, 0.18, 0.06)[i]
+            if i == n - 1: prev = a
+            e.write(T.out_frame(a, fi, 1.0)); fi += 1
     e.close()
 
 
@@ -322,19 +326,33 @@ def make_audio(vid, spec, total, title_at):
 E = os.path.join(T.A_, 'escenas')
 
 
+# Cierre corto: la cubierta (2 s) y la llamada a la acción (2,6 s), sin los fundidos a negro de las escenas.
+CORTES_CIERRE = [(0.35, 2.35), (0.3, 2.9)]
+
+
+def _recorte(src, a, b):
+    dst = os.path.join(OUT, 'cierre_' + os.path.basename(src))
+    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-ss', str(a), '-i', src, '-t', str(b - a), '-an',
+                        '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', str(FPS), dst], check=True)
+    return dst
+
+
 def assemble(vid, spec):
     total_body = sum(d for _, d, _ in spec['shots'])
-    total = total_body + 0.8 + 5.0 + 4.0
+    escenas = [c for c in (spec.get('cierre') or [f'{E}/a20.mp4', f'{E}/a21.mp4', f'{E}/b22.mp4']) if not c.endswith('a20.mp4')][-2:]
+    cortes_c = [((1.2, 3.2) if os.path.basename(c) == 'a21.mp4' else ab) for c, ab in zip(escenas, CORTES_CIERRE)]  # el título de Nadie entra despacio
+    cierre = [_recorte(c, a, b) for c, (a, b) in zip(escenas, cortes_c)]
+    total = total_body + sum(b - a for a, b in cortes_c)
     if spec.get('musica'):
         import musica as Mu
         from scipy.io import wavfile
         cortes = list(np.cumsum([d for _, d, _ in spec['shots']])[:-1])
-        S = Mu.pista(spec['musica'], vid * 7919 + len(spec['slug']), total, total_body + 0.8, cortes)
+        S = Mu.pista(spec['musica'], vid * 7919 + len(spec['slug']), total, total_body, cortes)
         wavfile.write(f'{OUT}/v{vid:02d}.wav', Mu.SR, (S * 32767).astype(np.int16))
     else:
-        make_audio(vid, spec, total, total_body + 0.8)
+        make_audio(vid, spec, total, total_body)
     lst = f'{OUT}/v{vid:02d}.txt'
-    cierre = spec.get('cierre') or [f'{E}/a20.mp4', f'{E}/a21.mp4', f'{E}/b22.mp4']
     open(lst, 'w').write(f"file 'v{vid:02d}_body.mp4'\n" + ''.join(f"file '{c}'\n" for c in cierre))
     final = f'{OUT}/TikTok_{vid:02d}_{spec["slug"]}.mp4'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', f'{OUT}/v{vid:02d}.wav',
