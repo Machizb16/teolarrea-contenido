@@ -115,7 +115,7 @@ def generar(ideas_sel, todas):
     man = []; usados = []
     for idea in ideas_sel:
         libro = libro_de(idea)
-        est = variantes(idea, usados); usados.append(est)
+        est = variantes(idea, usados[-2:]); usados.append(est)   # con más de 3 piezas solo se evita repetir con las dos anteriores
         num = [i['id'] for i in todas].index(idea['id']) + 1
         spec = dict(slug=idea['slug'], hook=idea['gancho'], red=tuple(r.strip('.,:;¿?¡!«»').upper() for r in idea.get('rojo', [])),
                     pos=[p.get('pos') for p in idea['planos']],
