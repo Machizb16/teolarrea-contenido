@@ -19,6 +19,7 @@ POR_LIBRO = {
     'hiper': ['piano', 'ambiente', 'lofi'],
     'leas': ['piano', 'ambiente', 'pulso', 'lofi'],
     'cuenta': ['pizzicato', 'lofi', 'piano'],
+    'tequiero': ['piano', 'ambiente', 'pulso', 'cine'],
 }
 
 

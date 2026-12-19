@@ -7777,5 +7777,785 @@
    "libros",
    "teo larrea"
   ]
+ },
+ {
+  "id": "t01",
+  "libro": "tequiero",
+  "slug": "numero_equivocado",
+  "titulo": "Él se equivocó de número. Ella contestó por educación.",
+  "gancho": "ÉL SE EQUIVOCÓ DE NÚMERO. ELLA CONTESTÓ POR EDUCACIÓN.",
+  "rojo": [
+   "EDUCACIÓN."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "Hola, Marisa. ¿Llegaste bien al hotel?"
+       ],
+       [
+        "yo",
+        "Creo que se ha equivocado de número."
+       ],
+       [
+        "el",
+        "Vaya, perdona. Qué vergüenza. Que tengas muy buena noche."
+       ]
+      ]
+     }
+    },
+    "dur": 5.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "escribiendo": {}
+    },
+    "dur": 4.0,
+    "texto": "Y alguien, al otro lado del mundo, apuntó la hora.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 3.7,
+    "texto": "Una estafa del amor contada desde los dos lados de la pantalla.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "chat": {
+    "mensajes": [
+     [
+      "el",
+      "Hola, Marisa. ¿Llegaste bien al hotel?"
+     ],
+     [
+      "yo",
+      "Creo que se ha equivocado de número."
+     ],
+     [
+      "el",
+      "Vaya, perdona. Qué vergüenza. Que tengas muy buena noche."
+     ]
+    ]
+   }
+  },
+  "descripcion": "Un mensaje que no era para ella. Una respuesta por cortesía. Una disculpa demasiado amable. Así empieza «Te quiero, envíame dinero», el primer thriller de la colección Crímenes de hoy.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t02",
+  "libro": "tequiero",
+  "slug": "contestarias",
+  "titulo": "¿Contestarías a un mensaje de un número equivocado?",
+  "gancho": "¿CONTESTARÍAS A UN NÚMERO EQUIVOCADO?",
+  "rojo": [
+   "EQUIVOCADO?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "Hola, Marisa. ¿Llegaste bien al hotel?"
+       ],
+       [
+        "yo",
+        "Creo que se ha equivocado de número."
+       ],
+       [
+        "el",
+        "Vaya, perdona. Qué vergüenza. Que tengas muy buena noche."
+       ]
+      ]
+     }
+    },
+    "dur": 5.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "escribiendo": {}
+    },
+    "dur": 3.4,
+    "texto": "Inés contestó. Por educación.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 3.7,
+    "texto": "¿Y tú? Te leo en comentarios.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "chat": {
+    "mensajes": [
+     [
+      "el",
+      "Hola, Marisa. ¿Llegaste bien al hotel?"
+     ],
+     [
+      "yo",
+      "Creo que se ha equivocado de número."
+     ],
+     [
+      "el",
+      "Vaya, perdona. Qué vergüenza. Que tengas muy buena noche."
+     ]
+    ]
+   }
+  },
+  "descripcion": "Contestar por educación no es un error. Pero muchas estafas románticas empiezan exactamente así: con un mensaje «equivocado» y una disculpa encantadora. ¿Tú contestarías? 👇\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t03",
+  "libro": "tequiero",
+  "slug": "nunca_viene",
+  "titulo": "Señal de alarma: nunca hay una cita en persona",
+  "gancho": "SIEMPRE ESTÁ A PUNTO DE VENIR",
+  "rojo": [
+   "VENIR"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "yo",
+        "¿Cuándo vienes por fin?"
+       ],
+       [
+        "el",
+        "Este mes imposible, cariño. Me han alargado el turno."
+       ],
+       [
+        "yo",
+        "Otra vez…"
+       ],
+       [
+        "el",
+        "Te lo compensaré. Te lo prometo."
+       ]
+      ]
+     }
+    },
+    "dur": 6.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 1,
+      "titulo": "Nunca hay una cita en persona",
+      "texto": "Siempre surge un imprevisto justo antes de veros."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 1,
+    "titulo": "Nunca hay una cita en persona",
+    "texto": ""
+   }
+  },
+  "descripcion": "Señal de alarma n.º 1: la cita en persona nunca llega. Un turno que se alarga, un vuelo cancelado, un problema de última hora. «Daniel» siempre está a punto de venir. Si te suena, para y habla con alguien de confianza.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t04",
+  "libro": "tequiero",
+  "slug": "otra_app",
+  "titulo": "Señal de alarma: te pide cambiar de app",
+  "gancho": "«AQUÍ SE CORTA MUCHO. ¿HABLAMOS POR OTRA APP?»",
+  "rojo": [
+   "APP?»"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "Aquí se me corta mucho la conexión."
+       ],
+       [
+        "el",
+        "¿Hablamos por otra app? Es más privada."
+       ],
+       [
+        "yo",
+        "Vale, como quieras."
+       ]
+      ]
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 2,
+      "titulo": "Te pide cambiar de app",
+      "texto": "Y a menudo, que no se lo cuentes a nadie."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 2,
+    "titulo": "Te pide cambiar de app",
+    "texto": ""
+   }
+  },
+  "descripcion": "Señal de alarma n.º 2: te pide pasar la conversación a otra aplicación «más privada». Una conversación que se esconde es una conversación que nadie puede ver contigo.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t05",
+  "libro": "tequiero",
+  "slug": "inversion",
+  "titulo": "Señal de alarma: aparece una inversión",
+  "gancho": "CUANDO EL AMOR TRAE UNA INVERSIÓN",
+  "rojo": [
+   "INVERSIÓN"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "Hoy he tenido un buen día con mis inversiones."
+       ],
+       [
+        "yo",
+        "Yo de eso no entiendo nada."
+       ],
+       [
+        "el",
+        "Si quieres, un día te enseño. Sin prisa."
+       ]
+      ]
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 3,
+      "titulo": "Aparece una inversión",
+      "texto": "Si quien te quiere te habla de rentabilidades, desconfía."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 3,
+    "titulo": "Aparece una inversión",
+    "texto": ""
+   }
+  },
+  "descripcion": "Señal de alarma n.º 3: en mitad de la relación aparece una inversión. Primero solo se menciona; luego llega la prisa. No es asesoramiento financiero: es una señal para parar y consultar con tu banco.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t06",
+  "libro": "tequiero",
+  "slug": "no_se_lo_cuentes",
+  "titulo": "Señal de alarma: prisa y secreto",
+  "gancho": "«NO SE LO CUENTES A NADIE»",
+  "rojo": [
+   "NADIE»"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "No se lo cuentes a nadie todavía. Es nuestro."
+       ],
+       [
+        "el",
+        "Y tiene que ser hoy, Inés."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 4,
+      "titulo": "Hay prisa o secreto",
+      "texto": "Lo urgente y lo secreto juntos son la señal más clara."
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 3.7,
+    "texto": "Cuéntaselo a alguien. Siempre.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 4,
+    "titulo": "Hay prisa o secreto",
+    "texto": ""
+   }
+  },
+  "descripcion": "Señal de alarma n.º 4: prisa y secreto a la vez. «No se lo cuentes a nadie» y «tiene que ser hoy» juntos son la combinación más peligrosa. Contárselo a alguien de confianza es la mejor protección.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t07",
+  "libro": "tequiero",
+  "slug": "oferta_de_trabajo",
+  "titulo": "Llegó por un trabajo de atención al cliente",
+  "gancho": "LLEGÓ POR UN TRABAJO DE ATENCIÓN AL CLIENTE",
+  "rojo": [
+   "CLIENTE"
+  ],
+  "planos": [
+   {
+    "fondo": "pantallas",
+    "dur": 4.0,
+    "texto": "Le quitaron el pasaporte en una gasolinera.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "pantallas",
+    "dur": 4.6,
+    "texto": "Ahora tiene una pantalla, un guion y un número de clienta. Si ella no paga, lo pagará él.",
+    "pos": 0.84
+   },
+   {
+    "fondo": {
+     "dato_t": {
+      "cifra": "300.000",
+      "texto": "personas de 66 países trabajan en centros de estafa, muchas captadas con ofertas de empleo falsas",
+      "fuente": "ONU, febrero de 2026"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.6,
+    "texto": null
+   }
+  ],
+  "portada": "pantallas",
+  "descripcion": "Álex llegó con una oferta de trabajo de atención al cliente. Según la ONU (febrero de 2026), al menos 300.000 personas de 66 países trabajan en centros de estafa, muchas captadas con ofertas de empleo falsas. «Te quiero, envíame dinero» cuenta también ese lado de la pantalla.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ],
+  "musica": "ambiente"
+ },
+ {
+  "id": "t08",
+  "libro": "tequiero",
+  "slug": "edad_mas_afectada",
+  "titulo": "La edad más afectada por los ciberdelitos en España",
+  "gancho": "¿QUIÉN CAE MÁS EN LOS FRAUDES ONLINE?",
+  "rojo": [
+   "FRAUDES"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "dato_t": {
+      "cifra": "51 a 65",
+      "texto": "años: el grupo de edad más afectado por los ciberdelitos en España en 2025",
+      "fuente": "Ministerio del Interior"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "dato_t": {
+      "cifra": "383.285",
+      "texto": "víctimas de fraudes informáticos en España en 2025",
+      "fuente": "Ministerio del Interior"
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 3.7,
+    "texto": "Inés tiene 53 años. Y no es ingenua.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "dato_t": {
+    "cifra": "51 a 65",
+    "texto": "años: el grupo de edad más afectado",
+    "fuente": "Ministerio del Interior"
+   }
+  },
+  "descripcion": "Según el Ministerio del Interior, en 2025 hubo en España 488.426 ciberdelitos; casi nueve de cada diez fueron fraudes informáticos, con 383.285 víctimas. El grupo más afectado: de 51 a 65 años. Le puede pasar a cualquiera. ¿Te lo esperabas? 👇\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t09",
+  "libro": "tequiero",
+  "slug": "si_sospechas",
+  "titulo": "Si sospechas de una estafa romántica, haz esto hoy",
+  "gancho": "SI SOSPECHAS, HAZ ESTO HOY",
+  "rojo": [
+   "HOY"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_t": {
+      "items": [
+       "Deja de pagar",
+       "Llama a tu banco",
+       "No borres nada",
+       "Denuncia",
+       "Llama al 017 del INCIBE"
+      ],
+      "titulo": "Si sospechas",
+      "ritmo": 0.6
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   },
+   {
+    "fondo": "ayuda",
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_t": {
+    "items": [
+     "Deja de pagar",
+     "Llama a tu banco",
+     "No borres nada",
+     "Denuncia"
+    ],
+    "titulo": "Si sospechas",
+    "ritmo": 0.7
+   }
+  },
+  "descripcion": "Si sospechas: deja de pagar, llama a tu banco, no borres nada y denuncia. La línea 017 del INCIBE es gratuita y confidencial, de 8:00 a 23:00 todos los días, también por WhatsApp (900 116 117) y Telegram (@INCIBE017); orienta, aunque no recoge denuncias. Guárdalo y compártelo.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "t10",
+  "libro": "tequiero",
+  "slug": "cebo_engorde_matanza",
+  "titulo": "Cebo. Engorde. Matanza.",
+  "gancho": "CEBO. ENGORDE. MATANZA.",
+  "rojo": [
+   "MATANZA."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_t": {
+      "items": [
+       "Cebo",
+       "Engorde",
+       "Matanza"
+      ],
+      "titulo": "Las tres partes del libro",
+      "ritmo": 0.8
+     }
+    },
+    "dur": 5.0,
+    "texto": "Son los nombres que usan los propios estafadores.",
+    "pos": 0.85
+   },
+   {
+    "fondo": {
+     "escribiendo": {}
+    },
+    "dur": 4.6,
+    "texto": "En 2024 INTERPOL pidió dejar de llamarlo «matanza del cerdo»: estigmatiza a las víctimas.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_t": {
+    "items": [
+     "Cebo",
+     "Engorde",
+     "Matanza"
+    ],
+    "titulo": "Las tres partes del libro",
+    "ritmo": 0.7
+   }
+  },
+  "descripcion": "«Te quiero, envíame dinero» tiene tres partes: Cebo, Engorde y Matanza, los nombres que usan los propios estafadores. INTERPOL pidió en 2024 dejar de usar la expresión «matanza del cerdo» porque estigmatiza a las víctimas. Nosotros hablamos de víctimas, no de cerdos.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
+ },
+ {
+  "id": "t11",
+  "libro": "tequiero",
+  "slug": "le_puede_pasar",
+  "titulo": "Por qué una estafa romántica le puede pasar a cualquiera",
+  "gancho": "LE PUEDE PASAR A CUALQUIERA",
+  "rojo": [
+   "CUALQUIERA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_t": {
+      "items": [
+       "Soledad: por fin alguien te escucha",
+       "Reciprocidad: te trata bien y quieres corresponder",
+       "Coste hundido: ya has dado tanto que parar duele"
+      ],
+      "titulo": "Tres razones, ninguna es ser tonta",
+      "ritmo": 0.9
+     }
+    },
+    "dur": 5.6,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 3.7,
+    "texto": "Le puede pasar a cualquiera. Y se puede reconocer.",
+    "pos": 0.9
+   }
+  ],
+  "portada": {
+   "lista_t": {
+    "items": [
+     "Soledad",
+     "Reciprocidad",
+     "Coste hundido"
+    ],
+    "titulo": "Le puede pasar a cualquiera",
+    "ritmo": 0.7
+   }
+  },
+  "descripcion": "No hace falta ser ingenua. La soledad, la reciprocidad (quieres devolver tanta amabilidad) y el coste hundido (ya has dado tanto que parar duele) le pasan a cualquiera. Por eso es tan importante reconocer las señales.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "t12",
+  "libro": "tequiero",
+  "slug": "siempre_un_imprevisto",
+  "titulo": "Siempre a punto de venir. Siempre con un imprevisto.",
+  "gancho": "«MAÑANA COJO EL VUELO. POR FIN.»",
+  "rojo": [
+   "FIN.»"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "chat": {
+      "mensajes": [
+       [
+        "el",
+        "Mañana cojo el vuelo. Por fin."
+       ],
+       [
+        "yo",
+        "¡No me lo creo!"
+       ],
+       [
+        "el",
+        "Inés… ha pasado algo en la aduana."
+       ]
+      ]
+     }
+    },
+    "dur": 5.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "escribiendo": {}
+    },
+    "dur": 3.8,
+    "texto": "Siempre a punto de venir. Siempre con un imprevisto.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "chat": {
+    "mensajes": [
+     [
+      "el",
+      "Mañana cojo el vuelo. Por fin."
+     ],
+     [
+      "yo",
+      "¡No me lo creo!"
+     ]
+    ]
+   }
+  },
+  "descripcion": "«Daniel» es amable, atento… y siempre está a punto de venir. Hasta que surge un imprevisto. «Te quiero, envíame dinero», de Teo Larrea: una estafa del amor contada desde los dos lados de la pantalla.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ]
  }
 ]
