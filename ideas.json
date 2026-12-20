@@ -2453,6 +2453,503 @@
   ]
  },
  {
+  "id": "a16",
+  "libro": "abras",
+  "slug": "trampas_vista",
+  "titulo": "Este libro te hace trampas delante de ti",
+  "gancho": "ESTE LIBRO TE HACE TRAMPAS. DELANTE DE TI.",
+  "rojo": [
+   "TRAMPAS."
+  ],
+  "planos": [
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "llave_carta",
+    "dur": 3.7,
+    "texto": "Y cuando termina, vacía la manga.",
+    "pos": 0.85
+   },
+   {
+    "fondo": {
+     "cubierta": "abras"
+    },
+    "dur": 3.7,
+    "texto": "Te explica cada truco que ha usado contigo.",
+    "pos": 0.9
+   }
+  ],
+  "portada": "llave_carta",
+  "descripcion": "El narrador de «No abras este libro» es el propio libro, con voz de tahúr educado: te hace trampas a la vista y luego te las explica una a una. ¿Las pillarías a tiempo? 👇",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a17",
+  "libro": "abras",
+  "slug": "ven_aqui",
+  "titulo": "Si no sabes dónde estás, ven aquí",
+  "gancho": "SI NO SABES DÓNDE ESTÁS, VEN AQUÍ",
+  "rojo": [
+   "AQUÍ"
+  ],
+  "planos": [
+   {
+    "fondo": "faro",
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Aquí."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Una frase del libro. Y una promesa.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": "Para no perderte entre fragmentos numerados.",
+    "pos": 0.75
+   }
+  ],
+  "portada": "faro",
+  "descripcion": "«Si en algún momento no sabes dónde estás, ven aquí.» En «No abras este libro» saltas de fragmento en fragmento… y el libro siempre te deja un faro encendido.",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a18",
+  "libro": "abras",
+  "slug": "imprenta",
+  "titulo": "Una imprenta donde cada letra se coloca a mano",
+  "gancho": "UNA IMPRENTA DONDE CADA LETRA SE COLOCA A MANO",
+  "rojo": [
+   "A MANO"
+  ],
+  "planos": [
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "Una casa de veraneo junto al faro de Cabo Silvo."
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Buena letra."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "«Lo que sí tengo es memoria. Y buena letra.»",
+    "pos": 0.3
+   }
+  ],
+  "portada": "tipos",
+  "descripcion": "Una vieja imprenta de composición a mano, una casa de veraneo y un faro que da tres destellos y una pausa. Así es el mundo (ficticio) de «No abras este libro».",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a19",
+  "libro": "abras",
+  "slug": "no_eres_lector",
+  "titulo": "No eres un lector. Eres parte de la historia.",
+  "gancho": "NO ERES UN LECTOR. ERES PARTE DE LA HISTORIA.",
+  "rojo": [
+   "PARTE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Tú decides."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "llave_carta",
+    "dur": 3.7,
+    "texto": "Novela interactiva en segunda persona.",
+    "pos": 0.85
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "Cada decisión cuenta. Y el libro la recuerda."
+   }
+  ],
+  "portada": {
+   "pagina": {
+    "notas": [
+     "Tú decides."
+    ]
+   }
+  },
+  "descripcion": "En «No abras este libro» no miras la historia desde fuera: decides, apuestas y eliges, y el libro te devuelve esas decisiones más adelante. ¿Te atreves a entrar?",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a20",
+  "libro": "abras",
+  "slug": "palabras_dulces",
+  "titulo": "12 palabras. ¿Cuál no estaba?",
+  "gancho": "12 PALABRAS. MÍRALAS BIEN.",
+  "rojo": [
+   "BIEN."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "palabras": [
+      "azúcar",
+      "caramelo",
+      "miel",
+      "pastel",
+      "chocolate",
+      "tarta",
+      "galleta",
+      "golosina",
+      "postre",
+      "almíbar",
+      "bombón",
+      "mermelada"
+     ]
+    },
+    "dur": 6.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "¿Estaba?"
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Sin mirar: ¿estaba la palabra DULCE?",
+    "pos": 0.3
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "Mucha gente diría que sí. No estaba."
+   }
+  ],
+  "portada": {
+   "palabras": [
+    "azúcar",
+    "caramelo",
+    "miel",
+    "pastel",
+    "chocolate",
+    "tarta",
+    "galleta",
+    "golosina",
+    "postre",
+    "almíbar",
+    "bombón",
+    "mermelada"
+   ]
+  },
+  "descripcion": "Con listas de palabras relacionadas, mucha gente «recuerda» una que nunca apareció: son los falsos recuerdos (Deese, 1959; Roediger y McDermott, 1995). ¿Tú la viste? 👇",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a21",
+  "libro": "abras",
+  "slug": "retrato_todos",
+  "titulo": "Este retrato vale para casi todos",
+  "gancho": "ESTE RETRATO VALE PARA CASI TODOS",
+  "rojo": [
+   "TODOS"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Eres exigente contigo.",
+       "Te gusta tener razón.",
+       "No siempre lo dices todo."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": "Es el retrato que vale para todos (Forer, 1949).",
+    "pos": 0.75
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "El libro lo usa contigo. Y luego te lo confiesa."
+   }
+  ],
+  "portada": {
+   "pagina": {
+    "notas": [
+     "Eres exigente contigo.",
+     "Te gusta tener razón."
+    ]
+   }
+  },
+  "descripcion": "Frases que parecen escritas para ti y le sirven a casi cualquiera: es el efecto Barnum o Forer (Forer, 1949). «No abras este libro» no lee la mente: juega contigo y después te enseña cómo. ¿Te has visto reflejado? 👇",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a22",
+  "libro": "abras",
+  "slug": "te_prohiben",
+  "titulo": "Libros que te prohíben algo",
+  "gancho": "LIBROS QUE TE PROHÍBEN ALGO",
+  "rojo": [
+   "PROHÍBEN"
+  ],
+  "planos": [
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cubierta": "abras"
+    },
+    "dur": 3.7,
+    "texto": "«No abras este libro». Colección Libros prohibidos.",
+    "pos": 0.9
+   },
+   {
+    "fondo": "llave_carta",
+    "dur": 3.7,
+    "texto": "Y en cuanto desobedeces, ya no te sueltan.",
+    "pos": 0.85
+   }
+  ],
+  "portada": "faro",
+  "descripcion": "«Libros que te prohíben algo. Y que, en cuanto desobedeces, ya no te sueltan.» Así es la colección Libros prohibidos. Cada libro se lee por separado. ¿Por cuál empezarías?",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a23",
+  "libro": "abras",
+  "slug": "no_te_gusta_leer",
+  "titulo": "Para quien dice que no le gusta leer",
+  "gancho": "PARA QUIEN DICE QUE NO LE GUSTA LEER",
+  "rojo": [
+   "NO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "numeros": {}
+    },
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": "Aquí no solo lees: decides, apuestas y juegas.",
+    "pos": 0.75
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Ve al 12."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Y saltas al fragmento que te toca.",
+    "pos": 0.3
+   }
+  ],
+  "portada": {
+   "numeros": {}
+  },
+  "descripcion": "Una novela interactiva en segunda persona: eliges un número, apuestas contra el libro, abres una puerta con una llave o con una carta. ¿A quién se la regalarías? Etiquétalo 👇",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a24",
+  "libro": "abras",
+  "slug": "tambien_kindle",
+  "titulo": "Sí, también se juega en Kindle",
+  "gancho": "SÍ, TAMBIÉN SE JUEGA EN KINDLE",
+  "rojo": [
+   "KINDLE"
+  ],
+  "planos": [
+   {
+    "fondo": "tipos",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Ve al fragmento 5."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Funciona igual en papel y en Kindle.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "Y no hace falta escribir en el libro."
+   }
+  ],
+  "portada": "tipos",
+  "descripcion": "Los Libros prohibidos se juegan con «ve al fragmento N», en tapa blanda o en Kindle, sin escribir nada en el libro. «No abras este libro» está incluido en Kindle Unlimited.",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
+  "id": "a25",
+  "libro": "abras",
+  "slug": "acaba_emocionando",
+  "titulo": "Un libro de trucos que acaba emocionándote",
+  "gancho": "UN LIBRO DE TRUCOS QUE ACABA EMOCIONÁNDOTE",
+  "rojo": [
+   "EMOCIONÁNDOTE"
+  ],
+  "planos": [
+   {
+    "fondo": "llave_carta",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pagina": {
+      "notas": [
+       "Un número.",
+       "Una apuesta.",
+       "Una llave."
+      ]
+     }
+    },
+    "dur": 3.7,
+    "texto": "Trucos de memoria, apuestas, una llave y una carta.",
+    "pos": 0.3
+   },
+   {
+    "fondo": "faro",
+    "dur": 3.7,
+    "texto": "Y, detrás, una historia muy humana."
+   }
+  ],
+  "portada": "llave_carta",
+  "descripcion": "«No abras este libro» empieza como un juego inquietante lleno de trucos que el libro te explica… y acaba siendo una historia muy humana y emotiva. ¿Te gustan los libros que te sorprenden así? 👇",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ]
+ },
+ {
   "id": "m01",
   "libro": "mires",
   "slug": "mira_10_segundos",
