@@ -213,27 +213,33 @@ def compose2(bg, layers, t):
 def capa_gancho(spec, est):
     hf, hs = spec.get('hook_font', (BEBAS, 118)); red = spec.get('red', ()); y = AH * 0.25
     g = est.get('gancho', 'banda')
+    claro = est.get('claro')   # (fondo de franja, color de texto, color de palabras rojas): franjas claras en vez de oscuras
+    kw = dict(color=tuple(claro[1]), red_col=tuple(claro[2])) if claro else {}
+    tint = np.array(claro[0], np.float32) / 255 if claro else None
     if g == 'cinta':
         return _capa(overlay(spec['hook'], hf, hs, y, color=(246, 242, 234), red_words=red, red_col=(18, 16, 16)), 0.0, np.array(spec.get('cinta', (200, 33, 28)), np.float32) / 255, fade=False)
     if g == 'palabras':
         pal = spec['hook'].split(); fr = []
         for j, k in enumerate(range(2, len(pal) + 2, 2)):
-            fr.append((0.12 * j, overlay(' '.join(pal[:min(k, len(pal))]), hf, hs, y, red_words=red)))
-        return dict(frames=fr, t0=0.0, tint=None, fade=False)
-    return _capa(overlay(spec['hook'], hf, hs, y, red_words=red), 0.0, fade=False)
+            fr.append((0.12 * j, overlay(' '.join(pal[:min(k, len(pal))]), hf, hs, y, red_words=red, **kw)))
+        return dict(frames=fr, t0=0.0, tint=tint, fade=False)
+    return _capa(overlay(spec['hook'], hf, hs, y, red_words=red, **kw), 0.0, tint, fade=False)
 
 
 def capa_texto(line, pos, est):
     y = AH * pos; tx = est.get('texto', 'pagi')
+    claro = est.get('claro')
+    kw = dict(color=tuple(claro[1])) if claro else {}
+    tint = np.array(claro[0], np.float32) / 255 if claro else None
     if tx == 'anton':
         import coleccion as C
-        return _capa(overlay(line.upper(), C.ANTON, 74, y, maxw=900, gap=1.16), 0.25)
+        return _capa(overlay(line.upper(), C.ANTON, 74, y, maxw=900, gap=1.16, **kw), 0.25, tint)
     if tx == 'maquina':
         fr = []; n = len(line); paso = 3
         for k in list(range(paso, n, paso)) + [n]:
-            fr.append((0.2 + k / 40, overlay(line[:k], T.COURB, 62, y, maxw=900, gap=1.2)))
-        return dict(frames=fr, t0=0.2, tint=None, fade=False)
-    return _capa(overlay(line, PAGI, 72, y, maxw=900), 0.25)
+            fr.append((0.2 + k / 40, overlay(line[:k], T.COURB, 62, y, maxw=900, gap=1.2, **kw)))
+        return dict(frames=fr, t0=0.2, tint=tint, fade=False)
+    return _capa(overlay(line, PAGI, 72, y, maxw=900, **kw), 0.25, tint)
 
 
 def _zoom(a, z):
@@ -282,7 +288,7 @@ def render_video(vid, spec):
                 elif trans == 'corte' and i < 3:
                     a = a + (0.35, 0.18, 0.06)[i]
             if i == n - 1: prev = a
-            e.write(T.out_frame(a, fi, 1.0)); fi += 1
+            e.write(T.out_frame(a, fi, 1.0, T.VIG_SUAVE if est.get('claro') else None)); fi += 1
     e.close()
 
 

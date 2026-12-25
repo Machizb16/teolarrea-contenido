@@ -15,7 +15,7 @@ ESTADO = os.path.join(ROOT, 'estado.json')
 
 CTA = '📖 «Nadie se va del todo», thriller y ciencia ficción de Teo Larrea. Tapa blanda y Kindle en Amazon. 🔗 Enlace en la bio.'
 AVISO = 'Obra de ficción inspirada en los relatos y leyendas sobre el Área 51.'
-LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas', 'leas', 'hiper', 'cuenta', 'tequiero']
+LIBROS = ['nadie', 'abras', 'mires', 'creas', 'elijas', 'leas', 'hiper', 'cuenta', 'tequiero', 'nosotros']
 CTA_COL = {
     'abras': '📖 «No abras este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'mires': '📖 «No mires este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
@@ -24,6 +24,7 @@ CTA_COL = {
     'leas': '📖 «No leas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.',
     'cuenta': '📖 «Haz la cuenta», de Teo Larrea. El método práctico para resolver los problemas de tu vida con números sencillos.',
     'tequiero': '📖 «Te quiero, envíame dinero», de Teo Larrea. Thriller psicológico de la colección Crímenes de hoy.',
+    'nosotros': '📖 «Expediente Nosotros», libro-juego para parejas: se escribe, se pega, se dibuja y se firma entre dos.',
     'hiper': '📖 «Cómo sobrevivir emocionalmente a la era de la hiperconexión», de Teo Larrea. Claves prácticas para proteger tu mente, tu atención y tus vínculos.',
 }
 CTA_FIN = 'Disponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔗 Enlace en la bio.'
@@ -32,7 +33,8 @@ TAGS_COL = ['libros', 'novela interactiva', 'booktok', 'teo larrea', 'libros pro
 # Hashtags fijos (decisión del autor): solo estos 5 en TikTok y YouTube Shorts, según el tipo de libro.
 HASHTAGS = {'hiper': '#desconexiondigital #saludmental #bienestaremocional #mindfulness #libros',
             'cuenta': '#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros',
-            'tequiero': '#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros'}
+            'tequiero': '#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros',
+            'nosotros': '#preguntasparaparejas #ideasparaparejas #planesenpareja'}   # su ficha pide 2 o 3, no 5
 HASHTAGS_FICCION = '#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros'
 
 
@@ -49,7 +51,7 @@ def cargar_estado():
 
 
 def fondo(spec, dur):
-    import series as S, coleccion as C, hiper, leas, cuenta, tequiero
+    import series as S, coleccion as C, hiper, leas, cuenta, tequiero, nosotros
     if C.es_fondo(spec):
         return C.fondo(spec)
     if isinstance(spec, str):
@@ -111,7 +113,7 @@ def variantes(idea, evitar=()):
 
 
 def generar(ideas_sel, todas):
-    import series as S, coleccion as C, leas, cuenta as CU, tequiero as TQ
+    import series as S, coleccion as C, leas, cuenta as CU, tequiero as TQ, nosotros as NS
     hoy = datetime.date.today().isoformat()
     out = os.path.join(os.environ['TRABAJO'], 'salida', hoy); os.makedirs(out, exist_ok=True)
     man = []; usados = []
@@ -133,6 +135,10 @@ def generar(ideas_sel, todas):
                 spec['cierre'] = CU.asegurar_cierres(); spec['cinta'] = CU.AZUL
             elif libro == 'tequiero':
                 spec['cierre'] = TQ.asegurar_cierres(); spec['cinta'] = TQ.ROJO
+            elif libro == 'nosotros':   # colores cálidos, sin fondos negros: franjas crema y letra de máquina
+                spec['cierre'] = NS.asegurar_cierres(); spec['cinta'] = NS.ROJO; spec['hook_font'] = (NS.COURB, 88)
+                est['claro'] = [NS.CREMA, NS.TINTA, NS.ROJO]
+                if est['texto'] == 'anton': est['texto'] = 'maquina'
             else:
                 spec['cierre'] = C.asegurar_cierres(libro)
         S.render_video(num, spec); S.assemble(num, spec)
@@ -151,9 +157,12 @@ def generar(ideas_sel, todas):
                 CU.portada(idea, cov)
             elif libro == 'tequiero':
                 TQ.portada(idea, cov)
+            elif libro == 'nosotros':
+                NS.portada(idea, cov)
             else:
                 C.portada(idea, cov)
-            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{CTA_FIN_LIBRO.get(libro, CTA_FIN)}\n\n{hashtags(idea)}'
+            fin = NS.cta_fin() if libro == 'nosotros' else CTA_FIN_LIBRO.get(libro, CTA_FIN)
+            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{fin}\n\n{hashtags(idea)}'
             tags = idea.get('tags_youtube', TAGS_COL)
         man.append(dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
                         titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'),

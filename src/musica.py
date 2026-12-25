@@ -20,6 +20,7 @@ POR_LIBRO = {
     'leas': ['piano', 'ambiente', 'pulso', 'lofi'],
     'cuenta': ['pizzicato', 'lofi', 'piano'],
     'tequiero': ['piano', 'ambiente', 'pulso', 'cine'],
+    'nosotros': ['piano', 'lofi', 'pizzicato'],
 }
 
 

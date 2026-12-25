@@ -9509,5 +9509,924 @@
    "booktok",
    "persuasion"
   ]
+ },
+ {
+  "id": "x01",
+  "libro": "nosotros",
+  "slug": "lo_primero",
+  "titulo": "¿Qué fue lo primero que te gustó de mí?",
+  "gancho": "¿QUÉ FUE LO PRIMERO QUE TE GUSTÓ DE MÍ?",
+  "rojo": [
+   "GUSTÓ"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "¿Qué fue lo primero que te gustó de mí?"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "dos": {
+      "a": "Cómo me mirabas.",
+      "b": "Tu risa. Sin dudar.",
+      "ta": "TÚ",
+      "tb": "YO"
+     }
+    },
+    "dur": 4.6,
+    "texto": "Cada uno contesta por separado.",
+    "pos": 0.87
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "No vale decir «todo».",
+       "«Todo» es hacer trampa."
+      ]
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "¿Qué fue lo primero que te gustó de mí?"
+   }
+  },
+  "descripcion": "Una pregunta para esta noche: ¿qué fue lo primero que te gustó de la otra persona? Contestad por separado y luego leedlo en voz alta. Y no vale decir «todo»: «todo» es hacer trampa.\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x02",
+  "libro": "nosotros",
+  "slug": "te_callaste",
+  "titulo": "¿Qué te moriste por decirme aquella noche y te callaste?",
+  "gancho": "¿QUÉ TE MORISTE POR DECIRME Y TE CALLASTE?",
+  "rojo": [
+   "CALLASTE?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "¿Qué te moriste por decirme aquella noche y te callaste?"
+     }
+    },
+    "dur": 5.2,
+    "texto": null
+   },
+   {
+    "fondo": "sobre_n",
+    "dur": 4.2,
+    "texto": "Hay respuestas que merecen quedarse escritas a mano.",
+    "pos": 0.82
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "¿Qué te moriste por decirme aquella noche y te callaste?"
+   }
+  },
+  "descripcion": "Aquella noche, uno de los dos se guardó algo. Hoy es buen momento para preguntarlo. Y si la respuesta merece la pena, que se quede escrita a mano.\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x03",
+  "libro": "nosotros",
+  "slug": "aqui_me_quedo",
+  "titulo": "¿En qué momento pensaste: «aquí me quedo»?",
+  "gancho": "¿EN QUÉ MOMENTO PENSASTE: «AQUÍ ME QUEDO»?",
+  "rojo": [
+   "QUEDO»?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "¿En qué momento pensaste: «aquí me quedo»?"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "polaroids": {
+      "pies": [
+       "Aquí ya me gustabas.",
+       "Y aquí, más."
+      ],
+      "escenas": [
+       "atardecer",
+       "tazas"
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": "Seguro que tenéis una foto de ese día.",
+    "pos": 0.14
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "¿En qué momento pensaste: «aquí me quedo»?"
+   }
+  },
+  "descripcion": "Hay un día concreto en que cada uno pensó «aquí me quedo». ¿Coincide con el de la otra persona? Preguntadlo y comparad.\n\nGuárdalo para esta noche.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x04",
+  "libro": "nosotros",
+  "slug": "al_oido",
+  "titulo": "Si esta noche fuera nuestra primera cita, ¿qué me dirías al oído?",
+  "gancho": "SI ESTA NOCHE FUERA NUESTRA PRIMERA CITA…",
+  "rojo": [
+   "CITA…"
+  ],
+  "planos": [
+   {
+    "fondo": "manta",
+    "dur": 4.0,
+    "texto": "…¿qué me dirías al oído?",
+    "pos": 0.2
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "Contigo, hasta los lunes",
+       "tienen su gracia."
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   }
+  ],
+  "portada": "manta",
+  "descripcion": "Manta, algo rico de picar y una sola pregunta: si esta noche fuera vuestra primera cita, ¿qué le dirías al oído?\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "x05",
+  "libro": "nosotros",
+  "slug": "conquistarme",
+  "titulo": "Si tuvieras que conquistarme otra vez, ¿por dónde empezarías?",
+  "gancho": "SI TUVIERAS QUE CONQUISTARME OTRA VEZ…",
+  "rojo": [
+   "OTRA",
+   "VEZ…"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "Si tuvieras que conquistarme otra vez, ¿por dónde empezarías?"
+     }
+    },
+    "dur": 5.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "dos": {
+      "a": "Por un café.",
+      "b": "Por hacerte reír.",
+      "ta": "TÚ",
+      "tb": "YO"
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "Si tuvieras que conquistarme otra vez, ¿por dónde empezarías?"
+   }
+  },
+  "descripcion": "Pregunta para dos: si tuvieras que conquistar otra vez a tu pareja, ¿por dónde empezarías? Lo bonito es comparar las respuestas.\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x06",
+  "libro": "nosotros",
+  "slug": "cinco_preguntas",
+  "titulo": "5 preguntas para hacerle a tu pareja esta noche",
+  "gancho": "5 PREGUNTAS PARA HACERLE A TU PAREJA ESTA NOCHE",
+  "rojo": [
+   "NOCHE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_n": {
+      "items": [
+       "¿Qué fue lo primero que te gustó de mí?",
+       "¿Qué te callaste aquella noche?",
+       "¿Cuándo pensaste «aquí me quedo»?",
+       "¿Qué me dirías al oído?",
+       "¿Cómo me conquistarías otra vez?"
+      ],
+      "titulo": "Para esta noche",
+      "ritmo": 0.9
+     }
+    },
+    "dur": 6.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_n": {
+    "items": [
+     "¿Qué fue lo primero que te gustó de mí?",
+     "¿Cuándo pensaste «aquí me quedo»?"
+    ],
+    "titulo": "Para esta noche",
+    "ritmo": 0.8
+   }
+  },
+  "descripcion": "Cinco preguntas para hacerle a tu pareja esta noche:\n1. ¿Qué fue lo primero que te gustó de mí?\n2. ¿Qué te moriste por decirme aquella noche y te callaste?\n3. ¿En qué momento pensaste «aquí me quedo»?\n4. Si esta noche fuera nuestra primera cita, ¿qué me dirías al oído?\n5. Si tuvieras que conquistarme otra vez, ¿por dónde empezarías?\n\n¿Cuál le harías primero? Te leo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x07",
+  "libro": "nosotros",
+  "slug": "gestos",
+  "titulo": "Pequeños gestos que dicen «te quiero» sin decirlo",
+  "gancho": "GESTOS QUE DICEN «TE QUIERO» SIN DECIRLO",
+  "rojo": [
+   "«TE",
+   "QUIERO»"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_n": {
+      "items": [
+       "Un mensaje a medianoche",
+       "Guardarle el último trozo",
+       "Preguntar «¿has llegado bien?»",
+       "Compartir la manta sin quejarse"
+      ],
+      "titulo": "Sin decirlo",
+      "ritmo": 0.8
+     }
+    },
+    "dur": 5.6,
+    "texto": null
+   },
+   {
+    "fondo": "manta",
+    "dur": 3.4,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_n": {
+    "items": [
+     "Un mensaje a medianoche",
+     "Guardarle el último trozo"
+    ],
+    "titulo": "Sin decirlo",
+    "ritmo": 0.8
+   }
+  },
+  "descripcion": "Pequeños gestos que dicen «te quiero» sin decirlo: un mensaje a medianoche, guardarle el último trozo, preguntar «¿has llegado bien?», compartir la manta sin quejarse. ¿Cuál falta en la lista?\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x08",
+  "libro": "nosotros",
+  "slug": "ya_sois_nosotros",
+  "titulo": "Señales de que ya sois un «nosotros»",
+  "gancho": "SEÑALES DE QUE YA SOIS UN «NOSOTROS»",
+  "rojo": [
+   "«NOSOTROS»"
+  ],
+  "planos": [
+   {
+    "fondo": "cepillos",
+    "dur": 3.8,
+    "texto": "Dos cepillos de dientes en el mismo vaso.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "lista_n": {
+      "items": [
+       "Compartís manta y contraseñas",
+       "Una mirada basta para entenderos",
+       "Sus manías ya os hacen gracia"
+      ],
+      "titulo": "Ya sois un «nosotros»",
+      "ritmo": 0.8
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   }
+  ],
+  "portada": "cepillos",
+  "descripcion": "Señales de que ya sois un «nosotros»: dos cepillos en el mismo vaso, manta y contraseñas compartidas, esa mirada que no necesita explicación. ¿Cuántas cumplís?\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x09",
+  "libro": "nosotros",
+  "slug": "manias",
+  "titulo": "Manías del otro que acabas echando de menos",
+  "gancho": "MANÍAS QUE ACABAS ECHANDO DE MENOS",
+  "rojo": [
+   "MENOS"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "dos": {
+      "a": "Que cante en la ducha.",
+      "b": "Que deje una luz encendida.",
+      "ta": "SU MANÍA",
+      "tb": "LA OTRA"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "Manías que ya son",
+       "parte del encanto."
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "dos": {
+    "a": "Que cante en la ducha.",
+    "b": "Que deje una luz encendida.",
+    "ta": "SU MANÍA",
+    "tb": "LA OTRA"
+   }
+  },
+  "descripcion": "Al principio te sorprendían. Ahora, si un día faltan, se nota. ¿Qué manía de tu pareja acabarías echando de menos?\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x10",
+  "libro": "nosotros",
+  "slug": "primera_foto",
+  "titulo": "¿Os acordáis de vuestra primera foto?",
+  "gancho": "¿OS ACORDÁIS DE VUESTRA PRIMERA FOTO?",
+  "rojo": [
+   "FOTO?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "polaroids": {
+      "pies": [
+       "Nuestra primera foto.",
+       "Y su historia."
+      ],
+      "escenas": [
+       "cielo",
+       "atardecer"
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "Ni idea de lo que llevabas puesto:",
+       "te miraba a los ojos."
+      ]
+     }
+    },
+    "dur": 5.0,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "polaroids": {
+    "pies": [
+     "Nuestra primera foto.",
+     "Y su historia."
+    ],
+    "escenas": [
+     "cielo",
+     "atardecer"
+    ]
+   }
+  },
+  "descripcion": "Buscad vuestra primera foto y que cada uno cuente su versión: dónde estabais, qué sonaba, qué pensabais. Seguro que no coinciden del todo.\n\nGuárdalo para esta noche.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x11",
+  "libro": "nosotros",
+  "slug": "planes_casa",
+  "titulo": "Planes sencillos para dos, sin salir de casa",
+  "gancho": "PLANES PARA DOS SIN SALIR DE CASA",
+  "rojo": [
+   "CASA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_n": {
+      "items": [
+       "Cena en el suelo, con manta",
+       "Cada uno cuenta cómo os conocisteis",
+       "Una carta para leer en voz alta",
+       "Elegir la canción de vuestra historia"
+      ],
+      "titulo": "Esta noche, en casa",
+      "ritmo": 0.8
+     }
+    },
+    "dur": 6.0,
+    "texto": null
+   },
+   {
+    "fondo": "manta",
+    "dur": 3.2,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_n": {
+    "items": [
+     "Cena en el suelo, con manta",
+     "Una carta para leer en voz alta"
+    ],
+    "titulo": "Esta noche, en casa",
+    "ritmo": 0.8
+   }
+  },
+  "descripcion": "Planes para dos sin salir de casa: cenar en el suelo con manta, contar cada uno su versión de cómo os conocisteis, escribiros una carta y leerla en voz alta o elegir la canción de vuestra historia.\n\nGuárdalo para esta noche.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x12",
+  "libro": "nosotros",
+  "slug": "mensajes",
+  "titulo": "Mensajes para mandarle a tu pareja ahora mismo",
+  "gancho": "MENSAJES PARA MANDARLE A TU PAREJA AHORA MISMO",
+  "rojo": [
+   "AHORA",
+   "MISMO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "De todas las casualidades,",
+       "tú eres mi favorita."
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "Me gustabas entonces.",
+       "Me gustas más hoy."
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "nota": {
+    "lineas": [
+     "De todas las casualidades,",
+     "tú eres mi favorita."
+    ]
+   }
+  },
+  "descripcion": "Dos mensajes para mandarle a tu pareja ahora mismo, sin motivo:\n«De todas las casualidades, tú eres mi favorita.»\n«Me gustabas entonces. Me gustas más hoy.»\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ],
+  "musica": "piano"
+ },
+ {
+  "id": "x13",
+  "libro": "nosotros",
+  "slug": "regalos_hechos_a_mano",
+  "titulo": "Ideas de regalo que no se compran hechas",
+  "gancho": "REGALOS QUE NO SE COMPRAN HECHOS",
+  "rojo": [
+   "HECHOS"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "lista_n": {
+      "items": [
+       "Una carta escrita a mano",
+       "Una foto impresa con su historia detrás",
+       "Una lista de cosas que te gustan de esa persona",
+       "Un libro que se rellena entre dos"
+      ],
+      "titulo": "Regalos de verdad",
+      "ritmo": 0.8
+     }
+    },
+    "dur": 6.0,
+    "texto": null
+   },
+   {
+    "fondo": "sobre_n",
+    "dur": 3.2,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista_n": {
+    "items": [
+     "Una carta escrita a mano",
+     "Una foto impresa con su historia"
+    ],
+    "titulo": "Regalos de verdad",
+    "ritmo": 0.8
+   }
+  },
+  "descripcion": "Regalos que no se compran hechos: una carta escrita a mano, una foto impresa con su historia detrás, una lista de cosas que te gustan de esa persona… o un libro que se rellena entre dos.\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x14",
+  "libro": "nosotros",
+  "slug": "enamorarse_otra_vez",
+  "titulo": "Preguntas para volver a enamorarse de la misma persona",
+  "gancho": "PREGUNTAS PARA VOLVER A ENAMORARSE DE LA MISMA PERSONA",
+  "rojo": [
+   "MISMA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "¿En qué momento pensaste: «aquí me quedo»?",
+      "numero": 1
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "Si tuvieras que conquistarme otra vez, ¿por dónde empezarías?",
+      "numero": 2
+     }
+    },
+    "dur": 5.2,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "¿En qué momento pensaste: «aquí me quedo»?",
+    "numero": 1
+   }
+  },
+  "descripcion": "Preguntas para volver a enamorarse de la misma persona. Hacedlas sin prisa, muy cerca y, a ser posible, con algo rico de picar.\n\n¿Cuál le harías primero? Te leo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x15",
+  "libro": "nosotros",
+  "slug": "no_se_lee",
+  "titulo": "Este libro no se lee: se escribe",
+  "gancho": "ESTE LIBRO NO SE LEE: SE ESCRIBE",
+  "rojo": [
+   "ESCRIBE"
+  ],
+  "planos": [
+   {
+    "fondo": "carpeta",
+    "dur": 3.8,
+    "texto": "Tiene el aspecto de una vieja carpeta de archivo.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "dos": {
+      "a": "Lo primero que me gustó de ti.",
+      "b": "La canción que sonaba.",
+      "ta": "TÚ",
+      "tb": "YO"
+     }
+    },
+    "dur": 4.4,
+    "texto": "Cada uno escribe su parte.",
+    "pos": 0.87
+   },
+   {
+    "fondo": "cubierta_n",
+    "dur": 3.7,
+    "texto": null
+   }
+  ],
+  "portada": "carpeta",
+  "descripcion": "«Expediente Nosotros» no se lee: se escribe. Preguntas, fotos, cartas y propuestas para hacer entre dos, para que dos personas recuerden cómo empezó lo suyo.\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x16",
+  "libro": "nosotros",
+  "slug": "lo_que_guarda",
+  "titulo": "Parece una vieja carpeta de archivo. Lo que guarda es vuestro.",
+  "gancho": "PARECE UNA CARPETA DE ARCHIVO. LO QUE GUARDA ES VUESTRO.",
+  "rojo": [
+   "VUESTRO."
+  ],
+  "planos": [
+   {
+    "fondo": "carpeta",
+    "dur": 3.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "polaroids": {
+      "pies": [
+       "Solo para nosotros.",
+       "Lo que sonaba."
+      ],
+      "escenas": [
+       "tazas",
+       "cielo"
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_n",
+    "dur": 3.7,
+    "texto": "Lo primero que os gustó. Las manías. Las cartas pendientes.",
+    "pos": 0.12
+   }
+  ],
+  "portada": "carpeta",
+  "descripcion": "Parece una vieja carpeta de archivo, pero lo que guarda dentro es vuestro: lo primero que os gustó del otro, la foto que nadie más debería ver, la canción que sonaba, las manías que ya son parte del encanto.\n\nEnvíaselo a quien tiene que contestar contigo.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x17",
+  "libro": "nosotros",
+  "slug": "voz_alta",
+  "titulo": "Cada uno escribe su parte. Luego se lee en voz alta.",
+  "gancho": "CADA UNO ESCRIBE SU PARTE. LUEGO SE LEE EN VOZ ALTA.",
+  "rojo": [
+   "VOZ",
+   "ALTA."
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "dos": {
+      "a": "Aquí ya me gustabas.",
+      "b": "Y aquí, más.",
+      "ta": "TÚ",
+      "tb": "YO"
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "nota": {
+      "lineas": [
+       "Y ahí es donde",
+       "ocurre lo bueno."
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_n",
+    "dur": 3.7,
+    "texto": "Hay páginas para reírse y páginas para bajar la voz.",
+    "pos": 0.12
+   }
+  ],
+  "portada": {
+   "dos": {
+    "a": "Aquí ya me gustabas.",
+    "b": "Y aquí, más.",
+    "ta": "TÚ",
+    "tb": "YO"
+   }
+  },
+  "descripcion": "En «Expediente Nosotros» cada uno escribe su parte por separado. Luego se lee en voz alta. Y ahí es donde ocurre lo bueno.\n\nGuárdalo para esta noche.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
+ },
+ {
+  "id": "x18",
+  "libro": "nosotros",
+  "slug": "un_recuerdo",
+  "titulo": "Al terminar, ya no es un libro: es un recuerdo",
+  "gancho": "AL TERMINAR, YA NO ES UN LIBRO",
+  "rojo": [
+   "LIBRO"
+  ],
+  "planos": [
+   {
+    "fondo": "sobre_n",
+    "dur": 4.2,
+    "texto": "Es un recuerdo que solo existe en vuestra casa.",
+    "pos": 0.82
+   },
+   {
+    "fondo": "carpeta",
+    "dur": 4.4,
+    "texto": "Una noche larga o semanas, sin prisa. Y volver a él cada año.",
+    "pos": 0.86
+   },
+   {
+    "fondo": "cubierta_n",
+    "dur": 3.7,
+    "texto": "Para parejas que acaban de empezar y para las que llevan media vida.",
+    "pos": 0.12
+   }
+  ],
+  "portada": "sobre_n",
+  "descripcion": "Se puede completar en una noche larga o saborear durante semanas. Al terminar, ya no es un libro: es un recuerdo que solo existe en vuestra casa, y al que se puede volver cada año.\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ]
  }
 ]
