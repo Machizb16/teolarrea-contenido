@@ -10312,7 +10312,7 @@
     "fondo": "cubierta_n",
     "dur": 3.7,
     "texto": "Lo primero que os gustó. Las manías. Las cartas pendientes.",
-    "pos": 0.12
+    "pos": 0.93
    }
   ],
   "portada": "carpeta",
@@ -10366,7 +10366,7 @@
     "fondo": "cubierta_n",
     "dur": 3.7,
     "texto": "Hay páginas para reírse y páginas para bajar la voz.",
-    "pos": 0.12
+    "pos": 0.93
    }
   ],
   "portada": {
@@ -10414,7 +10414,7 @@
     "fondo": "cubierta_n",
     "dur": 3.7,
     "texto": "Para parejas que acaban de empezar y para las que llevan media vida.",
-    "pos": 0.12
+    "pos": 0.93
    }
   ],
   "portada": "sobre_n",
