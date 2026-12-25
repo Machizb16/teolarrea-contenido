@@ -9054,5 +9054,460 @@
    "crímenes de hoy",
    "libros"
   ]
+ },
+ {
+  "id": "c16",
+  "libro": "creas",
+  "slug": "mentirometro_c16",
+  "titulo": "Mentirómetro: ¿cuál de estas tres te has creído?",
+  "gancho": "¿CUÁL DE ESTAS TRES TE HAS CREÍDO?",
+  "rojo": [
+   "CREÍDO?"
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 2.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "mentirometro": {
+      "frases": [
+       "Los peces de colores solo recuerdan tres segundos.",
+       "Un día en Venus dura más que su año.",
+       "Los pulpos tienen la sangre azul."
+      ],
+      "mentira": 0,
+      "desde": 5.0
+     }
+    },
+    "dur": 7.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "rayas": 1
+    },
+    "dur": 3.7,
+    "texto": "¿Acertaste? En el libro hay seis Mentirómetros.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Los peces de colores recuerdan cosas durante meses: lo de los tres segundos es un mito. En «No creas este libro», un timador te miente siete veces y seis veces el libro se para en un Mentirómetro. ¿Cuál elegiste? 👇",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c17",
+  "libro": "creas",
+  "slug": "prueba_social",
+  "titulo": "Si todo el pueblo se apunta, ¿por qué no tú?",
+  "gancho": "SI TODO EL PUEBLO SE APUNTA, ¿POR QUÉ NO TÚ?",
+  "rojo": [
+   "TÚ?"
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "anuncio",
+    "dur": 3.7,
+    "texto": "Cuando muchos lo hacen, parece buena idea.",
+    "pos": 0.86
+   },
+   {
+    "fondo": {
+     "rayas": 4
+    },
+    "dur": 3.7,
+    "texto": "Se llama prueba social. Cialdini la describió.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "pueblo",
+  "descripcion": "La prueba social: si los demás lo hacen, debe de estar bien. Es una de las técnicas de persuasión de Cialdini, y Julián la usa en Fuensanta del Río. «No creas este libro», de Teo Larrea.",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c18",
+  "libro": "creas",
+  "slug": "simpatia",
+  "titulo": "Le dirías que sí a alguien que te cae bien",
+  "gancho": "LE DIRÍAS QUE SÍ A ALGUIEN QUE TE CAE BIEN",
+  "rojo": [
+   "BIEN"
+  ],
+  "planos": [
+   {
+    "fondo": "sobre",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "pueblo",
+    "dur": 3.7,
+    "texto": "Un forastero encantador. Traje gris. Sonrisa a punto."
+   },
+   {
+    "fondo": {
+     "rayas": 1
+    },
+    "dur": 3.7,
+    "texto": "La simpatía es el primer truco. Y funciona contigo.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Nos cuesta decir que no a quien nos cae bien: la simpatía es una de las técnicas de persuasión de Cialdini. Julián Ferrer te la enseña mientras la usa contigo. «No creas este libro».",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c19",
+  "libro": "creas",
+  "slug": "mentirometro_c19",
+  "titulo": "Mentirómetro: una es mentira y te la sabes de memoria",
+  "gancho": "UNA ES MENTIRA. Y TE LA SABES DE MEMORIA.",
+  "rojo": [
+   "MENTIRA."
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 2.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "mentirometro": {
+      "frases": [
+       "El agua hierve antes en lo alto de una montaña.",
+       "Las uñas de las manos crecen más rápido que las de los pies.",
+       "Cortarse el pelo hace que crezca más fuerte."
+      ],
+      "mentira": 2,
+      "desde": 5.0
+     }
+    },
+    "dur": 7.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "rayas": 1
+    },
+    "dur": 3.7,
+    "texto": "¿Acertaste? En el libro hay seis Mentirómetros.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Cortarse el pelo no hace que crezca más fuerte ni más rápido: es un mito muy repetido. En «No creas este libro», un timador te miente siete veces y seis veces el libro se para en un Mentirómetro. ¿Cuál elegiste? 👇",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c20",
+  "libro": "creas",
+  "slug": "encuentralas",
+  "titulo": "Lo difícil no es encontrar las mentiras",
+  "gancho": "LO DIFÍCIL NO ES ENCONTRAR LAS MENTIRAS",
+  "rojo": [
+   "MENTIRAS"
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "rayas": 5
+    },
+    "dur": 3.7,
+    "texto": "Lo difícil es saber cuál te has creído.",
+    "pos": 0.35
+   },
+   {
+    "fondo": "sobre",
+    "dur": 3.7,
+    "texto": "Siete mentiras. Lleva la cuenta con rayas.",
+    "pos": 0.8
+   }
+  ],
+  "portada": "pueblo",
+  "descripcion": "«Lo difícil no es encontrar las mentiras. Lo difícil es saber cuál te has creído.» Julián te avisa desde la primera página. ¿Cuántas rayas harías tú? 👇 «No creas este libro».",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c21",
+  "libro": "creas",
+  "slug": "documentos",
+  "titulo": "Las mentiras están a la vista",
+  "gancho": "LAS MENTIRAS ESTÁN A LA VISTA",
+  "rojo": [
+   "VISTA"
+  ],
+  "planos": [
+   {
+    "fondo": "sobre",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "telegrama": [
+      "ANUNCIO STOP",
+      "RECIBO STOP",
+      "CARTA DEL MINISTERIO STOP"
+     ]
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": "anuncio",
+    "dur": 3.7,
+    "texto": "Once documentos dibujados. Míralos bien.",
+    "pos": 0.86
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Anuncio, folleto, análisis, recibo, telegrama, billete de autobús… «No creas este libro» trae once documentos dibujados, y las mentiras están a la vista. ¿Las verás?",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c22",
+  "libro": "creas",
+  "slug": "mentirometro_c22",
+  "titulo": "Mentirómetro: tres frases, una trampa",
+  "gancho": "TRES FRASES. UNA TRAMPA.",
+  "rojo": [
+   "TRAMPA."
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 2.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "mentirometro": {
+      "frases": [
+       "Los koalas pasan durmiendo casi todo el día.",
+       "El rojo enfurece a los toros.",
+       "Cleopatra vivió más cerca de la llegada a la Luna que de la Gran Pirámide."
+      ],
+      "mentira": 1,
+      "desde": 5.0
+     }
+    },
+    "dur": 7.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "rayas": 1
+    },
+    "dur": 3.7,
+    "texto": "¿Acertaste? En el libro hay seis Mentirómetros.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Al toro no le enfurece el rojo: reacciona al movimiento de la capa. Es un mito muy extendido. En «No creas este libro», un timador te miente siete veces y seis veces el libro se para en un Mentirómetro. ¿Cuál elegiste? 👇",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c23",
+  "libro": "creas",
+  "slug": "casino",
+  "titulo": "¿Qué harías tú en el Casino del pueblo?",
+  "gancho": "¿QUÉ HARÍAS TÚ EN EL CASINO DEL PUEBLO?",
+  "rojo": [
+   "CASINO"
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "sobre",
+    "dur": 3.7,
+    "texto": "Un forastero, un maletín y una propuesta.",
+    "pos": 0.8
+   },
+   {
+    "fondo": {
+     "rayas": 3
+    },
+    "dur": 3.7,
+    "texto": "En este libro decides tú.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "pueblo",
+  "descripcion": "Verano de 1978, Fuensanta del Río. En «No creas este libro» tú decides qué harías en el Casino del pueblo. Novela interactiva: ve al fragmento N.",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c24",
+  "libro": "creas",
+  "slug": "amparo_fonda",
+  "titulo": "Un forastero de traje gris pide habitación en la fonda",
+  "gancho": "UN FORASTERO DE TRAJE GRIS PIDE HABITACIÓN",
+  "rojo": [
+   "GRIS"
+  ],
+  "planos": [
+   {
+    "fondo": "sobre",
+    "dur": 3.7,
+    "texto": null
+   },
+   {
+    "fondo": "pueblo",
+    "dur": 3.7,
+    "texto": "Amparo, viuda y dueña de la fonda, le da la llave."
+   },
+   {
+    "fondo": "anuncio",
+    "dur": 3.7,
+    "texto": "Cuatrocientos vecinos. Una fuente. Una idea.",
+    "pos": 0.86
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Amparo, el boticario, el cartero, el secretario del ayuntamiento… y un forastero con un maletín. «No creas este libro», un thriller psicológico interactivo con mucho humor.",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
+ },
+ {
+  "id": "c25",
+  "libro": "creas",
+  "slug": "mentirometro_c25",
+  "titulo": "Mentirómetro: ¿cuál es el mito?",
+  "gancho": "¿CUÁL DE LAS TRES ES UN MITO?",
+  "rojo": [
+   "MITO?"
+  ],
+  "planos": [
+   {
+    "fondo": "pueblo",
+    "dur": 2.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "mentirometro": {
+      "frases": [
+       "Las nutrias marinas a veces se agarran de las patas al dormir.",
+       "Napoleón era bajísimo para su época.",
+       "Los pingüinos emperador crían en invierno."
+      ],
+      "mentira": 1,
+      "desde": 5.0
+     }
+    },
+    "dur": 7.5,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "rayas": 1
+    },
+    "dur": 3.7,
+    "texto": "¿Acertaste? En el libro hay seis Mentirómetros.",
+    "pos": 0.35
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Napoleón medía alrededor de 1,69 m, una estatura normal para su época: lo de bajísimo es un mito. En «No creas este libro», un timador te miente siete veces y seis veces el libro se para en un Mentirómetro. ¿Cuál elegiste? 👇",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ]
  }
 ]
