@@ -114,6 +114,7 @@ def variantes(idea, evitar=()):
 
 def generar(ideas_sel, todas):
     import series as S, coleccion as C, leas, cuenta as CU, tequiero as TQ, nosotros as NS
+    import tomas as TM
     hoy = datetime.date.today().isoformat()
     out = os.path.join(os.environ['TRABAJO'], 'salida', hoy); os.makedirs(out, exist_ok=True)
     man = []; usados = []
@@ -128,29 +129,36 @@ def generar(ideas_sel, todas):
         spec['estilo'] = est; spec['musica'] = est['musica']
         if libro != 'nadie':
             spec['hook_font'] = (C.ANTON, 104)
-            if libro == 'hiper':
+            if TM.hay(libro): spec['cinta'] = TM.LIB[libro][2]
+            elif libro == 'hiper':
                 import hiper as HP
                 spec['cierre'] = HP.asegurar_cierres(); spec['cinta'] = HP.TERRA
             elif libro == 'cuenta':
                 spec['cierre'] = CU.asegurar_cierres(); spec['cinta'] = CU.AZUL
             elif libro == 'tequiero':
                 spec['cierre'] = TQ.asegurar_cierres(); spec['cinta'] = TQ.ROJO
-            elif libro == 'nosotros':   # colores cálidos, sin fondos negros: franjas crema y letra de máquina
-                spec['cierre'] = NS.asegurar_cierres(); spec['cinta'] = NS.ROJO; spec['hook_font'] = (NS.COURB, 88)
+            if libro == 'nosotros':   # colores cálidos, sin fondos negros: franjas crema y letra de máquina
+                spec['cinta'] = NS.ROJO; spec['hook_font'] = (NS.COURB, 88)
                 est['claro'] = [NS.CREMA, NS.TINTA, NS.ROJO]
                 if est['texto'] == 'anton': est['texto'] = 'maquina'
-            else:
+            elif not TM.hay(libro) and libro in ('abras', 'mires', 'creas', 'elijas', 'leas'):
                 spec['cierre'] = C.asegurar_cierres(libro)
+            if libro == 'nosotros' and not TM.hay(libro): spec['cierre'] = NS.asegurar_cierres()
+        if TM.hay(libro):   # estilo realista (Blender) para todos los libros
+            spec['shots'], spec['pos'] = TM.planos(idea, libro, fondo); spec['cierre'] = TM.asegurar_cierres(libro); est['tomas'] = libro
+            spec['fin_cubierta'] = TM.clave(idea['planos'][-1]['fondo']) in TM.CUB
         S.render_video(num, spec); S.assemble(num, spec)
         src = os.path.join(S.OUT, f'TikTok_{num:02d}_{idea["slug"]}.mp4')
         video = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.mp4'); shutil.copy(src, video)
         cov = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.jpg')
         if libro == 'nadie':
-            portada(idea, num, cov)
+            TM.portada(idea, libro, cov) if TM.hay(libro) else portada(idea, num, cov)
             texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
             tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
         else:
-            if libro == 'hiper':
+            if TM.hay(libro):
+                TM.portada(idea, libro, cov)
+            elif libro == 'hiper':
                 import hiper as HP
                 HP.portada(idea, cov)
             elif libro == 'cuenta':

@@ -105,8 +105,8 @@ IDEAS_X = [
     # ---- hablan del libro
     I('x15', 'no_se_lee', 'Este libro no se lee: se escribe', 'ESTE LIBRO NO SE LEE: SE ESCRIBE', ['ESCRIBE'],
       [P('carpeta', 'Tiene el aspecto de una vieja carpeta de archivo.', pos=0.86, dur=3.8),
-       P(DOS('Lo primero que me gustó de ti.', 'La canción que sonaba.'), 'Cada uno escribe su parte.', pos=0.87, dur=4.4),
-       P(COV)],
+       P(DOS('Lo que me gustó de ti.', 'La canción que sonaba.'), 'Cada uno escribe su parte.', pos=0.87, dur=4.4),
+       P(COV, 'Se escribe, se pega, se dibuja y se firma entre dos.', pos=0.93)],
       'carpeta',
       '«Expediente Nosotros» no se lee: se escribe. Preguntas, fotos, cartas y propuestas para hacer entre dos, para que dos personas recuerden cómo empezó lo suyo.', CTA_ETIQ),
     I('x16', 'lo_que_guarda', 'Parece una vieja carpeta de archivo. Lo que guarda es vuestro.', 'PARECE UNA CARPETA DE ARCHIVO. LO QUE GUARDA ES VUESTRO.', ['VUESTRO.'],

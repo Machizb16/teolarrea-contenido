@@ -63,7 +63,11 @@ def envolver(d, s, f, maxw):
     return out
 
 
+SUELTO = False   # True: el papel de fondo sale verde puro para poner las tarjetas sueltas sobre la toma (ver tomas.suelta)
+
+
 def papel(color=CREMA, seed=1, k=5, w=W, h=AH):
+    if SUELTO: return Image.new('RGB', (w, h), (0, 255, 0))
     return C.ruido_papel(w, h, color, seed=seed, k=k)
 
 

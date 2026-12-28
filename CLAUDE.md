@@ -66,6 +66,11 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
    - Opcional: una idea puede fijar su música con `"musica": "piano"` (o otro estilo de `src/musica.py`).
    - Haz commit y push de `ideas.json`.
 
+## Estilo realista (Blender)
+- Los libros que tienen sus dos tomas en `assets/tomas/` (`<libro>_a.mp4` y `<libro>_b.mp4`) salen con el estilo realista; `src/diario.py` lo hace solo mediante `src/tomas.py`. Los demás salen con los fondos dibujados. Es normal que convivan los dos hasta terminar todas las tomas.
+- En la tarea diaria no renderices nada con Blender ni instales `bpy`. Para crear tomas, y solo si el autor lo pide, sigue `blender/README.md`.
+- Las ideas nuevas se escriben igual que siempre: los fondos que decoran se sustituyen por la toma y los que llevan contenido se ven como tarjeta.
+
 ## Normas
 - No cambies el código salvo para corregir un error que impida generar; si lo cambias, explícalo en el resumen.
 - Nunca subas manuscritos, capítulos ni detalles de la trama que no estén en las fichas: este repositorio es público.

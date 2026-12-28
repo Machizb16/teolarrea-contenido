@@ -59,10 +59,13 @@ VIG = np.clip(1.12 - (np.sqrt(((XX - W / 2) / (W * 0.6)) ** 2 + ((YY - AH / 2) /
 VIG_SUAVE = 0.82 + 0.18 * VIG / VIG.max()   # viñeta ligera para los libros de colores claros
 
 
-def out_frame(a, fi, fade=1.0, vig=None):
+GRANO_FINO = 0.3   # las tomas de Blender llevan menos grano
+
+
+def out_frame(a, fi, fade=1.0, vig=None, grano=None):
     a = np.clip(a * (VIG if vig is None else vig) * fade, 0, 1)
     o = np.zeros((H, W, 3), np.int16)
-    o[BAR:BAR + AH] = (a * 255).astype(np.int16) + GRAIN[fi % 6]
+    o[BAR:BAR + AH] = (a * 255).astype(np.int16) + (GRAIN[fi % 6] if grano is None else (GRAIN[fi % 6] * grano).astype(np.int16))
     return np.clip(o, 0, 255).astype(np.uint8)
 
 

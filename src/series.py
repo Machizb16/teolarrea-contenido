@@ -253,7 +253,9 @@ def render_video(vid, spec):
     name = f'{OUT}/v{vid:02d}_body'
     if os.path.exists(name + '.mp4') and not os.environ.get('FORCE'): return
     est = spec.get('estilo', {}); trans = est.get('trans', 'fundido')
-    hook = capa_gancho(spec, est)
+    if est.get('tomas'):
+        import tomas as TM; hook = TM.capa_gancho(spec, est); capa_tx = TM.capa_texto
+    else: hook = capa_gancho(spec, est); capa_tx = capa_texto
     class E: pass
     e = E(); e.tmp = name + '.part.mp4'; e.name = name + '.mp4'
     e.write = lambda f: e.p.stdin.write(f.tobytes())
@@ -272,7 +274,7 @@ def render_video(vid, spec):
         if si == 0: layers.append(hook)
         if line:
             pos = (spec.get('pos') or [None] * 99)[si] or 0.56
-            layers.append(capa_texto(line, pos, est))
+            layers.append(capa_tx(line, pos, est))
         n = round(dur * FPS); ultimo = si == ns - 1
         for i in range(n):
             t = i / FPS; u = i / max(1, n - 1)
@@ -288,7 +290,7 @@ def render_video(vid, spec):
                 elif trans == 'corte' and i < 3:
                     a = a + (0.35, 0.18, 0.06)[i]
             if i == n - 1: prev = a
-            e.write(T.out_frame(a, fi, 1.0, T.VIG_SUAVE if est.get('claro') else None)); fi += 1
+            e.write(T.out_frame(a, fi, 1.0, T.VIG_SUAVE if est.get('claro') or est.get('tomas') else None, T.GRANO_FINO if est.get('tomas') else None)); fi += 1
     e.close()
 
 
@@ -346,8 +348,10 @@ def _recorte(src, a, b):
 
 def assemble(vid, spec):
     total_body = sum(d for _, d, _ in spec['shots'])
+    if (spec.get('estilo') or {}).get('tomas') and spec.get('fin_cubierta'):
+        spec = dict(spec, cierre=spec['cierre'][-1:])   # el último plano ya enseña el libro
     escenas = [c for c in (spec.get('cierre') or [f'{E}/a20.mp4', f'{E}/a21.mp4', f'{E}/b22.mp4']) if not c.endswith('a20.mp4')][-2:]
-    cortes_c = [((1.2, 3.2) if os.path.basename(c) == 'a21.mp4' else ab) for c, ab in zip(escenas, CORTES_CIERRE)]  # el título de Nadie entra despacio
+    cortes_c = [((1.2, 3.2) if os.path.basename(c) == 'a21.mp4' else ab) for c, ab in zip(escenas, CORTES_CIERRE[-len(escenas):])]  # el título de Nadie entra despacio
     cierre = [_recorte(c, a, b) for c, (a, b) in zip(escenas, cortes_c)]
     total = total_body + sum(b - a for a, b in cortes_c)
     if spec.get('musica'):
@@ -362,7 +366,7 @@ def assemble(vid, spec):
     open(lst, 'w').write(f"file 'v{vid:02d}_body.mp4'\n" + ''.join(f"file '{c}'\n" for c in cierre))
     final = f'{OUT}/TikTok_{vid:02d}_{spec["slug"]}.mp4'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', f'{OUT}/v{vid:02d}.wav',
-                    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '24', '-maxrate', '10M', '-bufsize', '20M', '-preset', 'veryfast',
+                    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '19' if (spec.get('estilo') or {}).get('tomas') else '24', '-maxrate', '10M', '-bufsize', '20M', '-preset', 'veryfast',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final + '.part.mp4'], check=True)
     os.replace(final + '.part.mp4', final)
 

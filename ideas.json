@@ -10249,7 +10249,7 @@
    {
     "fondo": {
      "dos": {
-      "a": "Lo primero que me gustó de ti.",
+      "a": "Lo que me gustó de ti.",
       "b": "La canción que sonaba.",
       "ta": "TÚ",
       "tb": "YO"
@@ -10262,7 +10262,8 @@
    {
     "fondo": "cubierta_n",
     "dur": 3.7,
-    "texto": null
+    "texto": "Se escribe, se pega, se dibuja y se firma entre dos.",
+    "pos": 0.93
    }
   ],
   "portada": "carpeta",
