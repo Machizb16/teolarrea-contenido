@@ -20,7 +20,7 @@ COUR = T.COUR
 HAND = os.path.join(F, 'dkg.ttf')
 
 # ---- Estado del libro: cámbialo a 'venta' cuando salga en Amazon (ver docs/nosotros.md, apartado 1)
-ESTADO = 'pendiente'
+ESTADO = 'venta'
 
 CREMA = (246, 239, 228)
 ROSA = (232, 200, 194)

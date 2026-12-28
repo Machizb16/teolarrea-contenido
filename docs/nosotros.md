@@ -4,8 +4,8 @@ Sinopsis y guía para crear contenido en redes sociales
 
 1. ESTADO DEL LIBRO
 
-Estado: PENDIENTE DE PUBLICAR
-(Cuando salga a la venta, cambiar por: A LA VENTA EN AMAZON, y añadir aquí el enlace.)
+Estado: A LA VENTA EN AMAZON (desde el 28/12/2026)
+(Enlace: pendiente de que lo pase el autor.)
 
 - Si el estado es PENDIENTE DE PUBLICAR, decir "Muy pronto en Amazon".
 - Si el estado es A LA VENTA EN AMAZON, decir "Lo tienes en Amazon".
@@ -160,6 +160,6 @@ El libro se vende todo el año. Por defecto, no mencionar San Valentín ni otras
 18. EN ESTE REPOSITORIO
 
 - Id del libro: `nosotros`; ideas `x01`, `x02`… en `ideas.json` (banco inicial en `src/ideas_nosotros.py`).
-- El estado está en `src/nosotros.py` (`ESTADO = 'pendiente'`). Cuando salga a la venta, cámbialo a `'venta'`: el cierre y las descripciones pasan a «Lo tienes en Amazon» y «Enlace en la bio».
+- A la venta desde el 28/12/2026 (`ESTADO = 'venta'` en `src/nosotros.py`): el cierre y las descripciones dicen «Lo tienes en Amazon» y «Enlace en la bio».
 - La cubierta real (solo la cara delantera, recortada del PDF del autor sin tocarla) está en `assets/cubiertas/nosotros.jpg`. Nunca dibujes ni modifiques una cubierta.
 - Etiquetas: siempre estas tres, fijas: #preguntasparaparejas #ideasparaparejas #planesenpareja.
