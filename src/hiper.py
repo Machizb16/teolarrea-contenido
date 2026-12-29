@@ -67,8 +67,8 @@ def interruptor(desde=1.0, texto='OFF'):
     def fn(u, t):
         im = base.copy(); d = ImageDraw.Draw(im)
         k = T.ease((t - desde) / 0.5)
-        _interruptor(d, W / 2, AH * 0.52, 300, 1 - k)
-        ctext(d, W / 2, AH * 0.62, 'ON' if k < 0.5 else texto, arch(130), TERRA if k < 0.5 else VERDE)
+        _interruptor(d, W / 2, AH * 0.48, 300, 1 - k)
+        ctext(d, W / 2, AH * 0.58, 'ON' if k < 0.5 else texto, arch(130), TERRA if k < 0.5 else VERDE)
         return T.arr(im)
     return fn
 

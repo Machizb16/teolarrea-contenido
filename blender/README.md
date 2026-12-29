@@ -12,18 +12,15 @@ Decisión del autor (28/12/2026): **todos** los vídeos deben llevar este estilo
 ## Estado
 | Libro | a | b |
 |---|---|---|
-| nosotros | hecha | hecha |
-| nadie | hecha | falta |
-| abras, mires, creas, elijas, leas, hiper, cuenta, tequiero | falta | falta |
+| nosotros, nadie, abras, mires, creas, elijas, leas, hiper, cuenta, tequiero | hecha | hecha |
 
-## Para terminar (unas 2,5 h de render con 2 núcleos: 65-75 s por fotograma en `a`, 30-35 s en `b`)
+Terminado el 29/12/2026: las 20 tomas están en `assets/tomas/` y se ha probado un vídeo por libro (las ideas de prueba no se han marcado como usadas).
+
+## Para rehacer una toma (65-75 s por fotograma en `a`, 30-35 s en `b`, con 2 núcleos)
 1. `pip install --break-system-packages bpy opencv-python-headless`
-2. Lanza en segundo plano `./blender/render_todo.sh /tmp/k abras mires creas elijas leas hiper cuenta tequiero` y, para `nadie`, solo la b:
-   `python3 blender/escena.py nadie b 810 1440 14 0,12,24,36,48,60,72,84,96,108,120 /tmp/k/nadie_b_`
-   Espera con `sleep` largos, mirando poco, para gastar menos. No hace falta tocar las escenas: ya están revisadas en baja calidad.
-3. `python3 blender/montar_toma.py /tmp/k LIBRO a` y `... b` por cada libro.
-4. Genera una idea de prueba por libro con `TRABAJO=/tmp/prueba python3 src/diario.py --ids ...`, mira una hoja de fotogramas y corrige solo lo que esté mal.
-5. Actualiza esta tabla, haz commit y push. No marques las ideas de prueba como usadas.
+2. En segundo plano: `./blender/render_todo.sh /tmp/k LIBRO` (hace la `a` y la `b`).
+3. `python3 blender/montar_toma.py /tmp/k LIBRO a` y `... b`.
+4. Prueba: `TRABAJO=/tmp/prueba python3 src/diario.py --ids ID`. No generes muchas ideas en la misma orden: con 9 seguidas se agotó la memoria (8 GB); de dos en dos va bien. Para repetir una idea ya generada, añade `FORCE=1`; si no, se reutiliza el vídeo anterior.
 
 ## Segunda fase (solo si el autor la pide)
 Objetos en movimiento (hilo, foto que cae, vapor, llama), textos en notas de papel dentro de la escena, 4 o 5 planos por vídeo y efectos de sonido. Personas y manos no quedan creíbles en Blender.

@@ -106,7 +106,7 @@ def servilleta(lineas=('1,80 € × 220 días', '= 396 € al año'), circulo=-1
             tx = x0 + 110
             mtext(d, (tx, y), l[:n], f, TINTA)
             if i == ci and t > t0 + ritmo * 0.8:
-                bb = (tx, y, tx + mlen(d, l, f), y + f.size)
+                bb = (tx, y + 40, tx + mlen(d, l, f), y + 40 + f.size)   # la letra manuscrita cae por debajo de y
                 _circulo(d, bb, p=T.ease((t - t0 - ritmo * 0.8) / 0.6))
             y += 130
         return T.arr(im) * (0.8 + 0.25 * C.lamp(0.5, 0.45, 0.8, 0.7))
