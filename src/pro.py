@@ -440,7 +440,7 @@ def producir(idea, libro, est, num, fondo, destino):
     c = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', wav, '-map', '0:v', '-map', '1:a',
          '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv',
          '-c:v', 'libx264', '-profile:v', 'high', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-preset', 'fast', '-g', '60',
-         '-af', f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.75:level=false:attack=2:release=60', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp]
+         '-af', f'volume={g:.2f}dB,aresample=192000,alimiter=limit=0.68:level=false:attack=2:release=60', '-ar', '48000', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', tmp]
     p = subprocess.Popen(c, stdin=subprocess.PIPE)
     try:
         for i, im in enumerate(fotogramas(planos, est['trans'])): p.stdin.write(np.clip(im * vig + gr[i % 6], 0, 255).astype(np.uint8).tobytes())
