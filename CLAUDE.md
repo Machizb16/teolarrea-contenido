@@ -65,6 +65,13 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
    - Opcional: una idea puede fijar su música con `"musica": "piano"` (o otro estilo de `src/musica.py`).
    - Haz commit y push de `ideas.json`.
 
+## Situaciones con personajes
+- Las ideas con personajes (`src/ideas_situaciones.py`) siguen este orden: **gancho + situación** (cámara `a`), **reacción** (cámara `b`), dato o tarjeta y libro. Dentro de cada libro, `src/diario.py` gasta primero estas ideas.
+- Un plano se escribe `{"fondo": {"situacion": {"escena": "cena", "cam": "a", "dice": [["ella", "¿Está rico?"], ["el", "Un segundo…"]]}}, "dur": 4.6, "texto": null}`. Las tomas ya están en `assets/situaciones/`; las escenas, sus voces y su sitio, en `QUIEN` de `src/personajes.py`:
+  - `ines` (tequiero; voces `ella` y `movil`, que es «Daniel»; Inés siempre de espaldas, sin cara) · `walter` (nadie) · `pareja` (nosotros; `a` y `b`) · `autobus` (cuenta; `sara`) · `cena` (hiper; `el` y `ella`) · `cama` (hiper; `el`) · `lector` (abras; `ella` y `libro`) · `familia` (mires; `tomas`, `luis`) · `forastero` (creas; `julian`, `ines`) · `oraculo` (elijas; `oraculo`, `elias` en `a`, `marta` en `b`) · `carro` (leas; `primero`, `camara`, `julian`, `oraculo`).
+- Frases de menos de 40 letras; 1 bocadillo con el gancho (2 si el gancho es corto) y hasta 3 en `b`. Cada plano, entre 4 y 5,6 s. Si no caben, `src/pro.py` da un error al generar: acorta las frases. Primera situación siempre en `a`.
+- Al ampliar ideas (paso 7), al menos la mitad deben llevar personajes. Los diálogos cumplen las mismas reglas de la ficha que el resto: no revelan nada ni inventan datos.
+
 ## Estilo realista (Blender)
 - Los libros que tienen sus dos tomas en `assets/tomas/` (`<libro>_a.mp4` y `<libro>_b.mp4`) salen con el estilo realista; `src/diario.py` lo hace solo mediante `src/tomas.py` (tomas) y `src/pro.py` (montaje). Los demás salen con los fondos dibujados. Es normal que convivan los dos hasta terminar todas las tomas.
 - `src/pro.py` monta el vídeo: gancho legible desde el primer fotograma, tarjetas en 3D recortadas a su contenido, corrección de color, transiciones con desenfoque de movimiento, cierre con la cubierta real y el botón «Enlace en la bio», efectos de sonido sincronizados y volumen a -14 LUFS.

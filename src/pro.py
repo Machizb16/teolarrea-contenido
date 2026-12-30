@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy.io import wavfile
 import tomas as TM
 import musica as Mu
+import personajes as PJ
 T = TM.T
 W, H, FPS = T.W, T.H, T.FPS
 ARRIBA, ABAJO = 170, 1560
@@ -41,13 +42,13 @@ def muelle(t, f=9.0, a=8.0):
 # ---------------------------------------------------------------- color y ambiente
 class Color:
     """Corrección de color de las tomas: más luz si hacen falta, contraste, saturación y altas luces cálidas."""
-    def __init__(s, im):
+    def __init__(s, im, sat=1.2, con=.16):
         g = float(np.clip(235 / max(1.0, np.percentile(im, 97)), 1.0, 1.35)); x = np.clip(np.arange(256) / 255 * g, 0, None)
         x = np.where(x > .8, .8 + .2 * np.tanh((x - .8) / .2), x)   # las luces no se queman
-        c = x + .16 * (x * x * (3 - 2 * x) - x)
+        c = x + con * (x * x * (3 - 2 * x) - x)
         s.lut = np.stack([np.clip(c * k + d * (1 - x), 0, 1) for k, d in ((1.025, 0.0), (1.0, .002), (.965, .008))], -1)
         s.lut = (s.lut * 255).astype(np.uint8)[None]
-        L = np.array([.299, .587, .114]); s.sat = (np.eye(3) * 1.2 + (1 - 1.2) * L[None]).astype(np.float32)
+        L = np.array([.299, .587, .114]); s.sat = (np.eye(3) * sat + (1 - sat) * L[None]).astype(np.float32)
     def __call__(s, im): return cv2.LUT(cv2.transform(im, s.sat), s.lut)
 
 
@@ -296,6 +297,39 @@ class Plano:
     def cerrar(s): s.toma.cerrar()
 
 
+class Escena:
+    """Un plano con personajes: la toma de stop motion, el gancho o el texto, y el diálogo en bocadillos."""
+    def __init__(s, i, p, idea, libro, est, estado):
+        q = p['fondo']['situacion']; s.esc, cam, dice = q['escena'], q.get('cam', 'a'), q.get('dice', []); d = s.dur = p.get('dur', 4.0); s.clave = 'situacion'; s.quieto = False; s.tarj = None; s.rot = []; s.libro = libro
+        estado['clave'] = 'situacion'; s.toma = PJ.Clip(s.esc, cam); s.color = None; f0, kf, ac, _ = TM.LIB[libro]; claro = s.esc in PJ.CLARAS; s.scrim = None; y0 = ARRIBA
+        if i == 0:
+            cj = (CREMA, TINTA, TM.ROJO) if libro in CLAROS else (ac, BLANCO, (255, 214, 120)) if claro or est['gancho'] == 'cinta' else None
+            for tam in (128, 116, 104, 92, 80):   # el gancho deja sitio al primer bocadillo
+                h = Rotulo(idea['gancho'], f0, int(tam * kf * (.92 if cj else 1)), 'cinta' if cj else est['gancho'], libro, idea.get('rojo', []), 0.0, 900 if not cj else 870, cj, visible=True)
+                try: s.dial = PJ.bocadillos(s.esc, cam, dice, d - .5, max(.9, h.fin() + .25), ac, ARRIBA + h.alto + 40); break
+                except ValueError:
+                    if tam == 80: raise
+            h.coloca(ARRIBA); s.rot.append(h)
+        else: s.dial = PJ.bocadillos(s.esc, cam, dice, d - .3, .35, ac, y0)
+        if p.get('texto'):
+            t0 = .30 if i else max(1.0, s.rot[0].fin() + .3); cj = (CREMA, TINTA, TM.ROJO); ct = est['texto']
+            if ct == 'maquina': tx = Rotulo(p['texto'], T.COURB, 54, 'maquina', libro, (), t0, 860, cj); tx.cps = max(38, tx.n / max(.6, d - t0 - 1.8))
+            elif ct == 'anton': tx = Rotulo(p['texto'].upper(), f0, int(68 * kf), 'franja', libro, (), t0, 860, cj)
+            else: tx = Rotulo(p['texto'], T.PAGI, 66, 'banda', libro, (), t0, 860, cj, paso=.045)
+            tx.coloca(ABAJO - 20 - tx.alto); s.rot.append(tx)
+        if i == 0 and not s.rot[0].caja: y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; s.scrim = 1 - .55 * np.exp(-((y - .16) / .17) ** 2)
+    def __call__(s, u, t):
+        b = s.toma.crudo(t)
+        if s.color is None: s.color = Color(s.toma.f[len(s.toma.f) // 2], 1.08, .08); s._b = None
+        if s._b is not b: s._b = b; s._c = s.color(b)
+        z = 1 + .035 * u; im = cv2.warpAffine(s._c, np.float32([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H * .45]]), (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE).astype(np.float32) / 255
+        if s.scrim is not None: im *= s.scrim
+        for q in s.rot: q(im, t)
+        for q in s.dial: q(im, t)
+        return im
+    def cerrar(s): s.toma.cerrar()
+
+
 def _boton(t, libro, y):
     col, tin = resalte(libro); f = TM.fuente(libro, 74); w = int(f.getlength(t)) + 110; p = _caja(w, 132, col, 66); bb = f.getbbox('E')
     ImageDraw.Draw(p).text((55, 66 - (bb[1] + bb[3]) / 2), t, font=f, fill=tin + (255,)); return Pieza(p, (W / 2, y), .4)
@@ -352,6 +386,14 @@ def _toque(f=170, dur=.16):
 def _tecla(r): n = int(.03 * SR); return Mu.bp(r.normal(0, 1, n), 1500, 5000) * np.exp(-np.arange(n) / SR * 170)
 
 
+def _pop(f=430, dur=.09):
+    """El bocadillo que salta: una gota corta que sube de tono."""
+    t = np.arange(int(dur * SR)) / SR; return np.sin(2 * np.pi * (f * t + f * 4 * t * t)) * np.exp(-t * 42) * np.minimum(1, t * 900)
+def _mensaje():
+    t = np.arange(int(.5 * SR)) / SR; return sum(np.sin(2 * np.pi * f * np.maximum(0, t - d)) * np.exp(-np.maximum(0, t - d) * 14) * (t >= d) for f, d in ((880, 0), (1318, .11))) * .5
+def j_par(q): return sum(map(ord, q.voz)) % 2 == 0
+
+
 def sonido(planos, est, num, slug, wav):
     ini = np.cumsum([0] + [p.dur for p in planos]); total = ini[-1]; ta = ini[-2]
     S = Mu.pista(est['musica'], num * 7919 + len(slug), total, ta, list(ini[1:-2])); M = Mu.Mezcla(total); r = np.random.default_rng(num); M.add(_toque(110, .3), 0.0, .30)
@@ -359,6 +401,7 @@ def sonido(planos, est, num, slug, wav):
         t = ini[i]
         if i and not p.quieto: M.add(_soplo(), t - .12, .34, -.3 if i % 2 else .3)
         if p.tarj and not p.quieto: M.add(_toque(130), t + .20, .26)
+        for q in getattr(p, 'dial', []): M.add(_mensaje() if q.msj else _pop(480 if j_par(q) else 390), t + q.t0, .22 if q.msj else .30, float(np.clip(q.punta[0] * 2 - 1, -.5, .5)))
         for q in getattr(p, 'rot', []):
             if q.modo == 'maquina':
                 for c in range(0, q.n, 2): M.add(_tecla(r), t + q.t0 + .12 + c / q.cps, r.uniform(.08, .14), r.uniform(-.2, .2))
@@ -377,7 +420,7 @@ def _volumen(wav):
 # ---------------------------------------------------------------- vídeo completo
 def crear_planos(idea, libro, est, fondo):
     r = random.Random(idea['id']); estado = dict(cams=0)
-    return [Plano(i, p, idea, libro, est, fondo, r, estado) for i, p in enumerate(idea['planos'])] + [Cierre(libro)]
+    return [Escena(i, p, idea, libro, est, estado) if TM.clave(p['fondo']) == 'situacion' else Plano(i, p, idea, libro, est, fondo, r, estado) for i, p in enumerate(idea['planos'])] + [Cierre(libro)]
 
 
 def fotogramas(planos, tipo):
@@ -410,8 +453,15 @@ def producir(idea, libro, est, num, fondo, destino):
 
 def portada(idea, libro, path):
     """El libro sobre la mesa, el gancho y el botón, con el mismo estilo que el vídeo."""
-    t = TM.Toma(libro, 'a', 5.0, 4.0); b = t.crudo(1.0); t.cerrar(); im = Color(b)(b).astype(np.float32) / 255; claro = libro in CLAROS; y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
-    f0, k, _, _ = TM.LIB[libro]; q = Rotulo(idea['gancho'], f0, int(136 * k), 'banda', libro, idea.get('rojo', []), 0, 920 if not claro else 860, (CREMA, TINTA, TM.ROJO) if claro else None, visible=True).coloca(190)
+    sit = next((p['fondo']['situacion'] for p in idea['planos'] if TM.clave(p['fondo']) == 'situacion'), None); claro = libro in CLAROS or bool(sit and sit['escena'] in PJ.CLARAS)
+    if sit: t = PJ.Clip(sit['escena'], 'a'); b = t.crudo(1.5); im = Color(b, 1.08, .08)(b).astype(np.float32) / 255
+    else: t = TM.Toma(libro, 'a', 5.0, 4.0); b = t.crudo(1.0); t.cerrar(); im = Color(b)(b).astype(np.float32) / 255
+    y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+    f0, k, _, _ = TM.LIB[libro]; tope = H * PJ.QUIEN[sit['escena'] + '_a'][0] - 40 if sit else H
+    for tam in (136, 124, 112, 100, 88):   # sin tapar las caras
+        q = Rotulo(idea['gancho'], f0, int(tam * k), 'banda', libro, idea.get('rojo', []), 0, 920 if not claro else 860, (CREMA, TINTA, TM.ROJO) if claro else None, visible=True)
+        if 190 + q.alto <= tope: break
+    q.coloca(190)
     if not claro: im *= 1 - .72 * np.exp(-np.clip((y * H - 190 - q.alto) / 230, 0, None) ** 2)
     q(im, 0.0); a, _, _, enlace = TM._lineas_cta(libro); p = _boton('ENLACE EN LA BIO' if enlace else a, libro, 1600); p.sombra(im); p.pinta(im)
     Image.fromarray(np.clip(im * T.VIG_SUAVE * 255, 0, 255).astype(np.uint8)).save(path, quality=92)

@@ -56,6 +56,9 @@ def fondo(spec, dur):
         return C.fondo(spec)
     if isinstance(spec, str):
         return getattr(S, spec)()
+    if 'situacion' in spec:   # solo si faltan las tomas del libro: la escena sin bocadillos
+        import personajes as PJ, numpy as np
+        q = spec['situacion']; c = PJ.Clip(q['escena'], q.get('cam', 'a')); return lambda u, t: c.crudo(t).astype(np.float32) / 255
     if 'clock' in spec:
         h, m = spec['clock']; return S.clock_at(h, m, spec.get('segundos'))
     if 'notebook' in spec:
@@ -191,8 +194,11 @@ def libres_por_libro(ideas, est):
     return {l: [i for i in ideas if libro_de(i) == l and i['id'] not in est['usadas']] for l in LIBROS}
 
 
+def con_personajes(idea): return any(isinstance(p['fondo'], dict) and 'situacion' in p['fondo'] for p in idea['planos'])
+
+
 def elegir(ideas, est, n):
-    """n piezas de libros distintos elegidos al azar (si no hay bastantes libros con ideas, repite)."""
+    """n piezas de libros distintos elegidos al azar (si no hay bastantes libros con ideas, repite). Dentro de cada libro van primero las ideas con personajes."""
     import random
     lib = libres_por_libro(ideas, est)
     con = [l for l in LIBROS if lib[l]]
@@ -201,7 +207,7 @@ def elegir(ideas, est, n):
     while len(sel) < n and any(lib[l] for l in con):
         for l in con:
             if lib[l] and len(sel) < n:
-                sel.append(lib[l].pop(random.randrange(len(lib[l]))))
+                con_p = [i for i in lib[l] if con_personajes(i)]; i = random.choice(con_p or lib[l]); lib[l].remove(i); sel.append(i)
     return sel
 
 

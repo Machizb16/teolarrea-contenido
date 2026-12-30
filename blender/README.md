@@ -23,7 +23,13 @@ Terminado el 29/12/2026: las 20 tomas están en `assets/tomas/` y se ha probado 
 4. Prueba: `TRABAJO=/tmp/prueba python3 src/diario.py --ids ID`. No generes muchas ideas en la misma orden: con 9 seguidas se agotó la memoria (8 GB); de dos en dos va bien. Para repetir una idea ya generada, añade `FORCE=1`; si no, se reutiliza el vídeo anterior.
 
 ## Segunda fase (solo si el autor la pide)
-Objetos en movimiento (hilo, foto que cae, vapor, llama), textos en notas de papel dentro de la escena, 4 o 5 planos por vídeo y efectos de sonido. Personas y manos no quedan creíbles en Blender.
+Objetos en movimiento (hilo, foto que cae, vapor, llama), textos en notas de papel dentro de la escena, 4 o 5 planos por vídeo y efectos de sonido. Personas y manos realistas no quedan creíbles en Blender; por eso los personajes son muñecos de estilo stop motion.
 
 ## Notas
 - `assets/cubiertas/nadie.jpg` está recompuesta con la ilustración original; cámbiala si el autor pasa el archivo de la portada. `hiper.jpg` sale de una captura de 578 px; mejor un original más grande.
+
+## Situaciones con personajes
+- `muneco.py`: el muñeco articulado (`Muneco(...)` y `pose(...)`) y la utilería. `escenas.py`: las 11 situaciones, con dos cámaras cada una.
+- Prueba rápida: `python3 blender/escenas.py /tmp/p cena a 324 576 10 4,12` (unos 10 s por fotograma).
+- Toma completa: `python3 blender/escenas.py /tmp/t cena a 608 1080 12` (20 fotogramas, unos 30 s cada uno con 4 a la vez). Se salta los que ya existen.
+- Al terminar: `python3 blender/escenas.py /tmp/t montar` crea `assets/situaciones/<escena>_<cam>.mp4`. Si cambias el encuadre, ajusta `QUIEN` en `src/personajes.py`.
