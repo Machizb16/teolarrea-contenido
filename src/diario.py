@@ -112,70 +112,56 @@ def variantes(idea, evitar=()):
     return est
 
 
-def generar(ideas_sel, todas):
-    import series as S, coleccion as C, leas, cuenta as CU, tequiero as TQ, nosotros as NS
-    import tomas as TM
-    hoy = datetime.date.today().isoformat()
-    out = os.path.join(os.environ['TRABAJO'], 'salida', hoy); os.makedirs(out, exist_ok=True)
-    man = []; usados = []
-    for idea in ideas_sel:
-        libro = libro_de(idea)
-        est = variantes(idea, usados[-2:]); usados.append(est)   # con más de 3 piezas solo se evita repetir con las dos anteriores
-        num = [i['id'] for i in todas].index(idea['id']) + 1
+def generar_una(idea, libro, est, num, out):
+    """Genera el vídeo y la portada de una idea y devuelve su ficha para el manifest."""
+    import series as S, coleccion as C, cuenta as CU, hiper as HP, tequiero as TQ, nosotros as NS, tomas as TM
+    video = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.mp4'); cov = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.jpg')
+    if TM.hay(libro):   # estilo realista: montaje profesional (src/pro.py)
+        import pro
+        pro.producir(idea, libro, est, num, fondo, video); pro.portada(idea, libro, cov); est['tomas'] = libro
+    else:               # sin tomas de Blender: fondos dibujados
         spec = dict(slug=idea['slug'], hook=idea['gancho'], red=tuple(r.strip('.,:;¿?¡!«»').upper() for r in idea.get('rojo', [])),
                     pos=[p.get('pos') for p in idea['planos']],
                     shots=[((lambda s=p['fondo'], d=p.get('dur', 3.7): fondo(s, d)), p.get('dur', 3.7), p.get('texto'))
-                           for p in idea['planos']])
-        spec['estilo'] = est; spec['musica'] = est['musica']
-        if libro != 'nadie':
-            spec['hook_font'] = (C.ANTON, 104)
-            if TM.hay(libro): spec['cinta'] = TM.LIB[libro][2]
-            elif libro == 'hiper':
-                import hiper as HP
-                spec['cierre'] = HP.asegurar_cierres(); spec['cinta'] = HP.TERRA
-            elif libro == 'cuenta':
-                spec['cierre'] = CU.asegurar_cierres(); spec['cinta'] = CU.AZUL
-            elif libro == 'tequiero':
-                spec['cierre'] = TQ.asegurar_cierres(); spec['cinta'] = TQ.ROJO
-            if libro == 'nosotros':   # colores cálidos, sin fondos negros: franjas crema y letra de máquina
-                spec['cinta'] = NS.ROJO; spec['hook_font'] = (NS.COURB, 88)
-                est['claro'] = [NS.CREMA, NS.TINTA, NS.ROJO]
-                if est['texto'] == 'anton': est['texto'] = 'maquina'
-            elif not TM.hay(libro) and libro in ('abras', 'mires', 'creas', 'elijas', 'leas'):
-                spec['cierre'] = C.asegurar_cierres(libro)
-            if libro == 'nosotros' and not TM.hay(libro): spec['cierre'] = NS.asegurar_cierres()
-        if TM.hay(libro):   # estilo realista (Blender) para todos los libros
-            spec['shots'], spec['pos'] = TM.planos(idea, libro, fondo); spec['cierre'] = TM.asegurar_cierres(libro); est['tomas'] = libro
-            spec['fin_cubierta'] = TM.clave(idea['planos'][-1]['fondo']) in TM.CUB
+                           for p in idea['planos']], estilo=est, musica=est['musica'])
+        if libro != 'nadie': spec['hook_font'] = (C.ANTON, 104)
+        if libro == 'hiper': spec['cierre'] = HP.asegurar_cierres(); spec['cinta'] = HP.TERRA
+        elif libro == 'cuenta': spec['cierre'] = CU.asegurar_cierres(); spec['cinta'] = CU.AZUL
+        elif libro == 'tequiero': spec['cierre'] = TQ.asegurar_cierres(); spec['cinta'] = TQ.ROJO
+        elif libro == 'nosotros':   # colores cálidos, sin fondos negros: franjas crema y letra de máquina
+            spec['cinta'] = NS.ROJO; spec['hook_font'] = (NS.COURB, 88); spec['cierre'] = NS.asegurar_cierres()
+            est['claro'] = [NS.CREMA, NS.TINTA, NS.ROJO]
+            if est['texto'] == 'anton': est['texto'] = 'maquina'
+        elif libro != 'nadie': spec['cierre'] = C.asegurar_cierres(libro)
         S.render_video(num, spec); S.assemble(num, spec)
-        src = os.path.join(S.OUT, f'TikTok_{num:02d}_{idea["slug"]}.mp4')
-        video = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.mp4'); shutil.copy(src, video)
-        cov = os.path.join(out, f'{idea["id"]}_{idea["slug"]}.jpg')
-        if libro == 'nadie':
-            TM.portada(idea, libro, cov) if TM.hay(libro) else portada(idea, num, cov)
-            texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
-            tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
-        else:
-            if TM.hay(libro):
-                TM.portada(idea, libro, cov)
-            elif libro == 'hiper':
-                import hiper as HP
-                HP.portada(idea, cov)
-            elif libro == 'cuenta':
-                CU.portada(idea, cov)
-            elif libro == 'tequiero':
-                TQ.portada(idea, cov)
-            elif libro == 'nosotros':
-                NS.portada(idea, cov)
-            else:
-                C.portada(idea, cov)
-            fin = NS.cta_fin() if libro == 'nosotros' else CTA_FIN_LIBRO.get(libro, CTA_FIN)
-            texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{fin}\n\n{hashtags(idea)}'
-            tags = idea.get('tags_youtube', TAGS_COL)
-        man.append(dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
-                        titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'),
-                        texto=texto, tags_youtube=tags))
-        print('generada', idea['id'], est, flush=True)
+        shutil.copy(os.path.join(S.OUT, f'TikTok_{num:02d}_{idea["slug"]}.mp4'), video)
+        if libro == 'nadie': portada(idea, num, cov)
+        else: {'hiper': HP, 'cuenta': CU, 'tequiero': TQ, 'nosotros': NS}.get(libro, C).portada(idea, cov)
+    if libro == 'nadie':
+        texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
+        tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
+    else:
+        fin = NS.cta_fin() if libro == 'nosotros' else CTA_FIN_LIBRO.get(libro, CTA_FIN)
+        texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{fin}\n\n{hashtags(idea)}'
+        tags = idea.get('tags_youtube', TAGS_COL)
+    print('generada', idea['id'], est, flush=True)
+    return dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
+                titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'), texto=texto, tags_youtube=tags)
+
+
+def generar(ideas_sel, todas):
+    import tomas as TM
+    hoy = datetime.date.today().isoformat()
+    out = os.path.join(os.environ['TRABAJO'], 'salida', hoy); os.makedirs(out, exist_ok=True)
+    orden = [i['id'] for i in todas]; usados = []; tareas = []
+    for idea in ideas_sel:
+        est = variantes(idea, usados[-2:]); usados.append(est)   # con más de 3 piezas solo se evita repetir con las dos anteriores
+        tareas.append((idea, libro_de(idea), est, orden.index(idea['id']) + 1, out))
+    n = min(len(tareas), max(1, (os.cpu_count() or 1) // 2))
+    if n > 1 and all(TM.hay(t[1]) for t in tareas):   # las piezas del día, a la vez
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(n) as ex: man = list(ex.map(generar_una, *zip(*tareas)))
+    else: man = [generar_una(*t) for t in tareas]
     json.dump(man, open(os.path.join(out, 'manifest.json'), 'w'), ensure_ascii=False, indent=1)
     print('MANIFEST', os.path.join(out, 'manifest.json'))
 

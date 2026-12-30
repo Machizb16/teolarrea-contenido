@@ -63,8 +63,18 @@ def ctext(d, cx, y, s, f, fill): d.text((cx - d.textlength(s, font=f) / 2, y), s
 
 def envolver(d, s, f, maxw):
     out = []
-    for w_ in s.split():
+    for w_ in s.replace(' €', '\u00a0€').split(' '):
         if out and d.textlength(out[-1] + ' ' + w_, font=f) <= maxw: out[-1] += ' ' + w_
+        else: out.append(w_)
+    return out
+
+
+def partir_mano(d, s, f, maxw):
+    """Como envolver, pero con el ancho real de la letra manuscrita y sin separar una cifra de su «€»."""
+    out = []
+    for w_ in s.replace(' €', '\u00a0€').split(' '):
+        w_ = w_.replace('\u00a0', ' ')
+        if out and mlen(d, out[-1] + ' ' + w_, f) <= maxw: out[-1] += ' ' + w_
         else: out.append(w_)
     return out
 
@@ -187,9 +197,9 @@ def lista_k(items=('¿Es cara?', '¿Es difícil de deshacer?', '¿Se repite?'), 
         if titulo: d.text((180, y - 40), titulo, font=arch(64), fill=AZUL); y += 90
         n = int(max(0, t - 0.3) / ritmo) + 1
         for i, it in enumerate(items[:n]):
-            mtext(d, (180, y), it, mano(70), TINTA)
             if (t - 0.3 - i * ritmo) > 0.4: d.line((90, y + 40, 112, y + 64, 140, y + 14), fill=MOSTAZA, width=10)
-            y += 180
+            for l in partir_mano(d, it, mano(70), W - 260): mtext(d, (180, y), l, mano(70), TINTA); y += 90
+            y += 90
         return T.arr(im)
     return fn
 

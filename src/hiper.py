@@ -108,8 +108,9 @@ def respira(fases=(('INHALA', 4), ('RETÉN', 7), ('EXHALA', 8))):
         im = base.copy(); d = ImageDraw.Draw(im); cx, cy = W / 2, AH * 0.56
         d.ellipse((cx - r - 30, cy - r - 30, cx + r + 30, cy + r + 30), fill=(232, 214, 196))
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=TERRA)
-        ctext(d, cx, cy - 90, nombre, arch(84), CREMA)
-        ctext(d, cx, cy + 10, str(s - int(tt - acc)), arch(120), CREMA)
+        e = min(1.0, r / 270)   # la letra encoge con el círculo
+        ctext(d, cx, cy - 90 * e, nombre, arch(int(84 * e)), CREMA)
+        ctext(d, cx, cy + 10 * e, str(s - int(tt - acc)), arch(int(120 * e)), CREMA)
         return T.arr(im)
     return fn
 

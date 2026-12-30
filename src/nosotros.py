@@ -63,7 +63,7 @@ def envolver(d, s, f, maxw):
     return out
 
 
-SUELTO = False   # True: el papel de fondo sale verde puro para poner las tarjetas sueltas sobre la toma (ver tomas.suelta)
+SUELTO = False   # True: el papel de fondo sale verde puro para poner las tarjetas sueltas sobre la toma (ver pro.Tarjeta)
 
 
 def papel(color=CREMA, seed=1, k=5, w=W, h=AH):
@@ -114,8 +114,8 @@ def _polaroid(img, cx, cy, ang, escena, pie, seed=0):
         d.rectangle((x0, y0, x1, y1), fill=(236, 210, 200))
         d.rounded_rectangle((x0 + 20, (y0 + y1) / 2 - 30, w / 2 - 10, (y0 + y1) / 2 + 30), radius=30, fill=(210, 160, 140))
         d.rounded_rectangle((w / 2 + 10, (y0 + y1) / 2 - 30, x1 - 20, (y0 + y1) / 2 + 30), radius=30, fill=(190, 140, 120))
-    f = mano(42); lines = envolver(d, pie, f, w - 60); y = y1 + 14
-    for l in lines[:2]: ctext(d, w / 2, y, l, f, LAPIZ); y += 50
+    f = mano(40); lines = envolver(d, pie, f, w - 60); y = y1 + (4 if len(lines) > 1 else 24)
+    for l in lines[:2]: ctext(d, w / 2, y, l, f, LAPIZ); y += 46
     p = p.rotate(ang, expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0))
     m = Image.new('L', (w, h), 255).rotate(ang, expand=True, fillcolor=0)
     sh = Image.new('L', img.size, 0); sh.paste(m, (int(cx - p.width / 2) + 14, int(cy - p.height / 2) + 20))

@@ -11,10 +11,9 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
 
 ## Pasos de cada ejecución
 1. Ejecuta `bash scripts/setup.sh`.
-2. Ejecuta `TRABAJO=/tmp/teolarrea python3 src/diario.py --n 2`. Tarda unos 4 minutos y escribe `/tmp/teolarrea/salida/<fecha>/manifest.json`.
+2. Ejecuta `TRABAJO=/tmp/teolarrea python3 src/diario.py --n 2`. Tarda unos 2 minutos (hace las dos piezas a la vez) y escribe `/tmp/teolarrea/salida/<fecha>/manifest.json`.
    - Elige solo los libros y las ideas. Al final imprime cuántas ideas quedan sin usar de cada libro.
-   - También elige solo la música (`src/musica.py`: cine, piano, pulso, lofi, pizzicato o ambiente) y el formato de cada pieza (gancho en franja oscura, franja roja o palabra a palabra; texto en cursiva, mayúsculas o máquina de escribir; transiciones por fundido, corte o zoom), distintos entre las dos piezas del día. Quedan anotados en el manifest (`musica`, `formato`).
-   - La primera vez que sale un libro de la colección, también genera sus escenas de cierre (es normal que tarde algo más).
+   - También elige solo la música (`src/musica.py`: cine, piano, pulso, lofi, pizzicato o ambiente) y el formato de cada pieza (gancho en letras sueltas con la palabra clave resaltada, en franjas de color o con golpe palabra a palabra; texto en cursiva, mayúsculas o máquina de escribir; transiciones por fundido desenfocado, barrido o zoom), distintos entre las dos piezas del día. Quedan anotados en el manifest (`musica`, `formato`).
    - Si responde «NO QUEDAN IDEAS», haz antes el paso 7 y repite este paso.
 3. Ejecuta `bash scripts/publicar_media.sh /tmp/teolarrea/salida/<fecha>`. Devuelve `BASE_URL`.
    - Comprueba con `curl -sI` que `BASE_URL/<archivo>.mp4` responde 200.
@@ -67,7 +66,9 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
    - Haz commit y push de `ideas.json`.
 
 ## Estilo realista (Blender)
-- Los libros que tienen sus dos tomas en `assets/tomas/` (`<libro>_a.mp4` y `<libro>_b.mp4`) salen con el estilo realista; `src/diario.py` lo hace solo mediante `src/tomas.py`. Los demás salen con los fondos dibujados. Es normal que convivan los dos hasta terminar todas las tomas.
+- Los libros que tienen sus dos tomas en `assets/tomas/` (`<libro>_a.mp4` y `<libro>_b.mp4`) salen con el estilo realista; `src/diario.py` lo hace solo mediante `src/tomas.py` (tomas) y `src/pro.py` (montaje). Los demás salen con los fondos dibujados. Es normal que convivan los dos hasta terminar todas las tomas.
+- `src/pro.py` monta el vídeo: gancho legible desde el primer fotograma, tarjetas en 3D recortadas a su contenido, corrección de color, transiciones con desenfoque de movimiento, cierre con la cubierta real y el botón «Enlace en la bio», efectos de sonido sincronizados y volumen a -14 LUFS.
+- Con este estilo la posición del texto se calcula sola: `"pos"` solo decide si va encima (menos de 0,5) o debajo (0,5 o más) de la tarjeta, y sobre la toma nítida va siempre arriba. Los valores exactos de `"pos"` solo cuentan si faltan las tomas de un libro.
 - En la tarea diaria no renderices nada con Blender ni instales `bpy`. Para crear tomas, y solo si el autor lo pide, sigue `blender/README.md`.
 - Las ideas nuevas se escriben igual que siempre: los fondos que decoran se sustituyen por la toma y los que llevan contenido se ven como tarjeta.
 
