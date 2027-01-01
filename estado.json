@@ -92,7 +92,17 @@
   "n62",
   "k13",
   "a26",
-  "h23"
+  "h23",
+  "n61",
+  "c26",
+  "a27",
+  "l14",
+  "m27",
+  "k14",
+  "e17",
+  "x21",
+  "t14",
+  "h22"
  ],
  "historial": [
   {
@@ -412,6 +422,75 @@
     "a26",
     "h23"
    ]
+  },
+  {
+   "fecha": "2027-01-01",
+   "ids": [
+    "n61",
+    "c26",
+    "a27",
+    "l14",
+    "m27",
+    "k14",
+    "e17",
+    "x21",
+    "t14",
+    "h22"
+   ]
   }
+ ],
+ "tiktok": [
+  {
+   "id": "n61",
+   "cuando": "2027-01-02T16:18:00+01:00"
+  },
+  {
+   "id": "c26",
+   "cuando": "2027-01-02T20:37:00+01:00"
+  },
+  {
+   "id": "a27",
+   "cuando": "2027-01-03T13:41:00+01:00"
+  },
+  {
+   "id": "l14",
+   "cuando": "2027-01-03T20:00:00+01:00"
+  },
+  {
+   "id": "m27",
+   "cuando": "2027-01-04T12:31:00+01:00"
+  },
+  {
+   "id": "k14",
+   "cuando": "2027-01-04T17:39:00+01:00"
+  },
+  {
+   "id": "e17",
+   "cuando": "2027-01-05T16:00:00+01:00"
+  },
+  {
+   "id": "x21",
+   "cuando": "2027-01-05T20:17:00+01:00"
+  },
+  {
+   "id": "t14",
+   "cuando": "2027-01-06T08:14:00+01:00"
+  },
+  {
+   "id": "h22",
+   "cuando": "2027-01-06T21:37:00+01:00"
+  }
+ ],
+ "retos": [
+  "Mira por la ventana. Escribe el color del primer coche que veas. ¿Cuál se repite más?",
+  "Escribe dos verdades y una mentira. El siguiente, que encuentre la mentira.",
+  "Escribe la primera frase de una historia. El siguiente la continúa. Solo una frase.",
+  "¿Cuál es el libro más gastado de tu casa? Se admiten manchas de café.",
+  "Etiqueta a quien siempre llega corriendo a la foto. Que se defienda.",
+  "¿Máster o trabajar ya? Elige y convence al de arriba con una sola frase.",
+  "Fresa o limón. Tienes dos segundos. ¿Qué bando gana?",
+  "¿Quién dijo «te quiero» primero? Contestad los dos a la vez.",
+  "Manda este vídeo a quien esté hablando con alguien que aún no conoce en persona.",
+  "Reto de esta noche: cena con los móviles en otra habitación. ¿Quién aguanta?"
  ]
 }

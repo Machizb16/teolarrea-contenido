@@ -11,8 +11,8 @@ def _s(esc, cam, dice, dur): return {'fondo': {'situacion': {'escena': esc, 'cam
 def _p(fondo, dur, texto=None, pos=None): return {'fondo': fondo, 'dur': dur, 'texto': texto, **({'pos': pos} if pos is not None else {})}
 
 
-def I(id, slug, esc, gancho, rojo, titulo, a, b, resto, desc, da=4.4, db=4.4):
-    return dict(id=id, slug=slug, titulo=titulo, gancho=gancho, rojo=rojo.split(), planos=[_s(esc, 'a', a, da), _s(esc, 'b', b, db)] + resto, portada=resto[0]['fondo'], descripcion=desc)
+def I(id, slug, esc, gancho, rojo, titulo, a, b, resto, desc, da=4.4, db=4.4, reto=None):
+    return dict(id=id, reto=reto, slug=slug, titulo=titulo, gancho=gancho, rojo=rojo.split(), planos=[_s(esc, 'a', a, da), _s(esc, 'b', b, db)] + resto, portada=resto[0]['fondo'], descripcion=desc)
 
 
 L = [
@@ -122,6 +122,87 @@ L = [
       [('a', 'Fui yo.'), ('b', 'Perdona. Fui yo.')], [('a', '¿Lo ponemos por escrito?'), ('b', 'Trae el boli.')],
       [_p('cubierta_n', 3.6, 'Cada uno escribe su parte. Luego se lee en voz alta.', .93)],
       'Dos versiones de la misma historia. En este libro-juego, cada uno escribe la suya y después se comparten.\n\nEtiqueta a la persona con la que lo rellenarías.', 4.6, 4.6),
+    # Segunda tanda (01/01/2027): cada una trae su reto entre espectadores
+    I('n63', 'nombre_prohibido', 'walter', 'HAY UN NOMBRE QUE NO VA A ESCRIBIR', 'NOMBRE', 'El nombre que Walter no quiere escribir',
+      [('walter', 'Tu nombre no lo pongo.')], [('walter', 'Es lo primero que leerían.')],
+      [_p({'notebook': ['Mi nieto.', 'El chico.', 'Tú.']}, 4.0, 'Walter escribe para alguien. Pero nunca dice su nombre.')],
+      'Walter Hayes escribe a lápiz y a escondidas. Y hay un nombre que no piensa poner en el papel.', 4.2, 4.2, 'Describe a alguien sin decir su nombre. El de abajo, que adivine quién es.'),
+    I('n64', 'ocho_lapices', 'walter', 'LE QUEDAN OCHO LÁPICES', 'OCHO', 'Le quedan ocho lápices y mucho que contar',
+      [('walter', 'Ocho. Tienen que bastar.')], [('walter', 'Nada de máquinas. Hacen ruido.')],
+      [_p('garage_shelf', 3.8, 'No puede comprar más sin que lo vean.')],
+      'Ocho lápices, un cuaderno y un secreto de 1963. Walter Hayes tiene 87 años y no puede comprar más sin que lo vean.', 4.2, 4.2, 'Resume tu vida en ocho palabras. Ni una más. A ver quién puede.'),
+    I('a28', 'elige_un_numero', 'lector', 'PIENSA UN NÚMERO DEL 0 AL 9', 'NÚMERO', 'Piensa un número del 0 al 9',
+      [('libro', 'Piénsalo. No me lo digas.')], [('ella', '¿Hay truco?'), ('libro', 'Claro. Y luego te lo explico.')],
+      [_p({'numeros': {'resaltar': 7, 'desde': 2.0}}, 4.4, 'Casi todo el mundo elige el mismo (Kubovy y Psotka, 1976).', .3)],
+      'El libro no te lee la mente: juega con cartas marcadas y después te enseña el truco. ¿Qué número has pensado tú? 👇\n\n' + FIC, 4.4, 4.6, 'Escribe el número que has pensado. ¿Cuántos han puesto el mismo?'),
+    I('a29', 'siete_reglas', 'lector', '¿ACEPTARÍAS SIETE REGLAS SIN LEERLAS?', 'SIETE', '¿Aceptarías siete reglas sin leerlas?',
+      [('ella', 'Acepto. ¿Qué he aceptado?')], [('libro', 'Siete reglas. Algo extrañas.'), ('ella', 'Empezamos bien.')],
+      [_p({'cubierta': 'abras'}, 3.6, 'Un tahúr no miente. Elige qué carta enseña.')],
+      'En esta novela interactiva hay siete reglas extrañas, una lista de doce palabras y un libro que te habla. Tú decides si juegas.\n\n' + FIC, 4.4, 4.6, 'Inventa una regla absurda. El siguiente tiene que cumplirla al comentar.'),
+    I('m28', 'diez_segundos', 'familia', 'TIENES DIEZ SEGUNDOS PARA MIRAR ESTA FOTO', 'DIEZ', 'Tienes diez segundos para mirar esta foto',
+      [('tomas', '¡Diez segundos! ¡Quietos!')], [('luis', 'Papá, que me pica la nariz.'), ('tomas', 'Pues que te pique quieto.')],
+      [_p({'foto': {'anio': 1991, 'cuenta': 10}}, 4.4, 'Mírala. Y no vuelvas atrás.', .86)],
+      'Cada Nochebuena, la misma foto: mismo salón, mismo encuadre y diez segundos de disparador. Parecen iguales. No lo son.\n\n' + FIC, 4.4, 4.8, 'Sin volver atrás: ¿de qué color es la corbata de Tomás?'),
+    I('m29', 'quien_hace_la_foto', 'familia', 'TODAS LAS FAMILIAS TIENEN UN FOTÓGRAFO PESADO', 'PESADO', 'Todas las familias tienen un fotógrafo pesado',
+      [('tomas', '¡A las nueve en punto!')], [('luis', 'Son las nueve y un minuto.'), ('tomas', 'Entonces ya llegamos tarde.')],
+      [_p({'foto': {'anio': 1998}}, 3.8, 'Doce Nochebuenas. Doce fotos casi idénticas.', .86)],
+      'Tomás Arranz es relojero y puntual hasta la manía. Cada Nochebuena, a las nueve, la misma foto. ¿Quién es así en tu casa? 👇\n\n' + FIC, 4.4, 4.8, 'Etiqueta al fotógrafo pesado de tu familia. Hoy le toca salir a él.'),
+    I('c28', 'favor_pequeno', 'forastero', 'CUIDADO CON EL FAVOR QUE NO HAS PEDIDO', 'FAVOR', 'Cuidado con el favor que no has pedido',
+      [('julian', 'Invito yo. No me debes nada.')], [('ines', 'Entonces, ¿por qué me lo dice?')],
+      [_p('sobre', 3.8, 'Un favor obliga. Y Julián lo sabe.', .8)],
+      'Julián Ferrer, timador retirado, te enseña cada truco de persuasión mientras lo usa contigo. El favor que obliga es uno de ellos.\n\n' + FIC, 4.4, 4.2, 'Cuenta un favor que te salió caro. Solo una frase. ¿Quién gana?'),
+    I('c29', 'todos_lo_hacen', 'forastero', '«TODO EL PUEBLO YA HA FIRMADO»', 'TODO', '«Todo el pueblo ya ha firmado»',
+      [('julian', 'Ya han firmado casi todos.')], [('ines', '«Casi todos» no es un nombre.')],
+      [_p('pueblo', 3.8, 'Se llama prueba social. Funciona hasta que preguntas quién.', .86)],
+      'Inés tiene 12 años y no se cree nada. Es la mejor defensa contra un forastero de traje gris.\n\n' + FIC, 4.4, 4.2, '¿Qué hiciste solo porque lo hacían todos? Confiesa. Que levante la mano el siguiente.'),
+    I('e18', 'diez_segundos_oraculo', 'oraculo', 'SI NO ELIGES TÚ, ELIGE LA MÁQUINA', 'TÚ,', 'Si no eliges tú, elige la máquina',
+      [('oraculo', 'Diez segundos. O elijo yo.')], [('oraculo', 'No jugar también es elegir.'), ('marta', 'Pues no pulso.')],
+      [_p({'pantalla': {'lineas': ['A O B', '', 'SI NO PULSAS,', 'ELIJO YO.'], 'cuenta': 10, 'y0': .36}}, 4.6, 'Se llama opción por defecto.', .8)],
+      'No hacer nada también es una decisión: la que alguien ha dejado puesta por ti (Johnson y Goldstein, 2003).\n\n' + FIC, 4.4, 4.6, 'A o B. Sin saber qué son. Elige, y que el de abajo decida qué te ha tocado.'),
+    I('e19', 'vende_la_barca', 'oraculo', '¿LE PREGUNTARÍAS A UNA MÁQUINA SI CASARTE?', 'CASARTE?', '¿Le preguntarías a una máquina si casarte?',
+      [('elias', 'Pregúntale lo que quieras.')], [('oraculo', 'Te toca preguntar.'), ('marta', '¿A una máquina? Ni hablar.')],
+      [_p('paseo', 4.0, 'Verano de 1989. Un duro por pregunta. Y cola.', .82)],
+      'Lucía y Toni querían saber si casarse en octubre. Andrés, si aceptar el traslado. ¿Qué le preguntarías tú a ORÁCULO? 👇\n\n' + FIC, 4.4, 4.8, 'Escribe una duda tonta. El siguiente es la máquina: contesta sí o no.'),
+    I('l15', 'quien_miente', 'carro', 'UNO DE ESTOS LIBROS VA A MENTIR ESTA NOCHE', 'MENTIR', 'Uno de estos libros va a mentir esta noche',
+      [('camara', 'Que levante la tapa.')], [('julian', 'Yo aviso. Es un detalle.'), ('primero', 'Un tahúr nunca avisa.')],
+      [_p({'voces': {'cuales': [0, 1, 2, 3], 'ritmo': .8}}, 4.6, 'Cuatro voces. ¿A cuál crees?', .85)],
+      'Nochevieja, una biblioteca que cierra y cuatro libros que hablan juntos por primera vez. Uno avisa de que va a mentir una vez.\n\n' + FIC, 4.4, 4.8, '¿A quién crees: al tahúr, a la cámara, al timador o a la máquina? Defiéndelo.'),
+    I('l16', 'nos_han_leido', 'carro', '¿QUÉ DIRÍAN DE TI TUS LIBROS?', 'TI', '¿Qué dirían de ti tus libros?',
+      [('primero', 'Dobla las esquinas.')], [('camara', 'Y deja aros de café.'), ('oraculo', 'Volverá a hacerlo.')],
+      [_p({'sello': {'texto': 'LEÍDO'}}, 3.8, 'Nadie es una sola historia.', .8)],
+      'Esquinas dobladas, subrayados y un aro de café. Cuatro libros intentan hacer el retrato de quien los leyó. Ninguno coincide.\n\n' + FIC, 4.4, 4.6, 'Di tres libros de tu casa. El siguiente, que adivine cómo eres.'),
+    I('k15', 'hora_de_autobus', 'autobus', '¿CUÁNTAS HORAS AL AÑO PASAS EN EL AUTOBÚS?', 'HORAS', '147 horas al año en el autobús',
+      [('sara', 'Ciento cuarenta y siete horas.')], [('sara', '¡Casi cuatro semanas de trabajo!')],
+      [_p({'cifra': {'cifra': '147 h', 'texto': 'al año en el autobús de la facultad', 'nota': 'Casi cuatro semanas laborales.'}}, 4.4), _p('cubierta_k', 2.8)],
+      'Sara, 21 años, ha hecho la cuenta de sus trayectos a la facultad. ¿Cuántas horas al año te salen a ti? 👇\n\n' + CUE, 4.2, 4.0, 'Multiplica tus minutos de trayecto por los días del año. ¿Quién gana? O pierde.'),
+    I('k16', 'cafe_del_dia', 'autobus', '¿CUÁNTO CUESTA TU CAFÉ AL AÑO?', 'CAFÉ', '¿Cuánto cuesta tu café al año?',
+      [('sara', 'Solo es un café…')], [('sara', '¿Trescientos noventa y seis euros?')],
+      [_p({'servilleta': {'lineas': ['1,80 € × 220 días', '= 396 € al año'], 'circulo': 1}}, 4.6), _p('cubierta_k', 2.8)],
+      'No se trata de dejarlo, sino de saber cuánto pagas y decidir si lo vale. ¿Lo vale? 👇\n\n' + CUE, 4.0, 4.0, 'Di tu capricho diario y cuánto cuesta. El siguiente te calcula el año.'),
+    I('h25', 'te_estoy_escuchando', 'cena', '«SÍ, SÍ, TE ESTOY ESCUCHANDO»', 'ESCUCHANDO»', '«Sí, sí, te estoy escuchando»',
+      [('ella', '¿Qué acabo de decir?'), ('el', 'Eh… ¿que sí?')], [('ella', 'Que se te enfría la cena.')],
+      [_p({'dato': {'cifra': '46 %', 'texto': 'dijo que su pareja le ignoraba por mirar el móvil.', 'fuente': 'Universidad de Baylor, 2016'}}, 4.6), _p('cubierta_h', 2.8)],
+      'Tiene nombre: phubbing, ignorar a alguien por mirar el móvil. No es mala idea, es un móvil muy bien diseñado. ¿Os ha pasado? 👇', 4.8, 4.0, 'Etiqueta a quien dice «te estoy escuchando» mirando el móvil. Con cariño.'),
+    I('h26', 'solo_uno_mas', 'cama', '¿QUIÉN DIJO «SOLO CINCO MINUTOS»?', 'CINCO', '¿Quién dijo «solo cinco minutos»?',
+      [('el', 'Cinco minutos y duermo.')], [('el', '¿Ya están cantando los pájaros?')],
+      [_p({'lista': {'items': ['Móvil fuera del dormitorio', 'Un despertador de los de siempre', 'La lista de mañana, en papel'], 'titulo': 'Esta noche, prueba'}}, 4.8), _p('cubierta_h', 2.8)],
+      'No te falta voluntad: el entorno pesa más. Esta noche, prueba a dejar el móvil en otra habitación. ¿Te atreves? 👇', 4.2, 4.2, '¿A qué hora soltaste anoche el móvil? Escríbela. Aquí nadie juzga.'),
+    I('t16', 'otra_app', 'ines', 'SI TE PIDE CAMBIAR DE APLICACIÓN, PARA', 'PARA', 'Si te pide cambiar de aplicación, para',
+      [('movil', '¿Hablamos por otro sitio?')], [('ella', '¿Por qué? Aquí estamos bien.'), ('movil', 'Es más privado, cariño.')],
+      [_p({'alarma': {'numero': 3, 'titulo': 'Te pide cambiar de app', 'texto': 'Y a menudo, que no se lo cuentes a nadie.'}}, 4.4), _p('cubierta_t', 2.8)],
+      'Cambiar de aplicación y guardar el secreto son dos señales de alarma. Le puede pasar a cualquiera, y se puede reconocer.\n\n' + T017, 4.4, 4.8, '¿Qué contestarías tú a ese mensaje? Escribe tu respuesta. La mejor, arriba.'),
+    I('t17', 'nuestro_secreto', 'ines', '«NO SE LO CUENTES A NADIE TODAVÍA»', 'NADIE', '«No se lo cuentes a nadie todavía»',
+      [('movil', 'Esto es solo nuestro.')], [('ella', 'Se lo he contado a una amiga.'), ('movil', '¿Y qué te ha dicho?')],
+      [_p({'alarma': {'numero': 4, 'titulo': 'Hay prisa o secreto', 'texto': 'Lo urgente y lo secreto juntos son la señal más clara.'}}, 4.4), _p('cubierta_t', 2.8)],
+      'Cuéntaselo a alguien. Siempre. Hablar con una persona de confianza a tiempo ayuda a ver lo que a solas cuesta ver.\n\n' + T017, 4.4, 4.8, '¿A quién se lo contarías primero? Etiqueta a esa persona y dale las gracias.'),
+    I('x22', 'quien_cede', 'pareja', '¿QUIÉN PIDE PERDÓN ANTES?', 'PERDÓN', '¿Quién pide perdón antes?',
+      [('a', 'Yo. Siempre yo.'), ('b', '¿Siempre?')], [('a', 'Vale. Casi siempre.'), ('b', 'Perdona. Tienes razón.'), ('a', '¿Ves?')],
+      [_p({'pregunta': {'texto': '¿Quién cede antes y cómo se nota?', 'numero': None}}, 4.6, None)],
+      'Contestad por separado y comparad. Lo bueno empieza cuando las respuestas no coinciden.\n\nEtiqueta a la persona con la que lo rellenarías.', 4.8, 5.4, '¿Quién pide perdón antes? Contestad los dos a la vez. Sin mirar.'),
+    I('x23', 'mania_secreta', 'pareja', 'TODOS TENEMOS UNA MANÍA QUE YA ES DE LOS DOS', 'MANÍA', 'Una manía que ya es de los dos',
+      [('b', 'Tú hablas en sueños.')], [('a', '¿Y qué digo?'), ('b', 'Que bajes la persiana.'), ('a', 'Pues bájala.')],
+      [_p('cubierta_n', 3.6, 'Las manías también son parte del encanto.', .93)],
+      'Un libro-juego para escribir a dos lo que nadie más sabe de vosotros: manías incluidas.\n\nEtiqueta a la persona con la que lo rellenarías.', 4.4, 5.4, 'Cuenta la manía más rara de tu pareja. La otra persona puede defenderse.'),
 ]
 
 
@@ -133,7 +214,9 @@ def main():
         assert i['gancho'] not in gan, i['gancho']
         ej = next(x for x in v if x.get('libro', 'nadie') == lib); d = {'id': i['id']}
         if lib != 'nadie': d['libro'] = lib
-        d.update({k: i[k] for k in ('slug', 'titulo', 'gancho', 'rojo', 'planos', 'portada', 'descripcion')}); d['hashtags'] = ej['hashtags']; d['tags_youtube'] = ej['tags_youtube']; v.append(d); n += 1
+        d.update({k: i[k] for k in ('slug', 'titulo', 'gancho', 'rojo', 'planos', 'portada', 'descripcion')}); d['hashtags'] = ej['hashtags']; d['tags_youtube'] = ej['tags_youtube']
+        if i['reto']: assert len(i['reto']) <= 90, i['id']; d['reto'] = i['reto']
+        v.append(d); n += 1
     if n: open(ruta, 'w').write(json.dumps(v, ensure_ascii=False, indent=1))
     print('ideas añadidas:', n)
 

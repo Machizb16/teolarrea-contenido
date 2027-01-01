@@ -12224,5 +12224,1515 @@
    "libro para parejas"
   ],
   "reto": "¿Quién dijo «te quiero» primero? Contestad los dos a la vez."
+ },
+ {
+  "id": "n63",
+  "slug": "nombre_prohibido",
+  "titulo": "El nombre que Walter no quiere escribir",
+  "gancho": "HAY UN NOMBRE QUE NO VA A ESCRIBIR",
+  "rojo": [
+   "NOMBRE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "walter",
+      "cam": "a",
+      "dice": [
+       [
+        "walter",
+        "Tu nombre no lo pongo."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "walter",
+      "cam": "b",
+      "dice": [
+       [
+        "walter",
+        "Es lo primero que leerían."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "notebook": [
+      "Mi nieto.",
+      "El chico.",
+      "Tú."
+     ]
+    },
+    "dur": 4.0,
+    "texto": "Walter escribe para alguien. Pero nunca dice su nombre."
+   }
+  ],
+  "portada": {
+   "notebook": [
+    "Mi nieto.",
+    "El chico.",
+    "Tú."
+   ]
+  },
+  "descripcion": "Walter Hayes escribe a lápiz y a escondidas. Y hay un nombre que no piensa poner en el papel.",
+  "hashtags": "#booktok #thriller #novela #libros #booktokespaña #secretos #amor",
+  "tags_youtube": [
+   "thriller",
+   "novela",
+   "area 51",
+   "booktok",
+   "libros"
+  ],
+  "reto": "Describe a alguien sin decir su nombre. El de abajo, que adivine quién es."
+ },
+ {
+  "id": "n64",
+  "slug": "ocho_lapices",
+  "titulo": "Le quedan ocho lápices y mucho que contar",
+  "gancho": "LE QUEDAN OCHO LÁPICES",
+  "rojo": [
+   "OCHO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "walter",
+      "cam": "a",
+      "dice": [
+       [
+        "walter",
+        "Ocho. Tienen que bastar."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "walter",
+      "cam": "b",
+      "dice": [
+       [
+        "walter",
+        "Nada de máquinas. Hacen ruido."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "garage_shelf",
+    "dur": 3.8,
+    "texto": "No puede comprar más sin que lo vean."
+   }
+  ],
+  "portada": "garage_shelf",
+  "descripcion": "Ocho lápices, un cuaderno y un secreto de 1963. Walter Hayes tiene 87 años y no puede comprar más sin que lo vean.",
+  "hashtags": "#booktok #thriller #novela #libros #booktokespaña #secretos #amor",
+  "tags_youtube": [
+   "thriller",
+   "novela",
+   "area 51",
+   "booktok",
+   "libros"
+  ],
+  "reto": "Resume tu vida en ocho palabras. Ni una más. A ver quién puede."
+ },
+ {
+  "id": "a28",
+  "libro": "abras",
+  "slug": "elige_un_numero",
+  "titulo": "Piensa un número del 0 al 9",
+  "gancho": "PIENSA UN NÚMERO DEL 0 AL 9",
+  "rojo": [
+   "NÚMERO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "lector",
+      "cam": "a",
+      "dice": [
+       [
+        "libro",
+        "Piénsalo. No me lo digas."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "lector",
+      "cam": "b",
+      "dice": [
+       [
+        "ella",
+        "¿Hay truco?"
+       ],
+       [
+        "libro",
+        "Claro. Y luego te lo explico."
+       ]
+      ]
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "numeros": {
+      "resaltar": 7,
+      "desde": 2.0
+     }
+    },
+    "dur": 4.4,
+    "texto": "Casi todo el mundo elige el mismo (Kubovy y Psotka, 1976).",
+    "pos": 0.3
+   }
+  ],
+  "portada": {
+   "numeros": {
+    "resaltar": 7,
+    "desde": 2.0
+   }
+  },
+  "descripcion": "El libro no te lee la mente: juega con cartas marcadas y después te enseña el truco. ¿Qué número has pensado tú? 👇\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ],
+  "reto": "Escribe el número que has pensado. ¿Cuántos han puesto el mismo?"
+ },
+ {
+  "id": "a29",
+  "libro": "abras",
+  "slug": "siete_reglas",
+  "titulo": "¿Aceptarías siete reglas sin leerlas?",
+  "gancho": "¿ACEPTARÍAS SIETE REGLAS SIN LEERLAS?",
+  "rojo": [
+   "SIETE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "lector",
+      "cam": "a",
+      "dice": [
+       [
+        "ella",
+        "Acepto. ¿Qué he aceptado?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "lector",
+      "cam": "b",
+      "dice": [
+       [
+        "libro",
+        "Siete reglas. Algo extrañas."
+       ],
+       [
+        "ella",
+        "Empezamos bien."
+       ]
+      ]
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cubierta": "abras"
+    },
+    "dur": 3.6,
+    "texto": "Un tahúr no miente. Elige qué carta enseña."
+   }
+  ],
+  "portada": {
+   "cubierta": "abras"
+  },
+  "descripcion": "En esta novela interactiva hay siete reglas extrañas, una lista de doce palabras y un libro que te habla. Tú decides si juegas.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoAbrasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no abras este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros recomendados"
+  ],
+  "reto": "Inventa una regla absurda. El siguiente tiene que cumplirla al comentar."
+ },
+ {
+  "id": "m28",
+  "libro": "mires",
+  "slug": "diez_segundos",
+  "titulo": "Tienes diez segundos para mirar esta foto",
+  "gancho": "TIENES DIEZ SEGUNDOS PARA MIRAR ESTA FOTO",
+  "rojo": [
+   "DIEZ"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "familia",
+      "cam": "a",
+      "dice": [
+       [
+        "tomas",
+        "¡Diez segundos! ¡Quietos!"
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "familia",
+      "cam": "b",
+      "dice": [
+       [
+        "luis",
+        "Papá, que me pica la nariz."
+       ],
+       [
+        "tomas",
+        "Pues que te pique quieto."
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1991,
+      "cuenta": 10
+     }
+    },
+    "dur": 4.4,
+    "texto": "Mírala. Y no vuelvas atrás.",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1991,
+    "cuenta": 10
+   }
+  },
+  "descripcion": "Cada Nochebuena, la misma foto: mismo salón, mismo encuadre y diez segundos de disparador. Parecen iguales. No lo son.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ],
+  "reto": "Sin volver atrás: ¿de qué color es la corbata de Tomás?"
+ },
+ {
+  "id": "m29",
+  "libro": "mires",
+  "slug": "quien_hace_la_foto",
+  "titulo": "Todas las familias tienen un fotógrafo pesado",
+  "gancho": "TODAS LAS FAMILIAS TIENEN UN FOTÓGRAFO PESADO",
+  "rojo": [
+   "PESADO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "familia",
+      "cam": "a",
+      "dice": [
+       [
+        "tomas",
+        "¡A las nueve en punto!"
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "familia",
+      "cam": "b",
+      "dice": [
+       [
+        "luis",
+        "Son las nueve y un minuto."
+       ],
+       [
+        "tomas",
+        "Entonces ya llegamos tarde."
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "foto": {
+      "anio": 1998
+     }
+    },
+    "dur": 3.8,
+    "texto": "Doce Nochebuenas. Doce fotos casi idénticas.",
+    "pos": 0.86
+   }
+  ],
+  "portada": {
+   "foto": {
+    "anio": 1998
+   }
+  },
+  "descripcion": "Tomás Arranz es relojero y puntual hasta la manía. Cada Nochebuena, a las nueve, la misma foto. ¿Quién es así en tu casa? 👇\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoMiresEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no mires este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "libros de navidad"
+  ],
+  "reto": "Etiqueta al fotógrafo pesado de tu familia. Hoy le toca salir a él."
+ },
+ {
+  "id": "c28",
+  "libro": "creas",
+  "slug": "favor_pequeno",
+  "titulo": "Cuidado con el favor que no has pedido",
+  "gancho": "CUIDADO CON EL FAVOR QUE NO HAS PEDIDO",
+  "rojo": [
+   "FAVOR"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "forastero",
+      "cam": "a",
+      "dice": [
+       [
+        "julian",
+        "Invito yo. No me debes nada."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "forastero",
+      "cam": "b",
+      "dice": [
+       [
+        "ines",
+        "Entonces, ¿por qué me lo dice?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "sobre",
+    "dur": 3.8,
+    "texto": "Un favor obliga. Y Julián lo sabe.",
+    "pos": 0.8
+   }
+  ],
+  "portada": "sobre",
+  "descripcion": "Julián Ferrer, timador retirado, te enseña cada truco de persuasión mientras lo usa contigo. El favor que obliga es uno de ellos.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ],
+  "reto": "Cuenta un favor que te salió caro. Solo una frase. ¿Quién gana?"
+ },
+ {
+  "id": "c29",
+  "libro": "creas",
+  "slug": "todos_lo_hacen",
+  "titulo": "«Todo el pueblo ya ha firmado»",
+  "gancho": "«TODO EL PUEBLO YA HA FIRMADO»",
+  "rojo": [
+   "TODO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "forastero",
+      "cam": "a",
+      "dice": [
+       [
+        "julian",
+        "Ya han firmado casi todos."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "forastero",
+      "cam": "b",
+      "dice": [
+       [
+        "ines",
+        "«Casi todos» no es un nombre."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": "pueblo",
+    "dur": 3.8,
+    "texto": "Se llama prueba social. Funciona hasta que preguntas quién.",
+    "pos": 0.86
+   }
+  ],
+  "portada": "pueblo",
+  "descripcion": "Inés tiene 12 años y no se cree nada. Es la mejor defensa contra un forastero de traje gris.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoCreasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no creas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "persuasion"
+  ],
+  "reto": "¿Qué hiciste solo porque lo hacían todos? Confiesa. Que levante la mano el siguiente."
+ },
+ {
+  "id": "e18",
+  "libro": "elijas",
+  "slug": "diez_segundos_oraculo",
+  "titulo": "Si no eliges tú, elige la máquina",
+  "gancho": "SI NO ELIGES TÚ, ELIGE LA MÁQUINA",
+  "rojo": [
+   "TÚ,"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "oraculo",
+      "cam": "a",
+      "dice": [
+       [
+        "oraculo",
+        "Diez segundos. O elijo yo."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "oraculo",
+      "cam": "b",
+      "dice": [
+       [
+        "oraculo",
+        "No jugar también es elegir."
+       ],
+       [
+        "marta",
+        "Pues no pulso."
+       ]
+      ]
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pantalla": {
+      "lineas": [
+       "A O B",
+       "",
+       "SI NO PULSAS,",
+       "ELIJO YO."
+      ],
+      "cuenta": 10,
+      "y0": 0.36
+     }
+    },
+    "dur": 4.6,
+    "texto": "Se llama opción por defecto.",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "pantalla": {
+    "lineas": [
+     "A O B",
+     "",
+     "SI NO PULSAS,",
+     "ELIJO YO."
+    ],
+    "cuenta": 10,
+    "y0": 0.36
+   }
+  },
+  "descripcion": "No hacer nada también es una decisión: la que alguien ha dejado puesta por ti (Johnson y Goldstein, 2003).\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ],
+  "reto": "A o B. Sin saber qué son. Elige, y que el de abajo decida qué te ha tocado."
+ },
+ {
+  "id": "e19",
+  "libro": "elijas",
+  "slug": "vende_la_barca",
+  "titulo": "¿Le preguntarías a una máquina si casarte?",
+  "gancho": "¿LE PREGUNTARÍAS A UNA MÁQUINA SI CASARTE?",
+  "rojo": [
+   "CASARTE?"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "oraculo",
+      "cam": "a",
+      "dice": [
+       [
+        "elias",
+        "Pregúntale lo que quieras."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "oraculo",
+      "cam": "b",
+      "dice": [
+       [
+        "oraculo",
+        "Te toca preguntar."
+       ],
+       [
+        "marta",
+        "¿A una máquina? Ni hablar."
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": "paseo",
+    "dur": 4.0,
+    "texto": "Verano de 1989. Un duro por pregunta. Y cola.",
+    "pos": 0.82
+   }
+  ],
+  "portada": "paseo",
+  "descripcion": "Lucía y Toni querían saber si casarse en octubre. Andrés, si aceptar el traslado. ¿Qué le preguntarías tú a ORÁCULO? 👇\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#NoElijasEsteLibro #LibrosProhibidos #TeoLarrea #NovelaInteractiva #ThrillerPsicológico #Booktok #LibrosRecomendados",
+  "tags_youtube": [
+   "no elijas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "psicologia de las decisiones"
+  ],
+  "reto": "Escribe una duda tonta. El siguiente es la máquina: contesta sí o no."
+ },
+ {
+  "id": "l15",
+  "libro": "leas",
+  "slug": "quien_miente",
+  "titulo": "Uno de estos libros va a mentir esta noche",
+  "gancho": "UNO DE ESTOS LIBROS VA A MENTIR ESTA NOCHE",
+  "rojo": [
+   "MENTIR"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "carro",
+      "cam": "a",
+      "dice": [
+       [
+        "camara",
+        "Que levante la tapa."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "carro",
+      "cam": "b",
+      "dice": [
+       [
+        "julian",
+        "Yo aviso. Es un detalle."
+       ],
+       [
+        "primero",
+        "Un tahúr nunca avisa."
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "voces": {
+      "cuales": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "ritmo": 0.8
+     }
+    },
+    "dur": 4.6,
+    "texto": "Cuatro voces. ¿A cuál crees?",
+    "pos": 0.85
+   }
+  ],
+  "portada": {
+   "voces": {
+    "cuales": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ritmo": 0.8
+   }
+  },
+  "descripcion": "Nochevieja, una biblioteca que cierra y cuatro libros que hablan juntos por primera vez. Uno avisa de que va a mentir una vez.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ],
+  "reto": "¿A quién crees: al tahúr, a la cámara, al timador o a la máquina? Defiéndelo."
+ },
+ {
+  "id": "l16",
+  "libro": "leas",
+  "slug": "nos_han_leido",
+  "titulo": "¿Qué dirían de ti tus libros?",
+  "gancho": "¿QUÉ DIRÍAN DE TI TUS LIBROS?",
+  "rojo": [
+   "TI"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "carro",
+      "cam": "a",
+      "dice": [
+       [
+        "primero",
+        "Dobla las esquinas."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "carro",
+      "cam": "b",
+      "dice": [
+       [
+        "camara",
+        "Y deja aros de café."
+       ],
+       [
+        "oraculo",
+        "Volverá a hacerlo."
+       ]
+      ]
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "sello": {
+      "texto": "LEÍDO"
+     }
+    },
+    "dur": 3.8,
+    "texto": "Nadie es una sola historia.",
+    "pos": 0.8
+   }
+  ],
+  "portada": {
+   "sello": {
+    "texto": "LEÍDO"
+   }
+  },
+  "descripcion": "Esquinas dobladas, subrayados y un aro de café. Cuatro libros intentan hacer el retrato de quien los leyó. Ninguno coincide.\n\nLas historias y los personajes son ficción.",
+  "hashtags": "#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+  "tags_youtube": [
+   "no leas este libro",
+   "libros prohibidos",
+   "teo larrea",
+   "novela interactiva",
+   "booktok",
+   "thriller psicologico"
+  ],
+  "reto": "Di tres libros de tu casa. El siguiente, que adivine cómo eres."
+ },
+ {
+  "id": "k15",
+  "libro": "cuenta",
+  "slug": "hora_de_autobus",
+  "titulo": "147 horas al año en el autobús",
+  "gancho": "¿CUÁNTAS HORAS AL AÑO PASAS EN EL AUTOBÚS?",
+  "rojo": [
+   "HORAS"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "autobus",
+      "cam": "a",
+      "dice": [
+       [
+        "sara",
+        "Ciento cuarenta y siete horas."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "autobus",
+      "cam": "b",
+      "dice": [
+       [
+        "sara",
+        "¡Casi cuatro semanas de trabajo!"
+       ]
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "cifra": {
+      "cifra": "147 h",
+      "texto": "al año en el autobús de la facultad",
+      "nota": "Casi cuatro semanas laborales."
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "cifra": {
+    "cifra": "147 h",
+    "texto": "al año en el autobús de la facultad",
+    "nota": "Casi cuatro semanas laborales."
+   }
+  },
+  "descripcion": "Sara, 21 años, ha hecho la cuenta de sus trayectos a la facultad. ¿Cuántas horas al año te salen a ti? 👇\n\nPersonaje ficticio y cifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ],
+  "reto": "Multiplica tus minutos de trayecto por los días del año. ¿Quién gana? O pierde."
+ },
+ {
+  "id": "k16",
+  "libro": "cuenta",
+  "slug": "cafe_del_dia",
+  "titulo": "¿Cuánto cuesta tu café al año?",
+  "gancho": "¿CUÁNTO CUESTA TU CAFÉ AL AÑO?",
+  "rojo": [
+   "CAFÉ"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "autobus",
+      "cam": "a",
+      "dice": [
+       [
+        "sara",
+        "Solo es un café…"
+       ]
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "autobus",
+      "cam": "b",
+      "dice": [
+       [
+        "sara",
+        "¿Trescientos noventa y seis euros?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "servilleta": {
+      "lineas": [
+       "1,80 € × 220 días",
+       "= 396 € al año"
+      ],
+      "circulo": 1
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_k",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "servilleta": {
+    "lineas": [
+     "1,80 € × 220 días",
+     "= 396 € al año"
+    ],
+    "circulo": 1
+   }
+  },
+  "descripcion": "No se trata de dejarlo, sino de saber cuánto pagas y decidir si lo vale. ¿Lo vale? 👇\n\nPersonaje ficticio y cifras ilustrativas del libro. No es asesoramiento financiero.",
+  "hashtags": "#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "haz la cuenta",
+   "finanzas personales",
+   "ahorro",
+   "tomar decisiones",
+   "libros",
+   "teo larrea"
+  ],
+  "reto": "Di tu capricho diario y cuánto cuesta. El siguiente te calcula el año."
+ },
+ {
+  "id": "h25",
+  "libro": "hiper",
+  "slug": "te_estoy_escuchando",
+  "titulo": "«Sí, sí, te estoy escuchando»",
+  "gancho": "«SÍ, SÍ, TE ESTOY ESCUCHANDO»",
+  "rojo": [
+   "ESCUCHANDO»"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "cena",
+      "cam": "a",
+      "dice": [
+       [
+        "ella",
+        "¿Qué acabo de decir?"
+       ],
+       [
+        "el",
+        "Eh… ¿que sí?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "cena",
+      "cam": "b",
+      "dice": [
+       [
+        "ella",
+        "Que se te enfría la cena."
+       ]
+      ]
+     }
+    },
+    "dur": 4.0,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "dato": {
+      "cifra": "46 %",
+      "texto": "dijo que su pareja le ignoraba por mirar el móvil.",
+      "fuente": "Universidad de Baylor, 2016"
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_h",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "dato": {
+    "cifra": "46 %",
+    "texto": "dijo que su pareja le ignoraba por mirar el móvil.",
+    "fuente": "Universidad de Baylor, 2016"
+   }
+  },
+  "descripcion": "Tiene nombre: phubbing, ignorar a alguien por mirar el móvil. No es mala idea, es un móvil muy bien diseñado. ¿Os ha pasado? 👇",
+  "hashtags": "#desconexiondigital #saludmental #ansiedad #bienestaremocional #mindfulness #minimalismodigital #autoayuda #libros #booktok #TeoLarrea",
+  "tags_youtube": [
+   "desconexión digital",
+   "salud mental",
+   "bienestar emocional",
+   "adicción al móvil",
+   "mindfulness",
+   "dormir mejor",
+   "libros",
+   "teo larrea"
+  ],
+  "reto": "Etiqueta a quien dice «te estoy escuchando» mirando el móvil. Con cariño."
+ },
+ {
+  "id": "h26",
+  "libro": "hiper",
+  "slug": "solo_uno_mas",
+  "titulo": "¿Quién dijo «solo cinco minutos»?",
+  "gancho": "¿QUIÉN DIJO «SOLO CINCO MINUTOS»?",
+  "rojo": [
+   "CINCO"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "cama",
+      "cam": "a",
+      "dice": [
+       [
+        "el",
+        "Cinco minutos y duermo."
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "cama",
+      "cam": "b",
+      "dice": [
+       [
+        "el",
+        "¿Ya están cantando los pájaros?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.2,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "lista": {
+      "items": [
+       "Móvil fuera del dormitorio",
+       "Un despertador de los de siempre",
+       "La lista de mañana, en papel"
+      ],
+      "titulo": "Esta noche, prueba"
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_h",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "lista": {
+    "items": [
+     "Móvil fuera del dormitorio",
+     "Un despertador de los de siempre",
+     "La lista de mañana, en papel"
+    ],
+    "titulo": "Esta noche, prueba"
+   }
+  },
+  "descripcion": "No te falta voluntad: el entorno pesa más. Esta noche, prueba a dejar el móvil en otra habitación. ¿Te atreves? 👇",
+  "hashtags": "#desconexiondigital #saludmental #ansiedad #bienestaremocional #mindfulness #minimalismodigital #autoayuda #libros #booktok #TeoLarrea",
+  "tags_youtube": [
+   "desconexión digital",
+   "salud mental",
+   "bienestar emocional",
+   "adicción al móvil",
+   "mindfulness",
+   "dormir mejor",
+   "libros",
+   "teo larrea"
+  ],
+  "reto": "¿A qué hora soltaste anoche el móvil? Escríbela. Aquí nadie juzga."
+ },
+ {
+  "id": "t16",
+  "libro": "tequiero",
+  "slug": "otra_app",
+  "titulo": "Si te pide cambiar de aplicación, para",
+  "gancho": "SI TE PIDE CAMBIAR DE APLICACIÓN, PARA",
+  "rojo": [
+   "PARA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "ines",
+      "cam": "a",
+      "dice": [
+       [
+        "movil",
+        "¿Hablamos por otro sitio?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "ines",
+      "cam": "b",
+      "dice": [
+       [
+        "ella",
+        "¿Por qué? Aquí estamos bien."
+       ],
+       [
+        "movil",
+        "Es más privado, cariño."
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 3,
+      "titulo": "Te pide cambiar de app",
+      "texto": "Y a menudo, que no se lo cuentes a nadie."
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 3,
+    "titulo": "Te pide cambiar de app",
+    "texto": "Y a menudo, que no se lo cuentes a nadie."
+   }
+  },
+  "descripcion": "Cambiar de aplicación y guardar el secreto son dos señales de alarma. Le puede pasar a cualquiera, y se puede reconocer.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ],
+  "reto": "¿Qué contestarías tú a ese mensaje? Escribe tu respuesta. La mejor, arriba."
+ },
+ {
+  "id": "t17",
+  "libro": "tequiero",
+  "slug": "nuestro_secreto",
+  "titulo": "«No se lo cuentes a nadie todavía»",
+  "gancho": "«NO SE LO CUENTES A NADIE TODAVÍA»",
+  "rojo": [
+   "NADIE"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "ines",
+      "cam": "a",
+      "dice": [
+       [
+        "movil",
+        "Esto es solo nuestro."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "ines",
+      "cam": "b",
+      "dice": [
+       [
+        "ella",
+        "Se lo he contado a una amiga."
+       ],
+       [
+        "movil",
+        "¿Y qué te ha dicho?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "alarma": {
+      "numero": 4,
+      "titulo": "Hay prisa o secreto",
+      "texto": "Lo urgente y lo secreto juntos son la señal más clara."
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_t",
+    "dur": 2.8,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "alarma": {
+    "numero": 4,
+    "titulo": "Hay prisa o secreto",
+    "texto": "Lo urgente y lo secreto juntos son la señal más clara."
+   }
+  },
+  "descripcion": "Cuéntaselo a alguien. Siempre. Hablar con una persona de confianza a tiempo ayuda a ver lo que a solas cuesta ver.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).",
+  "hashtags": "#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+  "tags_youtube": [
+   "te quiero envíame dinero",
+   "teo larrea",
+   "estafa romántica",
+   "thriller psicológico",
+   "crímenes de hoy",
+   "libros"
+  ],
+  "reto": "¿A quién se lo contarías primero? Etiqueta a esa persona y dale las gracias."
+ },
+ {
+  "id": "x22",
+  "libro": "nosotros",
+  "slug": "quien_cede",
+  "titulo": "¿Quién pide perdón antes?",
+  "gancho": "¿QUIÉN PIDE PERDÓN ANTES?",
+  "rojo": [
+   "PERDÓN"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "pareja",
+      "cam": "a",
+      "dice": [
+       [
+        "a",
+        "Yo. Siempre yo."
+       ],
+       [
+        "b",
+        "¿Siempre?"
+       ]
+      ]
+     }
+    },
+    "dur": 4.8,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "pareja",
+      "cam": "b",
+      "dice": [
+       [
+        "a",
+        "Vale. Casi siempre."
+       ],
+       [
+        "b",
+        "Perdona. Tienes razón."
+       ],
+       [
+        "a",
+        "¿Ves?"
+       ]
+      ]
+     }
+    },
+    "dur": 5.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "pregunta": {
+      "texto": "¿Quién cede antes y cómo se nota?",
+      "numero": null
+     }
+    },
+    "dur": 4.6,
+    "texto": null
+   }
+  ],
+  "portada": {
+   "pregunta": {
+    "texto": "¿Quién cede antes y cómo se nota?",
+    "numero": null
+   }
+  },
+  "descripcion": "Contestad por separado y comparad. Lo bueno empieza cuando las respuestas no coinciden.\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ],
+  "reto": "¿Quién pide perdón antes? Contestad los dos a la vez. Sin mirar."
+ },
+ {
+  "id": "x23",
+  "libro": "nosotros",
+  "slug": "mania_secreta",
+  "titulo": "Una manía que ya es de los dos",
+  "gancho": "TODOS TENEMOS UNA MANÍA QUE YA ES DE LOS DOS",
+  "rojo": [
+   "MANÍA"
+  ],
+  "planos": [
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "pareja",
+      "cam": "a",
+      "dice": [
+       [
+        "b",
+        "Tú hablas en sueños."
+       ]
+      ]
+     }
+    },
+    "dur": 4.4,
+    "texto": null
+   },
+   {
+    "fondo": {
+     "situacion": {
+      "escena": "pareja",
+      "cam": "b",
+      "dice": [
+       [
+        "a",
+        "¿Y qué digo?"
+       ],
+       [
+        "b",
+        "Que bajes la persiana."
+       ],
+       [
+        "a",
+        "Pues bájala."
+       ]
+      ]
+     }
+    },
+    "dur": 5.4,
+    "texto": null
+   },
+   {
+    "fondo": "cubierta_n",
+    "dur": 3.6,
+    "texto": "Las manías también son parte del encanto.",
+    "pos": 0.93
+   }
+  ],
+  "portada": "cubierta_n",
+  "descripcion": "Un libro-juego para escribir a dos lo que nadie más sabe de vosotros: manías incluidas.\n\nEtiqueta a la persona con la que lo rellenarías.",
+  "hashtags": "#preguntasparaparejas #ideasparaparejas #planesenpareja",
+  "tags_youtube": [
+   "expediente nosotros",
+   "preguntas para parejas",
+   "ideas para parejas",
+   "planes en pareja",
+   "regalos para parejas",
+   "libro para parejas"
+  ],
+  "reto": "Cuenta la manía más rara de tu pareja. La otra persona puede defenderse."
  }
 ]
