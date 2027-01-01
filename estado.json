@@ -492,5 +492,114 @@
   "¿Quién dijo «te quiero» primero? Contestad los dos a la vez.",
   "Manda este vídeo a quien esté hablando con alguien que aún no conoce en persona.",
   "Reto de esta noche: cena con los móviles en otra habitación. ¿Quién aguanta?"
+ ],
+ "youtube": [
+  {
+   "id": "n61",
+   "cuando": "2027-01-02T16:18:00+01:00",
+   "video_id": "QbySIrsI-lE"
+  },
+  {
+   "id": "c26",
+   "cuando": "2027-01-02T20:37:00+01:00",
+   "video_id": "Z301QBpCHIM"
+  },
+  {
+   "id": "a27",
+   "cuando": "2027-01-03T13:41:00+01:00",
+   "video_id": "Xvm0QnJvlTk"
+  },
+  {
+   "id": "l14",
+   "cuando": "2027-01-03T20:00:00+01:00",
+   "video_id": "FAUMET3TgwM"
+  },
+  {
+   "id": "m27",
+   "cuando": "2027-01-04T12:31:00+01:00",
+   "video_id": "neVEbclNYpg"
+  },
+  {
+   "id": "k14",
+   "cuando": "2027-01-04T17:39:00+01:00",
+   "title": "¿Máster de 9.000 € o trabajar ya? #shorts",
+   "description": "🎯 RETO: ¿Máster o trabajar ya? Elige y convence al de arriba con una sola frase.\n\nAntes de decidir a ojo, tres preguntas: ¿es cara?, ¿es difícil de deshacer?, ¿se repite? ¿Tú qué harías en el lugar de Sara? 👇\n\nPersonaje ficticio y cifras ilustrativas del libro. No es asesoramiento financiero.\n\n📖 «Haz la cuenta», de Teo Larrea. El método práctico para resolver los problemas de tu vida con números sencillos.\nDisponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔎 Busca «Teo Larrea» en Amazon.\n\n#finanzaspersonales #ahorro #librosrecomendados #booktokespaña #libros",
+   "tags": [
+    "haz la cuenta",
+    "finanzas personales",
+    "ahorro",
+    "tomar decisiones",
+    "libros",
+    "teo larrea"
+   ],
+   "video": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/k14_todo_el_mundo_opina_tt.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/k14_todo_el_mundo_opina.jpg"
+  },
+  {
+   "id": "e17",
+   "cuando": "2027-01-05T16:00:00+01:00",
+   "title": "¿Fresa o limón? No lo pienses. #shorts",
+   "description": "🎯 RETO: Fresa o limón. Tienes dos segundos. ¿Qué bando gana?\n\nAl principio la gente le preguntaba tonterías: cara o cruz, fresa o limón. ¿Cuál has dicho tú? 👇\n\nLas historias y los personajes son ficción.\n\n📖 «No elijas este libro», de Teo Larrea. Novela interactiva de la colección Libros prohibidos.\nDisponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔎 Busca «Teo Larrea» en Amazon.\n\n#booktok #booktokespaña #librosrecomendados #thrillerpsicologico #libros",
+   "tags": [
+    "no elijas este libro",
+    "libros prohibidos",
+    "teo larrea",
+    "novela interactiva",
+    "booktok",
+    "psicologia de las decisiones"
+   ],
+   "video": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/e17_fresa_o_limon_tt.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/e17_fresa_o_limon.jpg"
+  },
+  {
+   "id": "x21",
+   "cuando": "2027-01-05T20:17:00+01:00",
+   "title": "¿Quién dijo «te quiero» primero? #shorts",
+   "description": "🎯 RETO: ¿Quién dijo «te quiero» primero? Contestad los dos a la vez.\n\nDos versiones de la misma historia. En este libro-juego, cada uno escribe la suya y después se comparten.\n\nEtiqueta a la persona con la que lo rellenarías.\n\n📖 «Expediente Nosotros», libro-juego para parejas: se escribe, se pega, se dibuja y se firma entre dos.\nLo tienes en Amazon, en tapa blanda. 🔎 Búscalo por su título.\n\n#preguntasparaparejas #ideasparaparejas #planesenpareja",
+   "tags": [
+    "expediente nosotros",
+    "preguntas para parejas",
+    "ideas para parejas",
+    "planes en pareja",
+    "regalos para parejas",
+    "libro para parejas"
+   ],
+   "video": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/x21_quien_dijo_te_quiero_tt.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/x21_quien_dijo_te_quiero.jpg"
+  },
+  {
+   "id": "t14",
+   "cuando": "2027-01-06T08:14:00+01:00",
+   "title": "Alguien le pregunta cada noche qué ha cenado #shorts",
+   "description": "🎯 RETO: Manda este vídeo a quien esté hablando con alguien que aún no conoce en persona.\n\nHacía tiempo que nadie le preguntaba algo así. La confianza lenta es parte del mecanismo, y por eso le puede pasar a cualquiera.\n\nObra de ficción; el mecanismo de la estafa es real. Si tienes dudas, llama al 017 del INCIBE (gratuito y confidencial).\n\n📖 «Te quiero, envíame dinero», de Teo Larrea. Thriller psicológico de la colección Crímenes de hoy.\nDisponible en Amazon, en Kindle y en tapa blanda. Gratis con Kindle Unlimited. 🔎 Busca «Teo Larrea» en Amazon.\n\n#estafaromantica #thrillerpsicologico #librosrecomendados #booktokespaña #libros",
+   "tags": [
+    "te quiero envíame dinero",
+    "teo larrea",
+    "estafa romántica",
+    "thriller psicológico",
+    "crímenes de hoy",
+    "libros"
+   ],
+   "video": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/t14_que_has_cenado_tt.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/t14_que_has_cenado.jpg"
+  },
+  {
+   "id": "h22",
+   "cuando": "2027-01-06T21:37:00+01:00",
+   "title": "Cena para dos. Móvil para uno. #shorts",
+   "description": "🎯 Reto de esta noche: cena con los móviles en otra habitación. ¿Quién aguanta?\n\nImagina una cena con los dos móviles en otra habitación. Solo una. ¿Lo probáis hoy? 👇\n\n📖 «Cómo sobrevivir emocionalmente a la era de la hiperconexión», de Teo Larrea. Claves prácticas para proteger tu mente, tu atención y tus vínculos.\nDisponible en Amazon, en Kindle y en tapa blanda. 🔎 Busca «Teo Larrea» en Amazon.\n\n#desconexiondigital #saludmental #bienestaremocional #mindfulness #libros",
+   "tags": [
+    "desconexión digital",
+    "salud mental",
+    "bienestar emocional",
+    "adicción al móvil",
+    "mindfulness",
+    "dormir mejor",
+    "libros",
+    "teo larrea"
+   ],
+   "video": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/h22_cena_para_dos_tt.mp4",
+   "thumbnail": "https://raw.githubusercontent.com/Machizb16/teolarrea-contenido/media/2027-01-01-reserva/h22_cena_para_dos.jpg"
+  }
  ]
 }

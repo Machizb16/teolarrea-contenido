@@ -1,6 +1,7 @@
 """Prepara las piezas del día para TikTok: portada y hora de publicación.
 
 Uso:
+  python3 src/tiktok.py huecos                         # cuántos vídeos hacen falta hoy (0, 1 o 2), según lo que cabe en la cola
   python3 src/tiktok.py preparar <manifest.json>      # crea <id>_<slug>_tt.mp4 y asigna `metodo`, día y hora a cada pieza
   python3 src/tiktok.py confirmar <manifest.json> id… # anota en estado.json las que Buffer ya ha aceptado
 
@@ -49,6 +50,8 @@ def portada(src, dst):
 
 
 def main():
+    if sys.argv[1] == 'huecos':
+        n = sum(D.datetime.fromisoformat(x['cuando']) > D.datetime.now(MADRID) for x in json.load(open(ESTADO)).get('tiktok', [])); print(max(0, min(POR_DIA, MAX_COLA - n))); return
     orden, man = sys.argv[1:3]; P = json.load(open(man)); E = json.load(open(ESTADO)); prog = E.setdefault('tiktok', [])
     if orden == 'preparar':
         oc = [D.datetime.fromisoformat(x['cuando']).astimezone(MADRID) for x in prog]; libres = max(0, MAX_COLA - sum(t > D.datetime.now(MADRID) for t in oc)); k = min(len(P), libres)
