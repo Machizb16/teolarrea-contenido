@@ -211,7 +211,7 @@ def elegir(ideas, est, n):
     """n piezas de libros distintos elegidos al azar (si no hay bastantes libros con ideas, repite). Dentro de cada libro van primero las ideas con personajes."""
     import random
     lib = libres_por_libro(ideas, est)
-    lib = {l: [i for i in v if con_personajes(i)] for l, v in lib.items()} if any(con_personajes(i) for v in lib.values() for i in v) else lib   # siempre con muñecos
+    lib = {l: [i for i in v if con_personajes(i)] for l, v in lib.items()}   # solo con muñecos (norma del autor, 01/01/2027); si no quedan, hay que ampliar ideas
     con = [l for l in LIBROS if lib[l]]
     random.shuffle(con)
     sel = []

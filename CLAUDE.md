@@ -87,6 +87,7 @@ Todos los vídeos llevan **muñecos que hablan y se contestan** (voz y boca sinc
 - Las ideas nuevas se escriben igual que siempre: los fondos que decoran se sustituyen por la toma y los que llevan contenido se ven como tarjeta.
 
 ## Normas
+- **En la cuenta nueva de TikTok (teo.larrea), solo vídeos con muñecos** (norma del autor, 01/01/2027). Nunca programes ahí vídeos sin personajes, ni de los antiguos que haya en Buffer o Metricool. Si no quedan ideas con muñecos, escríbelas antes (paso 7).
 - No cambies el código salvo para corregir un error que impida generar; si lo cambias, explícalo en el resumen.
 - Nunca subas manuscritos, capítulos ni detalles de la trama que no estén en las fichas: este repositorio es público.
 - Colección Libros prohibidos: no reveles ni insinúes giros o finales; el libro no lee la mente; no uses el miedo como gancho; no inventes reseñas, estudios ni cifras. En «No leas» no digas ni insinúes quién es R., qué dice la carta ni el final.
