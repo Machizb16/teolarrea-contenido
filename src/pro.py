@@ -15,6 +15,8 @@ from scipy.io import wavfile
 import tomas as TM
 import musica as Mu
 import personajes as PJ
+import voces as VZ
+import retos as RT
 T = TM.T
 W, H, FPS = T.W, T.H, T.FPS
 ARRIBA, ABAJO = 170, 1560
@@ -318,6 +320,11 @@ class Escena:
             else: tx = Rotulo(p['texto'], T.PAGI, 66, 'banda', libro, (), t0, 860, cj, paso=.045)
             tx.coloca(ABAJO - 20 - tx.alto); s.rot.append(tx)
         if i == 0 and not s.rot[0].caja: y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; s.scrim = 1 - .55 * np.exp(-((y - .16) / .17) ** 2)
+        # voces: cada bocadillo sale cuando empieza su frase y el plano dura lo que dura el diálogo
+        s.voz = []; t = s.dial[0].t0 if s.dial else 0
+        for q, (v, x) in zip(s.dial, dice):
+            a, seg = VZ.audio(f'{s.esc}.{v}', x); q.t0 = t; s.voz.append((t + .05, a, q.punta[0])); s.toma.habla(v, t + .05, a, VZ.SR); t += seg + .22
+        if s.dial: s.dur = max(s.dur if p.get('texto') else 3.0 if i == 0 else 2.2, t + .25)
     def __call__(s, u, t):
         b = s.toma.crudo(t)
         if s.color is None: s.color = Color(s.toma.f[len(s.toma.f) // 2], 1.08, .08); s._b = None
@@ -328,6 +335,34 @@ class Escena:
         for q in s.dial: q(im, t)
         return im
     def cerrar(s): s.toma.cerrar()
+
+
+def texto_boton(libro):
+    """La cuenta de TikTok nueva no puede tener enlace en la bio hasta los 1.000 seguidores: se pide buscarlo."""
+    return 'BUSCA EL TÍTULO' if libro == 'nosotros' else 'BUSCA «TEO LARREA»'
+
+
+class Reto(Escena):
+    """Un muñeco del libro reta a quien mira el vídeo: etiqueta RETO, el texto y la voz."""
+    def __init__(s, texto, libro):
+        s.esc = RT.ESCENA[libro]; s.clave = 'situacion'; s.quieto = False; s.tarj = None; s.libro = libro; s.toma = PJ.Clip(s.esc, 'a'); s.color = None; s.dial = []
+        top, voces = PJ.QUIEN[s.esc + '_a']; quien = RT.VOZ[libro]; a, seg = VZ.audio(quien, texto); s.dur = max(3.6, seg + 1.0); s.voz = [(.35, a, voces[quien.split('.')[1]][0])]; s.toma.habla(quien.split('.')[1], .35, a, VZ.SR)
+        y = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; s.scrim = None if s.esc in PJ.CLARAS else 1 - .6 * np.exp(-((y - .2) / .17) ** 2)
+        s.et = _boton('RETO', libro, ARRIBA + 50); f = TM.mont(58, 800); cj = (CREMA, TINTA, TM.ROJO)
+        for tam in (66, 60, 54, 48, 43):
+            tx = Rotulo(texto, os.path.join(T.A_, 'fuentes/ArchivoBlack-Regular.ttf'), tam, 'franja', libro, (), .30, 900, cj, maxl=5, paso=.12)
+            if ARRIBA + 130 + tx.alto <= H * top - 24: break
+        s.rot = [tx.coloca(ARRIBA + 130)]; s.pie = _boton_pie('RESPONDE Y SÍGUEME', 1470)
+    def __call__(s, u, t):
+        im = Escena.__call__(s, u, t); e = muelle(t - .05, 10, 9)
+        if e > .05: s.et.sombra(im, 8, e, .6); s.et.pinta(im, 0, e)
+        if t > 1.2: e = muelle(t - 1.2, 9, 9) * (1 + .03 * max(0, np.sin((t - 1.8) * 5.2)) * (t > 1.8))
+        if t > 1.2 and e > .05: s.pie.sombra(im, 8, e, .6); s.pie.pinta(im, 0, e)
+        return im
+
+
+def _boton_pie(t, y):
+    f = TM.mont(44, 800); w = int(f.getlength(t)) + 96; p = _caja(w, 96, CREMA, 48); ImageDraw.Draw(p).text((48, 48), t, font=f, fill=TINTA + (255,), anchor='lm'); return Pieza(p, (W / 2, y), .4)
 
 
 def _boton(t, libro, y):
@@ -342,7 +377,9 @@ class Cierre:
         s.dur = DUR_CTA; s.libro = libro; s.claro = libro in CLAROS; s.toma = TM.Toma(libro, 'a', 4.0, DUR_CTA); s.color = None; s.l3 = Libro3D(libro); s.motas = Motas(99, resalte(libro)[0])
         a, b, c, enlace = TM._lineas_cta(libro); f0, k, ac, _ = TM.LIB[libro]; tinta = TINTA if s.claro else BLANCO; s.a = Rotulo(a, f0, int(104 * k), 'banda', libro, ('AMAZON',), .55, 940, None, tinta, 1).coloca(1112)
         sub = b if not c else f'{b}  ·  {c}'; f = TM.mont(38, 600); s.s = Pieza(_letra(sub, f, tinta), (W / 2, 1262), 0 if s.claro else .6); s.b = s.av = None
-        if enlace: s.b = _boton('ENLACE EN LA BIO', libro, 1392)
+        if enlace: s.b = _boton(texto_boton(libro), libro, 1392)
+        import random as R_
+        a, seg = VZ.audio(RT.VOZ[libro], R_.choice(RT.CIERRES)); s.voz = [(.45, a, .5)]; s.dur = max(DUR_CTA, seg + .9)
         if libro == 'nadie': s.av = Pieza(_letra('Obra de ficción inspirada en los relatos y leyendas sobre el Área 51.', TM.mont(27, 500), (225, 222, 216)), (W / 2, 1510), .5)
     def __call__(s, u, t):
         b = s.toma.crudo(t)
@@ -401,14 +438,22 @@ def sonido(planos, est, num, slug, wav):
         t = ini[i]
         if i and not p.quieto: M.add(_soplo(), t - .12, .34, -.3 if i % 2 else .3)
         if p.tarj and not p.quieto: M.add(_toque(130), t + .20, .26)
-        for q in getattr(p, 'dial', []): M.add(_mensaje() if q.msj else _pop(480 if j_par(q) else 390), t + q.t0, .22 if q.msj else .30, float(np.clip(q.punta[0] * 2 - 1, -.5, .5)))
+        for q in getattr(p, 'dial', []): M.add(_mensaje() if q.msj else _pop(480 if j_par(q) else 390), t + q.t0, .14 if q.msj else .12, float(np.clip(q.punta[0] * 2 - 1, -.5, .5)))
         for q in getattr(p, 'rot', []):
             if q.modo == 'maquina':
                 for c in range(0, q.n, 2): M.add(_tecla(r), t + q.t0 + .12 + c / q.cps, r.uniform(.08, .14), r.uniform(-.2, .2))
             elif q.t0 > 0: M.add(_toque(240, .1), t + q.t0, .14)
     M.add(_toque(320, .14), ta + 1.05, .24)
     for j, m in enumerate((0, 7, 12)): M.add(Mu.campana(Mu.hz(76 + m), 1.6), ta + .55 + j * .07, .035, (j - 1) * .5)
-    fx = np.stack([M.L, M.R], 1); wavfile.write(wav, SR, (np.clip(S * .85 + fx, -1, 1) * 32767).astype(np.int16)); return total
+    fx = np.stack([M.L, M.R], 1); V = np.zeros_like(fx); baja = np.ones(len(fx))
+    for i, p in enumerate(planos):   # las voces, y la música más baja mientras hablan
+        for t0, a, x in getattr(p, 'voz', []):
+            if VZ.SR != SR: a = np.interp(np.arange(int(len(a) * SR / VZ.SR)) * VZ.SR / SR, np.arange(len(a)), a)
+            j = int((ini[i] + t0) * SR); n = min(len(a), len(V) - j); pan = float(np.clip(x * 2 - 1, -.35, .35))
+            V[j:j + n, 0] += a[:n] * (1 - max(0, pan)); V[j:j + n, 1] += a[:n] * (1 + min(0, pan)); baja[max(0, j - int(.12 * SR)):j + n + int(.1 * SR)] = .20
+    k = int(.14 * SR); baja = np.convolve(np.pad(baja, (k, k), 'edge'), np.ones(k) / k, 'same')[k:-k][:, None] if V.any() else 1.0
+    x = S * .85 * baja + fx * (.6 if V.any() else 1) + V * 1.9; x = np.tanh(x * .9) / .9 if np.abs(x).max() > 1 else x
+    wavfile.write(wav, SR, (np.clip(x, -1, 1) * 32767).astype(np.int16)); return total
 
 
 def _volumen(wav):
@@ -420,7 +465,12 @@ def _volumen(wav):
 # ---------------------------------------------------------------- vídeo completo
 def crear_planos(idea, libro, est, fondo):
     r = random.Random(idea['id']); estado = dict(cams=0)
-    return [Escena(i, p, idea, libro, est, estado) if TM.clave(p['fondo']) == 'situacion' else Plano(i, p, idea, libro, est, fondo, r, estado) for i, p in enumerate(idea['planos'])] + [Cierre(libro)]
+    return [Escena(i, p, idea, libro, est, estado) if TM.clave(p['fondo']) == 'situacion' else Plano(i, p, idea, libro, est, fondo, r, estado) for i, p in enumerate(_planos(idea))] + ([Reto(est['reto'], libro)] if est.get('reto') else []) + [Cierre(libro)]
+
+
+def _planos(idea):
+    """Con reto, sobra el último plano que solo enseña la cubierta: ya sale en el cierre."""
+    P = idea['planos']; u = P[-1]['fondo']; return P[:-1] if len(P) > 2 and not P[-1].get('texto') and isinstance(u, str) and u.startswith('cubierta') else P
 
 
 def fotogramas(planos, tipo):
@@ -463,5 +513,5 @@ def portada(idea, libro, path):
         if 190 + q.alto <= tope: break
     q.coloca(190)
     if not claro: im *= 1 - .72 * np.exp(-np.clip((y * H - 190 - q.alto) / 230, 0, None) ** 2)
-    q(im, 0.0); a, _, _, enlace = TM._lineas_cta(libro); p = _boton('ENLACE EN LA BIO' if enlace else a, libro, 1600); p.sombra(im); p.pinta(im)
+    q(im, 0.0); a, _, _, enlace = TM._lineas_cta(libro); p = _boton(texto_boton(libro) if enlace else a, libro, 1600); p.sombra(im); p.pinta(im)
     Image.fromarray(np.clip(im * T.VIG_SUAVE * 255, 0, 255).astype(np.uint8)).save(path, quality=92)

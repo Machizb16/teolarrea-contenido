@@ -10590,7 +10590,8 @@
    "thriller psicológico",
    "crímenes de hoy",
    "libros"
-  ]
+  ],
+  "reto": "Manda este vídeo a quien esté hablando con alguien que aún no conoce en persona."
  },
  {
   "id": "t15",
@@ -10717,7 +10718,8 @@
    "area 51",
    "booktok",
    "libros"
-  ]
+  ],
+  "reto": "Mira por la ventana. Escribe el color del primer coche que veas. ¿Cuál se repite más?"
  },
  {
   "id": "n62",
@@ -10923,7 +10925,8 @@
    "novela interactiva",
    "booktok",
    "libros recomendados"
-  ]
+  ],
+  "reto": "Escribe la primera frase de una historia. El siguiente la continúa. Solo una frase."
  },
  {
   "id": "m26",
@@ -11061,7 +11064,8 @@
    "novela interactiva",
    "booktok",
    "libros de navidad"
-  ]
+  ],
+  "reto": "Etiqueta a quien siempre llega corriendo a la foto. Que se defienda."
  },
  {
   "id": "c26",
@@ -11126,7 +11130,8 @@
    "novela interactiva",
    "booktok",
    "persuasion"
-  ]
+  ],
+  "reto": "Escribe dos verdades y una mentira. El siguiente, que encuentre la mentira."
  },
  {
   "id": "c27",
@@ -11345,7 +11350,8 @@
    "novela interactiva",
    "booktok",
    "psicologia de las decisiones"
-  ]
+  ],
+  "reto": "Fresa o limón. Tienes dos segundos. ¿Qué bando gana?"
  },
  {
   "id": "l13",
@@ -11485,7 +11491,8 @@
    "novela interactiva",
    "booktok",
    "thriller psicologico"
-  ]
+  ],
+  "reto": "¿Cuál es el libro más gastado de tu casa? Se admiten manchas de café."
  },
  {
   "id": "k13",
@@ -11648,7 +11655,8 @@
    "tomar decisiones",
    "libros",
    "teo larrea"
-  ]
+  ],
+  "reto": "¿Máster o trabajar ya? Elige y convence al de arriba con una sola frase."
  },
  {
   "id": "h21",
@@ -11818,7 +11826,8 @@
    "dormir mejor",
    "libros",
    "teo larrea"
-  ]
+  ],
+  "reto": "Reto de esta noche: cena con los móviles en otra habitación. ¿Quién aguanta?"
  },
  {
   "id": "h23",
@@ -12213,6 +12222,7 @@
    "planes en pareja",
    "regalos para parejas",
    "libro para parejas"
-  ]
+  ],
+  "reto": "¿Quién dijo «te quiero» primero? Contestad los dos a la vez."
  }
 ]

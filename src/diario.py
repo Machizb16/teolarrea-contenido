@@ -41,6 +41,11 @@ HASHTAGS_FICCION = '#booktok #booktokespaña #librosrecomendados #thrillerpsicol
 def hashtags(idea): return HASHTAGS.get(libro_de(idea), HASHTAGS_FICCION)
 
 
+def texto_tiktok(texto, libro):
+    """TikTok: sin «Enlace en la bio» mientras la cuenta teo.larrea no tenga enlace (pide 1.000 seguidores)."""
+    return texto.replace('🔗 Enlace en la bio.', '🔎 Búscalo por su título.' if libro == 'nosotros' else '🔎 Busca «Teo Larrea» en Amazon.')
+
+
 def libro_de(idea): return idea.get('libro', 'nadie')
 
 
@@ -112,6 +117,8 @@ def variantes(idea, evitar=()):
     if any(e['gancho'] == est['gancho'] for e in evitar):
         est['gancho'] = r.choice([g for g in S.ESTILOS['gancho'] if g not in [e['gancho'] for e in evitar]])
     est['musica'] = idea.get('musica') or r.choice(musicas)
+    import retos
+    est['reto'] = retos.reto(idea, cargar_estado())
     return est
 
 
@@ -140,16 +147,17 @@ def generar_una(idea, libro, est, num, out):
         shutil.copy(os.path.join(S.OUT, f'TikTok_{num:02d}_{idea["slug"]}.mp4'), video)
         if libro == 'nadie': portada(idea, num, cov)
         else: {'hiper': HP, 'cuenta': CU, 'tequiero': TQ, 'nosotros': NS}.get(libro, C).portada(idea, cov)
+    desc = ('🎯 ' if est['reto'].startswith('Reto') else '🎯 RETO: ') + f'{est["reto"]}\n\n{idea["descripcion"]}' if est.get('reto') else idea['descripcion']
     if libro == 'nadie':
-        texto = f'{idea["descripcion"]}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
+        texto = f'{desc}\n\n{CTA}\n{AVISO}\n\n{hashtags(idea)}'
         tags = idea.get('tags_youtube', ['thriller', 'novela', 'area 51', 'booktok', 'libros'])
     else:
         fin = NS.cta_fin() if libro == 'nosotros' else CTA_FIN_LIBRO.get(libro, CTA_FIN)
-        texto = f'{idea["descripcion"]}\n\n{CTA_COL[libro]}\n{fin}\n\n{hashtags(idea)}'
+        texto = f'{desc}\n\n{CTA_COL[libro]}\n{fin}\n\n{hashtags(idea)}'
         tags = idea.get('tags_youtube', TAGS_COL)
     print('generada', idea['id'], est, flush=True)
     return dict(id=idea['id'], libro=libro, slug=idea['slug'], musica=est['musica'], formato=est, video=video, portada=cov,
-                titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'), texto=texto, tags_youtube=tags)
+                titulo_tiktok=idea['titulo'][:90], titulo_youtube=(idea['titulo'][:88] + ' #shorts'), texto=texto, texto_tiktok=texto_tiktok(texto, libro), tags_youtube=tags)
 
 
 def generar(ideas_sel, todas):
@@ -177,6 +185,8 @@ def main():
     if a.marcar:
         for i in a.marcar:
             if i not in est['usadas']: est['usadas'].append(i)
+            import retos
+            est.setdefault('retos', []).append(retos.reto(next(x for x in ideas if x['id'] == i), est))
         est['historial'].append({'fecha': datetime.date.today().isoformat(), 'ids': a.marcar})
         json.dump(est, open(ESTADO, 'w'), ensure_ascii=False, indent=1)
         resumen(ideas, est); return

@@ -5,7 +5,7 @@ En ideas.json un plano se escribe así:
 cam: a = plano medio (deja sitio al gancho arriba) | b = plano corto de la reacción. `dice` admite 1 o 2 bocadillos en `a` y hasta 3 en `b`.
 QUIEN da, por escena y cámara, la altura libre sobre las cabezas y dónde está cada voz (x, y de la punta del bocadillo, de 0 a 1).
 """
-import os, subprocess
+import os, glob, subprocess
 import numpy as np
 import cv2
 from PIL import Image, ImageDraw, ImageFont
@@ -41,11 +41,32 @@ class Clip:
     """La toma entera en memoria; crudo(t) da el fotograma del segundo t y, al terminar la acción, sigue respirando en vaivén."""
     def __init__(s, esc, cam):
         d = subprocess.run(['ffmpeg', '-v', 'error', '-i', ruta(esc, cam), '-vf', f'scale={W}:{AH}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE, check=True).stdout
-        s.f = np.frombuffer(d, np.uint8).reshape(-1, AH, W, 3); s.n = len(s.f)
+        s.f = np.frombuffer(d, np.uint8).reshape(-1, AH, W, 3); s.n = len(s.f); s.esc, s.cam = esc, cam; s.hab = []; s.cal = {}; s._u = None
+    def habla(s, voz, t0, a, sr):
+        """Apunta una frase: desde t0, la boca de `voz` sigue el volumen del audio (0 cerrada, 1 media, 2 abierta; 15 cambios por segundo)."""
+        if not s.cal: s.cal = {os.path.basename(g)[len(f'{s.esc}_{s.cam}_'):-4]: np.load(g) for g in glob.glob(os.path.join(DIR, 'bocas', f'{s.esc}_{s.cam}_*.npz'))}
+        f = os.path.join(DIR, 'bocas', f'{s.esc}_{s.cam}_{voz}.npz')
+        if not os.path.exists(f): return
+        h = sr // 15; e = np.array([np.sqrt(np.mean(a[i:i + h] ** 2)) for i in range(0, max(1, len(a) - h // 2), h)]); r = np.percentile(e, 90) + 1e-6; n = [0 if x < .16 * r else 1 if x < .62 * r else 2 for x in e]
+        for i in range(2, len(n)):   # sin quedarse abierta: a la tercera seguida, media
+            if n[i] == n[i - 1] == n[i - 2] == 2: n[i] = 1
+        s.hab.append((voz, t0, n, np.load(f)))
+    def _boca(s, im, i, n, B):
+        k = f'im_{i}_{n}'
+        if k not in B: return im
+        p = cv2.imdecode(B[k], 1)[..., ::-1].astype(np.float32); x, y = B[f'xy_{i}_{n}']; x, y = int(round(x)), int(round(y - (H - AH) / 2)); h, w = p.shape[:2]
+        yy, xx = np.mgrid[0:h, 0:w]; d = np.minimum(np.minimum(xx, w - 1 - xx) / (.16 * w), np.minimum(yy, h - 1 - yy) / (.16 * h)); m = np.clip(d, 0, 1).astype(np.float32)
+        X0, Y0 = max(0, x), max(0, y); X1, Y1 = min(W, X0 + w), min(AH, Y0 + h); dx, dy = X0 - x, Y0 - y; q = im[Y0:Y1, X0:X1].astype(np.float32); p, m = p[dy:dy + Y1 - Y0, dx:dx + X1 - X0], m[dy:dy + Y1 - Y0, dx:dx + X1 - X0]
+        im = im.copy(); im[Y0:Y1, X0:X1] = (q * (1 - m[..., None]) + p * m[..., None]).astype(np.uint8); return im
     def crudo(s, t):
         i = int(t * FPS + 1e-6)
         if i >= s.n: v = s.n - 1 - LAZO; q = (i - s.n + 1) % (2 * v); i = s.n - 1 - q if q <= v else LAZO + q - v
-        return s.f[i]
+        k = (i,) + tuple(n[int((t - t0) * 15)] if 0 <= t - t0 < len(n) / 15 else 0 for _, t0, n, _ in s.hab)
+        if s._u and s._u[0] == k: return s._u[1]
+        im = s.f[i]; ya = {v: (0, B) for v, B in s.cal.items()} if i >= LAZO else {}   # acabada la acción, quien calla cierra la boca
+        for (voz, _, _, B), n in zip(s.hab, k[1:]): ya[voz] = (max(n, ya.get(voz, (0,))[0]), B)
+        for n, B in ya.values(): im = s._boca(im, i, n, B)
+        s._u = (k, im); return im
     def cerrar(s): s.f = s.f[:1]
 
 

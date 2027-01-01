@@ -1,29 +1,34 @@
 # Contenido diario de Teo Larrea: procedimiento
 
-Este repositorio genera cada día **2 piezas de vídeo vertical** para promocionar los libros de Teo Larrea. Cada día se eligen al azar **dos libros distintos** entre diez: «Nadie se va del todo» (`nadie`); los cinco de la colección Libros prohibidos: «No abras este libro» (`abras`), «No mires este libro» (`mires`), «No creas este libro» (`creas`), «No elijas este libro» (`elijas`) y «No leas este libro» (`leas`); el ensayo «Cómo sobrevivir emocionalmente a la era de la hiperconexión» (`hiper`), el práctico «Haz la cuenta» (`cuenta`) el thriller «Te quiero, envíame dinero» (`tequiero`, colección Crímenes de hoy · 1) y el libro-juego para parejas «Expediente Nosotros» (`nosotros`, ya a la venta). Cada pieza se deja como **BORRADOR en Buffer** para TikTok (subido con Zapier) y como **vídeo PRIVADO en YouTube** (subido con Zapier) para YouTube Shorts. **Nunca publiques nada directamente**: el autor revisa y publica a mano.
+Este repositorio genera cada día **2 piezas de vídeo vertical** para promocionar los libros de Teo Larrea. Cada día se eligen al azar **dos libros distintos** entre diez: «Nadie se va del todo» (`nadie`); los cinco de la colección Libros prohibidos: «No abras este libro» (`abras`), «No mires este libro» (`mires`), «No creas este libro» (`creas`), «No elijas este libro» (`elijas`) y «No leas este libro» (`leas`); el ensayo «Cómo sobrevivir emocionalmente a la era de la hiperconexión» (`hiper`), el práctico «Haz la cuenta» (`cuenta`) el thriller «Te quiero, envíame dinero» (`tequiero`, colección Crímenes de hoy · 1) y el libro-juego para parejas «Expediente Nosotros» (`nosotros`, ya a la venta). Cada pieza se **PROGRAMA en Buffer** para TikTok (con Zapier; el autor lo autorizó el 01/01/2027: 2 al día a horas distintas que no se repiten) y se sube como **vídeo PRIVADO a YouTube** (con Zapier) para YouTube Shorts, que el autor publica a mano. Fuera de esa cola de TikTok, **no publiques nada directamente**.
+
+Todos los vídeos llevan **muñecos que hablan y se contestan** (voz y boca sincronizadas) y terminan con un **RETO entre espectadores** y «sígueme»: el objetivo es ganar seguidores y comentarios en TikTok y YouTube.
 
 ## Datos fijos
-- **Buffer (por Zapier):** organización `6b00e2681362765e2282a51e`, canal TikTok `6b37cf53ff36e1dda2734b90`. Los borradores no tienen límite mensual.
+- **Buffer (por Zapier):** organización `6b00e2681362765e2282a51e`, canal TikTok `6b37cf53ff36e1dda2734b90`. Plan gratuito: máximo 10 publicaciones programadas a la vez; los borradores no tienen límite. Hay una reserva de unos 4 o 5 días siempre en cola.
 - **Metricool:** blogId `7495260`, zona horaria `Europe/Madrid`. Solo es la alternativa si fallan Buffer o Zapier.
 - **Zapier:** app YouTube (`YouTubeV4CLIAPI`), acción `upload_video`. El plan gratuito permite 5 subidas al día y 100 tareas al mes.
 - **Repositorio:** `Machizb16/teolarrea-contenido`. Rama `main` para el código, las ideas y el estado; rama `media` para los vídeos del día, que se sobrescribe en cada ejecución.
 - **Fichas y reglas de spoilers:** `docs/libro.md` («Nadie se va del todo») y `docs/coleccion.md` (los de la colección) y `docs/hiper.md` (el ensayo sobre la hiperconexión) y `docs/cuenta.md` («Haz la cuenta») y `docs/tequiero.md` («Te quiero, envíame dinero») y `docs/nosotros.md` («Expediente Nosotros»). Lee la que corresponda antes de crear ideas nuevas y usa SOLO lo que pone en ella.
 
 ## Pasos de cada ejecución
-1. Ejecuta `bash scripts/setup.sh`.
+1. Ejecuta `bash scripts/setup.sh` y `bash scripts/voces.sh` (si no hay frases nuevas, no hace nada).
 2. Ejecuta `TRABAJO=/tmp/teolarrea python3 src/diario.py --n 2`. Tarda unos 2 minutos (hace las dos piezas a la vez) y escribe `/tmp/teolarrea/salida/<fecha>/manifest.json`.
    - Elige solo los libros y las ideas. Al final imprime cuántas ideas quedan sin usar de cada libro.
    - También elige solo la música (`src/musica.py`: cine, piano, pulso, lofi, pizzicato o ambiente) y el formato de cada pieza (gancho en letras sueltas con la palabra clave resaltada, en franjas de color o con golpe palabra a palabra; texto en cursiva, mayúsculas o máquina de escribir; transiciones por fundido desenfocado, barrido o zoom), distintos entre las dos piezas del día. Quedan anotados en el manifest (`musica`, `formato`).
    - Si responde «NO QUEDAN IDEAS», haz antes el paso 7 y repite este paso.
+   - Saca un fotograma de cada situación y del reto de cada pieza y míralos: texto legible y sin tapar caras.
+   - Ejecuta `python3 src/tiktok.py preparar /tmp/teolarrea/salida/<fecha>/manifest.json`: crea la versión de TikTok `<id>_<slug>_tt.mp4` (con el fotograma del segundo 3 como portada, porque Buffer usa el primero) y añade al manifest `metodo`, `cuando` (día y hora) y `video_tiktok`. No cambies las horas a mano.
 3. Ejecuta `bash scripts/publicar_media.sh /tmp/teolarrea/salida/<fecha>`. Devuelve `BASE_URL`.
    - Comprueba con `curl -sI` que `BASE_URL/<archivo>.mp4` responde 200.
    - El script también publica `feed.xml` (RSS de los vídeos del día). Ahora no se usa; no hagas nada con él.
 4. Por cada pieza del manifest:
-   **a) TikTok: BORRADOR en Buffer con Zapier.** Llama a `execute_zapier_write_action` con `selected_api: "BufferCLIAPI"`, `action: "update"` (Add to Queue) y estos `params`:
+   **a) TikTok: PROGRAMADO en Buffer con Zapier.** Llama a `execute_zapier_write_action` con `selected_api: "BufferCLIAPI"`, `action: "update"` (Add to Queue) y estos `params`:
      - `organizationId: "6b00e2681362765e2282a51e"` · `channelId: "6b37cf53ff36e1dda2734b90"` (teo.larrea TikTok)
-     - `method: "draft"` (OBLIGATORIO: se guarda como borrador, no se publica) · `attachment: "video"`
-     - `text`: el campo `texto` del manifest
-     - `dynamic_properties: {"video": "BASE_URL/<id>_<slug>.mp4", "scheduling_type": "direct"}`
+     - `method`: el campo `metodo` del manifest (`schedule`, o `draft` si la cola de 10 ya está llena) · `attachment: "video"`. Nunca uses publicar ahora.
+     - `text`: el campo `texto_tiktok` del manifest
+     - `dynamic_properties: {"video": "BASE_URL/<id>_<slug>_tt.mp4", "scheduling_type": "direct", "scheduled_at": <cuando>}` (sin `scheduled_at` si es `draft`)
+   - Comprueba en la respuesta que la fecha coincide con `cuando`. No repitas una llamada que pueda haber funcionado: saldría el vídeo dos veces. Si Buffer dice que no caben más, repítela con `draft` y dilo en el resumen.
    - Si Buffer falla, crea en su lugar un borrador de TikTok en Metricool con `createScheduledPost` y dilo en el resumen:
      - **date / publicationDate:** la primera pieza para mañana a las 13:00 y la segunda a las 20:00, hora de Madrid.
      - **info:** `draft: true` (OBLIGATORIO), `autoPublish: true`, `media: [BASE_URL/<id>_<slug>.mp4]`, `videoThumbnailUrl: BASE_URL/<id>_<slug>.jpg`, `providers: [{"network":"tiktok"}]`, `text`: `texto`, `tiktokData`: `{"privacyOption":"PUBLIC_TO_EVERYONE","commercialContentOwnBrand":true,"commercialContentThirdParty":false,"title":<titulo_tiktok>,"isAigc":true,"autoAddMusic":false,"disableComment":false,"disableDuet":false,"disableStitch":false,"photoCoverIndex":0}` y el resto de campos por defecto (`descendants: []`, `smartLinkData: {"ids": []}`, etc.).
@@ -36,11 +41,12 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
      - Apunta el enlace del vídeo que devuelva (`https://youtu.be/<id>`).
    - Si Zapier falla (sin conexión, cuota o error), crea en su lugar un borrador de YouTube en Metricool como en a), con `providers: [{"network":"youtube"}]` y `youtubeData`: `{"title":<titulo_youtube>,"type":"short","privacy":"public","tags":<tags_youtube>,"category":"ENTERTAINMENT","madeForKids":false,"isAiGeneratedContent":true}`, y dilo en el resumen.
    - Si Metricool también da un error, NO publiques nada por otra vía: anótalo en el resumen.
-5. Cuando estén creados los borradores y los vídeos privados, ejecuta `python3 src/diario.py --marcar <id1> <id2>`. Después haz commit de `estado.json` en `main` y súbelo con `git push`.
-6. **Resumen final** para el autor, en español y breve: el libro, el título y la música de cada pieza, si cada borrador de TikTok quedó en Buffer (o en Metricool, con su `plannerUrl`), el enlace de cada vídeo privado de YouTube e ideas que quedan sin usar de cada libro. Si a algún libro le quedan menos de 4, avisa de que el paso 7 ya se ha hecho o se hará.
+5. Ejecuta `python3 src/tiktok.py confirmar <manifest.json> <id1> <id2>` solo con las que Buffer haya programado y después `python3 src/diario.py --marcar <id1> <id2>` (ideas y retos usados). Después haz commit de `estado.json` (y de `assets/voces/` si hay voces nuevas) en `main` y súbelo con `git push`.
+6. **Resumen final** para el autor, en español y breve: el libro, el título y la música de cada pieza, el reto, el día y la hora en que saldrá en TikTok (o si quedó como borrador), el enlace de cada vídeo privado de YouTube e ideas que quedan sin usar de cada libro. Si a algún libro le quedan menos de 4, avisa de que el paso 7 ya se ha hecho o se hará.
 7. **Ampliar ideas**, solo para los libros a los que les queden menos de 4 sin usar (el paso 2 los marca con «AMPLIAR»):
    - Añade 10 ideas nuevas de ese libro a `ideas.json`, siguiendo el formato de las existentes del mismo libro y las reglas de su ficha.
    - Ids consecutivos: `nXX` para Nadie, `aXX` para No abras, `mXX` para No mires, `cXX` para No creas, `eXX` para No elijas, `lXX` para No leas, `hXX` para Cómo sobrevivir, `kXX` para Haz la cuenta `tXX` para Te quiero, envíame dinero y `xXX` para Expediente Nosotros. Todas menos las de Nadie llevan el campo `"libro"` (`abras`, `mires`, `creas`, `elijas`, `leas`, `hiper`, `cuenta`, `tequiero` o `nosotros`).
+   - Cada idea nueva lleva muñecos en las dos primeras situaciones, con diálogo entre ellos siempre que la escena tenga dos voces, y su propio `"reto"` (menos de 90 letras, normas en `src/retos.py`) relacionado con el tema del vídeo. Después ejecuta `bash scripts/voces.sh`.
    - No repitas ganchos ya usados y alterna los fondos.
    - Fondos de «Nadie se va del todo»:
      - `walter_front`, `walter_face`, `walter_prof`
@@ -70,11 +76,14 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
 - Un plano se escribe `{"fondo": {"situacion": {"escena": "cena", "cam": "a", "dice": [["ella", "¿Está rico?"], ["el", "Un segundo…"]]}}, "dur": 4.6, "texto": null}`. Las tomas ya están en `assets/situaciones/`; las escenas, sus voces y su sitio, en `QUIEN` de `src/personajes.py`:
   - `ines` (tequiero; voces `ella` y `movil`, que es «Daniel»; Inés siempre de espaldas, sin cara) · `walter` (nadie) · `pareja` (nosotros; `a` y `b`) · `autobus` (cuenta; `sara`) · `cena` (hiper; `el` y `ella`) · `cama` (hiper; `el`) · `lector` (abras; `ella` y `libro`) · `familia` (mires; `tomas`, `luis`) · `forastero` (creas; `julian`, `ines`) · `oraculo` (elijas; `oraculo`, `elias` en `a`, `marta` en `b`) · `carro` (leas; `primero`, `camara`, `julian`, `oraculo`).
 - Frases de menos de 40 letras; 1 bocadillo con el gancho (2 si el gancho es corto) y hasta 3 en `b`. Cada plano, entre 4 y 5,6 s. Si no caben, `src/pro.py` da un error al generar: acorta las frases. Primera situación siempre en `a`.
-- Al ampliar ideas (paso 7), al menos la mitad deben llevar personajes. Los diálogos cumplen las mismas reglas de la ficha que el resto: no revelan nada ni inventan datos.
+- Al ampliar ideas (paso 7), todas deben llevar personajes. Los diálogos cumplen las mismas reglas de la ficha que el resto: no revelan nada ni inventan datos.
+
+- **Voces** (`src/voces.py`): cada frase de `dice` y cada reto se dicen en voz alta con la voz fija de su personaje (`REPARTO`) y quedan guardados en `assets/voces/`. Escribe las frases como se dicen: los números en letra si dudas de cómo sonarán.
+- **Bocas** (`assets/situaciones/bocas/`, hechas con `blender/bocas.py`): `src/personajes.py` abre y cierra la boca de quien habla según el volumen de la voz. Inés de `tequiero` no tiene cara visible.
 
 ## Estilo realista (Blender)
 - Los libros que tienen sus dos tomas en `assets/tomas/` (`<libro>_a.mp4` y `<libro>_b.mp4`) salen con el estilo realista; `src/diario.py` lo hace solo mediante `src/tomas.py` (tomas) y `src/pro.py` (montaje). Los demás salen con los fondos dibujados. Es normal que convivan los dos hasta terminar todas las tomas.
-- `src/pro.py` monta el vídeo: gancho legible desde el primer fotograma, tarjetas en 3D recortadas a su contenido, corrección de color, transiciones con desenfoque de movimiento, cierre con la cubierta real y el botón «Enlace en la bio», efectos de sonido sincronizados y volumen a -14 LUFS.
+- `src/pro.py` monta el vídeo: gancho legible desde el primer fotograma, tarjetas en 3D recortadas a su contenido, corrección de color, transiciones con desenfoque de movimiento, cierre con la cubierta real y el botón «Busca «Teo Larrea»» (el TikTok nuevo no puede llevar enlace en la bio todavía), efectos de sonido sincronizados y volumen a -14 LUFS.
 - Con este estilo la posición del texto se calcula sola: `"pos"` solo decide si va encima (menos de 0,5) o debajo (0,5 o más) de la tarjeta, y sobre la toma nítida va siempre arriba. Los valores exactos de `"pos"` solo cuentan si faltan las tomas de un libro.
 - En la tarea diaria no renderices nada con Blender ni instales `bpy`. Para crear tomas, y solo si el autor lo pide, sigue `blender/README.md`.
 - Las ideas nuevas se escriben igual que siempre: los fondos que decoran se sustituyen por la toma y los que llevan contenido se ven como tarjeta.
