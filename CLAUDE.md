@@ -3,7 +3,7 @@
 Este repositorio genera cada día **2 piezas de vídeo vertical** para promocionar los libros de Teo Larrea. Cada día se eligen al azar **dos libros distintos** entre diez: «Nadie se va del todo» (`nadie`); los cinco de la colección Libros prohibidos: «No abras este libro» (`abras`), «No mires este libro» (`mires`), «No creas este libro» (`creas`), «No elijas este libro» (`elijas`) y «No leas este libro» (`leas`); el ensayo «Cómo sobrevivir emocionalmente a la era de la hiperconexión» (`hiper`), el práctico «Haz la cuenta» (`cuenta`) el thriller «Te quiero, envíame dinero» (`tequiero`, colección Crímenes de hoy · 1) y el libro-juego para parejas «Expediente Nosotros» (`nosotros`, ya a la venta). Cada pieza se deja como **BORRADOR en Buffer** para TikTok (subido con Zapier) y como **vídeo PRIVADO en YouTube** (subido con Zapier) para YouTube Shorts. **Nunca publiques nada directamente**: el autor revisa y publica a mano.
 
 ## Datos fijos
-- **Buffer (por Zapier):** organización `6b00e2681362765e2282a51e`, canal TikTok `6b00e2d0ece6dfde5f3c1b2e`. Los borradores no tienen límite mensual.
+- **Buffer (por Zapier):** organización `6b00e2681362765e2282a51e`, canal TikTok `6b37cf53ff36e1dda2734b90`. Los borradores no tienen límite mensual.
 - **Metricool:** blogId `7495260`, zona horaria `Europe/Madrid`. Solo es la alternativa si fallan Buffer o Zapier.
 - **Zapier:** app YouTube (`YouTubeV4CLIAPI`), acción `upload_video`. El plan gratuito permite 5 subidas al día y 100 tareas al mes.
 - **Repositorio:** `Machizb16/teolarrea-contenido`. Rama `main` para el código, las ideas y el estado; rama `media` para los vídeos del día, que se sobrescribe en cada ejecución.
@@ -20,7 +20,7 @@ Este repositorio genera cada día **2 piezas de vídeo vertical** para promocion
    - El script también publica `feed.xml` (RSS de los vídeos del día). Ahora no se usa; no hagas nada con él.
 4. Por cada pieza del manifest:
    **a) TikTok: BORRADOR en Buffer con Zapier.** Llama a `execute_zapier_write_action` con `selected_api: "BufferCLIAPI"`, `action: "update"` (Add to Queue) y estos `params`:
-     - `organizationId: "6b00e2681362765e2282a51e"` · `channelId: "6b00e2d0ece6dfde5f3c1b2e"` (teolarreabooks TikTok)
+     - `organizationId: "6b00e2681362765e2282a51e"` · `channelId: "6b37cf53ff36e1dda2734b90"` (teo.larrea TikTok)
      - `method: "draft"` (OBLIGATORIO: se guarda como borrador, no se publica) · `attachment: "video"`
      - `text`: el campo `texto` del manifest
      - `dynamic_properties: {"video": "BASE_URL/<id>_<slug>.mp4", "scheduling_type": "direct"}`
